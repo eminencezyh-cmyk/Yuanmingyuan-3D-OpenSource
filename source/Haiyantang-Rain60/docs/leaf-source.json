@@ -1,0 +1,28 @@
+{
+  "asset": "Leaf Set 028",
+  "license": "CC0 1.0",
+  "author": "ambientCG",
+  "url": "https://ambientcg.com/view?id=LeafSet028",
+  "download": "https://ambientcg.com/get?file=LeafSet028_4K-JPG.zip",
+  "archive_sha256": "f20196b2192bcf5ea9df73c0d3d66328390759d8fc4ac4f61fe4e07b3dd61ccc",
+  "files": {
+    "LeafSet028_4K-JPG_Color.jpg": "4a56d94cbb67df4a4e420b953a5ea42ac7cd3107108f31a773139380c14099a2",
+    "LeafSet028_4K-JPG_Displacement.jpg": "d0428c5c951fd582d4c39c28c39b37c147ae5f63780cc15009df6b225575705a",
+    "LeafSet028_4K-JPG_NormalGL.jpg": "88032f682f610ea32d60d6a2ce0cfa40e1505d2ee4effcb278f3cacd0bcf8bbc",
+    "LeafSet028_4K-JPG_Opacity.jpg": "d0670a91256740457db1cd957edc98c1e46c63c482d0ef2949c9558cc7b087d0",
+    "LeafSet028_4K-JPG_Roughness.jpg": "76370f087f8b3002cbd6d02d23963532a6780bf8a49e5be5ada4f0e2ae20b66b"
+  },
+  "selected_mask_pixels": 117597,
+  "px_bbox": [
+    1120,
+    1039,
+    837,
+    449
+  ],
+  "boundary": 872,
+  "vertices": 6375,
+  "scan": [
+    4096,
+    2048
+  ]
+}

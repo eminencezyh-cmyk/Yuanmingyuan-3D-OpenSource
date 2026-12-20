@@ -1,0 +1,115 @@
+[
+  {
+    "name": "marble_rock_02",
+    "asset": "https://polyhaven.com/a/marble_rock_02",
+    "author": [
+      "Amal Kumar"
+    ],
+    "channel": "Diffuse",
+    "license": "CC0 1.0",
+    "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/marble_rock_02/marble_rock_02_diff_4k.jpg",
+    "file": "marble_rock_02_diff_4k.jpg",
+    "bytes": 10444627,
+    "sha256": "7fb58dfe919ebcc514e57c6fcbedc28774439fab1fc397f68b4e2607381188b1",
+    "md5": "424b10259229de9997888e2cef510f46"
+  },
+  {
+    "name": "marble_rock_02",
+    "asset": "https://polyhaven.com/a/marble_rock_02",
+    "author": [
+      "Amal Kumar"
+    ],
+    "channel": "Displacement",
+    "license": "CC0 1.0",
+    "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/marble_rock_02/marble_rock_02_disp_2k.jpg",
+    "file": "marble_rock_02_disp_2k.jpg",
+    "bytes": 527110,
+    "sha256": "48c73a9163cd24af8748a932daffa587e5304ce4e7fe53eacacb5939b4aca706",
+    "md5": "c4dd7f1e21a6ad515bcc494b9b793a42"
+  },
+  {
+    "name": "marble_rock_02",
+    "asset": "https://polyhaven.com/a/marble_rock_02",
+    "author": [
+      "Amal Kumar"
+    ],
+    "channel": "Rough",
+    "license": "CC0 1.0",
+    "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/marble_rock_02/marble_rock_02_rough_2k.jpg",
+    "file": "marble_rock_02_rough_2k.jpg",
+    "bytes": 1305344,
+    "sha256": "58086f5c910d3db8005ce8d3da6d191822b2a3796fa3aa1fd05fea8567721242",
+    "md5": "3f9382c76fd5db901fc9e1cd7efe2bfc"
+  },
+  {
+    "name": "lichen_rock",
+    "asset": "https://polyhaven.com/a/lichen_rock",
+    "author": [
+      "Rico Cilliers"
+    ],
+    "channel": "Diffuse",
+    "license": "CC0 1.0",
+    "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/lichen_rock/lichen_rock_diff_2k.jpg",
+    "file": "lichen_rock_diff_2k.jpg",
+    "bytes": 4010129,
+    "sha256": "f2ec7a10c6cb929653278e00dcfb0e7e07aea178136a37eac7478d2b9cdd5e96",
+    "md5": "5625c90a7b55058b7d89e180376a7cda"
+  },
+  {
+    "name": "lichen_rock",
+    "asset": "https://polyhaven.com/a/lichen_rock",
+    "author": [
+      "Rico Cilliers"
+    ],
+    "channel": "Displacement",
+    "license": "CC0 1.0",
+    "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/lichen_rock/lichen_rock_disp_2k.jpg",
+    "file": "lichen_rock_disp_2k.jpg",
+    "bytes": 961417,
+    "sha256": "f1e7b11ae7f95250b62fb39006b5ae7f5e46db800bfa4a6cccc3f9d320132443",
+    "md5": "8feedb29e0fc7d10a29ed915bb571865"
+  },
+  {
+    "name": "worn_mossy_plasterwall",
+    "asset": "https://polyhaven.com/a/worn_mossy_plasterwall",
+    "author": [
+      "Amal Kumar"
+    ],
+    "channel": "Diffuse",
+    "license": "CC0 1.0",
+    "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/worn_mossy_plasterwall/worn_mossy_plasterwall_diff_2k.jpg",
+    "file": "worn_mossy_plasterwall_diff_2k.jpg",
+    "bytes": 3987892,
+    "sha256": "b55a5ac7b045d64d7615c30cc47d8c2f630127877ddf686585722c178fab4b4c",
+    "md5": "efce8e2f4012ed4afcffdcf9ee5f47db"
+  },
+  {
+    "name": "worn_mossy_plasterwall",
+    "asset": "https://polyhaven.com/a/worn_mossy_plasterwall",
+    "author": [
+      "Amal Kumar"
+    ],
+    "channel": "Displacement",
+    "license": "CC0 1.0",
+    "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/worn_mossy_plasterwall/worn_mossy_plasterwall_disp_2k.jpg",
+    "file": "worn_mossy_plasterwall_disp_2k.jpg",
+    "bytes": 1624923,
+    "sha256": "3b5749ff0196299cde07bc84325fe0b2ab91d0234dfc0a1e8c1455c4c834c22f",
+    "md5": "6afe7c462641aebad074ac070a115ffd"
+  },
+  {
+    "name": "worn_rock_natural_01",
+    "asset": "https://polyhaven.com/a/worn_rock_natural_01",
+    "author": [
+      "Rob Tuytel",
+      "Dimitrios Savva"
+    ],
+    "channel": "Rough",
+    "license": "CC0 1.0",
+    "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/worn_rock_natural_01/worn_rock_natural_01_rough_2k.jpg",
+    "file": "worn_rock_natural_01_rough_2k.jpg",
+    "bytes": 2166423,
+    "sha256": "1aac2cf72392f1207b5dbf880cbe0ef58d4c7eecd9dadc12640f031670969395",
+    "md5": "02d285642f9291b1a9584f82ba934b90"
+  }
+]

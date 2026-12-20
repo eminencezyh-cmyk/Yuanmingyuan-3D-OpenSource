@@ -63,3 +63,7 @@ blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P source/H
 The numbered archives are the editable source of record for the component studies, rain variants and shot adjustments. The commands above reconstruct six starting scenes. Blender may generate different internal identifiers and file hashes on each build. Use release checksums only for unmodified downloads.
 
 原创代码见 [MIT](../LICENSE)，模型、图片和文档见 [CC BY 4.0](../LICENSE-MODELS.md)。Original code is MIT licensed. Original models, images and documentation use CC BY 4.0.
+
+## 5　雨景 · Rain
+
+[从早期雨景重建 50 秒主场景](Haiyantang-Rain60/README.md) · Rebuild the Rain60 master and inspect its 18 refinement passes. Use the **current main branch** for this additional workflow.

@@ -1,37 +1,62 @@
 # 圆明园西洋楼 · 三维复原
 
-**海晏堂与十二生肖水钟 · 大水法与远瀛观**　｜　[English](README.en.md)　｜　[下载与版本记录](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases)
+[下载模型](#downloads)　·　[62 份工程目录](docs/CATALOG.md)　·　[重建源码](source/README.md)　·　[English](README.en.md)
 
-![海晏堂西立面，十二生肖水钟与石蚌喷泉](images/haiyantang.jpg)
+![从西面望向海晏堂，十二生肖水钟环绕石蚌](images/haiyantang.jpg)
 
-沿水池望向海晏堂，十二尊兽首分列两岸。沿楼侧走过花园，可到达大水法与远瀛观。这个项目把两座庭院及其中的建筑、雕塑和喷泉做成了可以自由换机位、拆分和修改的 Blender 工程。
+沿着海晏堂的弧形水池，可以看清十二尊生肖坐像的姿态。走上两侧石阶，经过正楼和蓄水楼，再往东便是大水法与远瀛观。这里收录了两院的总场景，也把屋顶、喷泉、铜兽和石雕拆成了可单独编辑的 Blender 工程。
 
-> **分批上传中**　[先下载已上线的分包](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases) · [查看全部 62 份模型](docs/CATALOG.md) · [从源码重建](source/README.md)
->
-> 解压后直接打开对应的 Blender 工程。各分包独立下载，贴图已打包。全部分包的大小与校验值见 [SHA-256 清单](docs/SHA256SUMS.txt)。
+<a id="downloads"></a>
+
+## 选择下载
+
+**分批上传中，已开放 28 / 62 份工程。** 下表中带下载链接的分包已上线。解压后可用 Blender 5.3.1 直接打开，贴图已打包。
+
+| 分包目录 | 工程数 | 主要内容 | 下载 ZIP |
+| --- | ---: | --- | ---: |
+| [01 海晏堂与十二生肖水钟](docs/CATALOG.md#set-01) | 20 | 正楼、蓄水楼、十二尊独立生肖坐像、喷泉和水钟演示 | [894 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/01-haiyantang.zip) |
+| [02 大水法与远瀛观](docs/CATALOG.md#set-02) | 22 | 高台与正殿、石龛、观水法、双塔、逐鹿群塑 | 待上线 |
+| [03 西洋楼两院联景](docs/CATALOG.md#set-03) | 2 | 跨院漫游与七张清代铜版画机位对照 | [352 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/03-xiyanglou.zip) |
+| [04 雨落海晏堂](docs/CATALOG.md#set-04) | 2 | 50 秒基础场景与 96 秒、35 镜三维联剪 | 待上线 |
+| [05 石作、铜铸与水法](docs/CATALOG.md#set-05) | 10 | 石刻、铜首、兽口射流、双鱼石蚌与阶水 | 待上线 |
+| [06 辰龙成形](docs/CATALOG.md#set-06) | 4 | 9 秒建模演示、材质与两种眼部倒影 | [47.3 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/06-dragon.zip) |
+| [07 早期习作](docs/CATALOG.md#set-07) | 2 | 初版西立面与早期雨景 | [256 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/07-early-studies.zip) |
+
+[全部发行文件](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.0.0)　·　[文件校验值](docs/SHA256SUMS.txt)　·　[机器可读目录](docs/catalog.json)
+
+**第一次打开**　建议先取第 01 组，打开 `Haiyantang-Qianlong/Haiyantang.blend`，定位到第 1321 帧看十二水柱齐喷。想单看兽首，请进入 `models/zodiac`。只看辰龙建模过程，下载第 06 组即可。
+
+**只需模型时**　直接下载上表中的 ZIP。GitHub 的绿色 Code 按钮提供脚本和文档。额外的素材包仅供从源码重建使用。
+
+[复原依据与取舍](docs/HISTORY.md)
+
+## 十二生肖水钟
+
+![十二生肖独立模型与各自对应的时辰](images/zodiac.jpg)
+
+第 01 组的 `study/Water-Clock.blend` 把十二时辰压缩到 42 秒。子鼠到亥猪依次出水，午时另有齐喷段落。上图按时辰排列，庭院里则沿水池两侧分列。
+
+## 大水法与远瀛观
+
+| 正对远瀛观的逐鹿池 | 海晏堂与大水法的空间关系 |
+| --- | --- |
+| ![大水法、逐鹿铜像及正殿](images/dashuifa.jpg) | ![西洋楼联景鸟瞰](images/xiyanglou.jpg) |
+
+第 03 组的 `Seven-Views.blend` 可在第 1321–1327 帧逐张比对清代铜版画。它引用同一文件夹的 `Xiyanglou.blend`，请将两份工程放在一起。
 
 ## 雨落海晏堂
 
-![雨幕中的海晏堂、门环、辰龙、双鱼与水院](images/rain.jpg)
+![雨幕西楼、门环、辰龙、双鱼悬泉与全院](images/rain.jpg)
 
-从檐下到池边，镜头经过铜门、辰龙和双鱼石蚌，最后回到十二水柱交汇的水院。预览图均取自本项目渲染。
+打开第 04 组的 `Rain-F12.blend`，在顶部场景菜单选择「西楼十二辰 · 96 秒三维联剪」。35 个镜头由可编辑的三维场景组成。第 05 组保留水口、阶水与石雕等局部研究。模型包不含配乐、音效和剪辑成片。
 
-| 大水法与远瀛观 | 两院联景 |
-| --- | --- |
-| ![远瀛观前的喷泉与铜鹿](images/dashuifa.jpg) | ![海晏堂与大水法两院鸟瞰](images/xiyanglou.jpg) |
+[雨景重建步骤](source/Haiyantang-Rain60/README.md)　·　[35 镜机位与帧号](docs/SHOTS.md)
 
-## 62 份工程 · [逐件目录](docs/CATALOG.md)
+## 复原边界与使用许可
 
-| 分组 | 工程数 | 内容 |
-| --- | ---: | --- |
-| 01 海晏堂 | 20 | 日景总图、建筑拆件、十二尊生肖独立文件、水钟演示 |
-| 02 大水法与远瀛观 | 22 | 主体、观水法、喷泉、双塔与独立雕塑 |
-| 03 西洋楼 | 2 | 跨院总场景、清代铜版画七景对照 |
-| 04 雨落海晏堂 | 2 | 35 镜雨景工程与基础场景 |
-| 05 雨景细部 | 10 | 建筑与兽首近景、石雕、水流和出水口 |
-| 06 辰龙 | 4 | 建模演示、材质和眼部特写 |
-| 07 早期习作 | 2 | 早期建筑与雨景版本 |
+这是依据清代图像、遗址资料和形制分析所做的艺术复原。局部尺寸、色彩、未存器物、植物和水流均含推拟。欢迎在 [Issues](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/issues) 附上图号、对象名或帧号和资料出处。
 
-建议使用 **Blender 5.3.1**。本项目依据历史图像和遗址资料作艺术复原，局部形制、色彩与水景包含推断。欢迎通过 [Issues](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/issues) 附图提出修订建议。
+- 原创模型、渲染图、动画及文档按 [CC BY 4.0](LICENSE-MODELS.md) 开放，可修改与商用，公开使用请署名并说明改动。
+- 原创代码采用 [MIT](LICENSE)。外部纹理、环境光、岩石和图版见 [素材来源](ATTRIBUTION.md)。
 
-原创模型和渲染图采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原创代码采用 [MIT](LICENSE)。第三方素材沿用[各自许可](ATTRIBUTION.md)。
+> 署名参考　《圆明园西洋楼三维复原》· [eminencezyh-cmyk](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)　如有修改，请补充说明。

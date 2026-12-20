@@ -1,0 +1,20 @@
+{
+  "source/Haiyantang-Rain60/src/ornament.npz": "6bf1efc12eb79a535d9d0eaa6bea737b64f01478f414ae2dacd5e3fb014b048d",
+  "source/Haiyantang-Rain60/src/nares.npz": "af0f73664c9c59d162d6966ac8daf0af10f5854f21e65e811b4e46ba9c40ac48",
+  "source/Haiyantang-Rain60/src/leaf_mesh.npz": "81d0345ca76e0e65d03d5ceaa24f7798665e9c82feb4efd78865641816ae9aae",
+  "source/Haiyantang-Rain60/src/spouts.npz": "8a35a1ee2a9906dbd5c81e32df5fcfbb4fda3fb5db3e3752a5a2a58531cca3fc",
+  "source/Haiyantang-Rain60/src/relief.npz": "0a2de8e9590e818efa0428c157352434b21c7f929533718ba0246400ea96837c",
+  "source/Haiyantang-Rain60/media/Leaf/LeafSet028_4K-JPG_Color.jpg": "4a56d94cbb67df4a4e420b953a5ea42ac7cd3107108f31a773139380c14099a2",
+  "source/Haiyantang-Rain60/media/Leaf/LeafSet028_4K-JPG_NormalGL.jpg": "88032f682f610ea32d60d6a2ce0cfa40e1505d2ee4effcb278f3cacd0bcf8bbc",
+  "source/Haiyantang-Rain60/media/Leaf/LeafSet028_4K-JPG_Roughness.jpg": "76370f087f8b3002cbd6d02d23963532a6780bf8a49e5be5ada4f0e2ae20b66b",
+  "source/Haiyantang-Rain60/media/Grotto/rock_moss_set_01/rock_moss_set_01_2k.gltf": "794beaf2f4dc0ab155114f286049dc912a8f3287520965ca8bf6bb0d821ae3e2",
+  "source/Haiyantang-Rain60/media/Grotto/rock_moss_set_01/rock_moss_set_01.bin": "de8360e6175879aaf02c171911069cf5f1852547f9ca7f10e440085dbcc3315e",
+  "source/Haiyantang-Rain60/media/Grotto/rock_moss_set_01/textures/rock_moss_set_01_diff_2k.jpg": "bdee6da8baba67bd7e85e414e669cd46aab9afaf755114fb5163f0e68775c3d6",
+  "source/Haiyantang-Rain60/media/Grotto/rock_moss_set_01/textures/rock_moss_set_01_nor_gl_2k.jpg": "f11c238a203eebd5e82da3a50468040a78d25fd2e46783c4ad79b1022b144c0d",
+  "source/Haiyantang-Rain60/media/Grotto/rock_moss_set_01/textures/rock_moss_set_01_rough_2k.jpg": "a05a8bd9f2563cf55b738484b894671df7b2391aa02d66451366c5ad38077cd2",
+  "source/Haiyantang-Rain60/media/Grotto/rock_moss_set_02/rock_moss_set_02_2k.gltf": "d17cf3d4ea94bdc5007b249cdc2f42c8525cf312043a90c6762361ef5c03fd4a",
+  "source/Haiyantang-Rain60/media/Grotto/rock_moss_set_02/textures/rock_moss_set_02_diff_2k.jpg": "796cbab6ee2708f443f5a57e9081ac8747c703ab035e9cf3a438147bcde187f0",
+  "source/Haiyantang-Rain60/media/Grotto/rock_moss_set_02/rock_moss_set_02.bin": "2df9d8eaaca4207529b0f613d4886d3962d0b9ffc0cdfd2bc4bf35dbcd391cb5",
+  "source/Haiyantang-Rain60/media/Grotto/rock_moss_set_02/textures/rock_moss_set_02_nor_gl_2k.jpg": "5d2d7095a4ad459b40d3da2c5d9083e0735484a7df6033ac696e4379fb2e86f3",
+  "source/Haiyantang-Rain60/media/Grotto/rock_moss_set_02/textures/rock_moss_set_02_rough_2k.jpg": "89a178fc23de0c3df2f316a869bcd74a3c17bc646405a3ba66e4c6c51230a9e6"
+}

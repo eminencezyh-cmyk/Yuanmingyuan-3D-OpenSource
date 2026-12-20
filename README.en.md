@@ -1,21 +1,59 @@
 # Yuanmingyuan · The Western Mansions
 
-[中文](README.md) · [Releases](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases)
+[Downloads](#downloads) · [62-file catalog](docs/CATALOG.md) · [Build from source](source/README.md) · [中文](README.md)
 
-![Haiyantang and its zodiac water clock](images/haiyantang.jpg)
+![View across the zodiac water clock towards Haiyantang](images/haiyantang.jpg)
 
-Explore two adjoining courtyards in the Garden of Eternal Spring, part of Beijing’s Old Summer Palace. Follow the fountains from the twelve zodiac figures at Haiyantang to the Great Fountain below Yuanyingguan. The Blender scenes let you inspect the architecture, isolate sculptures and compose your own views.
+Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towards the Great Fountain beneath Yuanyingguan. The project brings two courtyards in Beijing’s Old Summer Palace into Blender. Explore the full site or open individual fountains, sculptures and buildings for close study.
 
-> **Rolling upload** · [Available downloads](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases) · [Catalog of all 62 projects](docs/CATALOG.md) · [Build from source](source/README.md) · [Checksums](docs/SHA256SUMS.txt)
+<a id="downloads"></a>
 
-![Rain at Haiyantang, from the door rings to the dragon and the fountain](images/rain.jpg)
+## Downloads
 
-| The Great Fountain and Yuanyingguan | Both courtyards |
+**Rolling release · 28 of 62 projects available.** Use the active links below. Extract the entire archive and open it in Blender 5.3.1. Images are packed.
+
+| Catalog | Files | Highlights | ZIP |
+| --- | ---: | --- | ---: |
+| [01 Haiyantang & the zodiac clock](docs/CATALOG.md#set-01) | 20 | Hall, reservoir, fountains, twelve separate figures and clock demonstration | [894 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/01-haiyantang.zip) |
+| [02 Dashuifa & Yuanyingguan](docs/CATALOG.md#set-02) | 22 | Palace, niche, throne, towers, stag and hounds | Uploading |
+| [03 Two courtyards & seven views](docs/CATALOG.md#set-03) | 2 | Two walking routes and seven historical camera matches | [352 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/03-xiyanglou.zip) |
+| [04 Rain at Haiyantang](docs/CATALOG.md#set-04) | 2 | 50-second master and 96-second, 35-shot scene edit | Uploading |
+| [05 Details in rain](docs/CATALOG.md#set-05) | 10 | Mouth jets, fountain sheets, carvings, bronze and stairs | Uploading |
+| [06 Modeling the dragon](docs/CATALOG.md#set-06) | 4 | Nine-second build sequence and two reflected eye studies | [47.3 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/06-dragon.zip) |
+| [07 Early studies](docs/CATALOG.md#set-07) | 2 | First west-front study and early rain version | [256 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/07-early-studies.zip) |
+
+[All release files](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.0.0) · [Checksums](docs/SHA256SUMS.txt) · [JSON catalog](docs/catalog.json)
+
+**First visit**　Open `Haiyantang-Qianlong/Haiyantang.blend` from set 01. Go to frame 1321 for the noon fountain. Individual animals are in `models/zodiac`. For the nine-second dragon demonstration alone, get set 06.
+
+Use a numbered ZIP for the models. GitHub's Code menu provides scripts and documentation. The additional input archives are only needed to build from source.
+
+[Historical evidence](docs/HISTORY.md)
+
+## The zodiac clock
+
+![The twelve figures in the order of the two-hour watches](images/zodiac.jpg)
+
+Set 01 includes a 42-second demonstration in `study/Water-Clock.blend`. This plate orders the figures by time. In the courtyard, six figures sit on each bank.
+
+## The Great Fountain and Yuanyingguan
+
+| Facing the palace | A walk through the two courtyards |
 | --- | --- |
-| ![Dashuifa](images/dashuifa.jpg) | ![Aerial view](images/xiyanglou.jpg) |
+| ![The chase at the Great Fountain](images/dashuifa.jpg) | ![Aerial view of the joined courtyards](images/xiyanglou.jpg) |
 
-The collection covers daylight architecture and the water clock, the Great Fountain and its bronze figures, a joined scene with seven historical viewpoints, the rain scenes and their close-up studies, a dragon modeling sequence and early prototypes.
+In set 03, keep `Seven-Views.blend` next to `Xiyanglou.blend`. In camera view, step through frames 1321–1327 to compare seven Qing engravings with the reconstruction.
 
-All previews are project renders. This is an artistic interpretation based on historical evidence. Some forms, colors and water effects are conjectural. We recommend Blender 5.3.1.
+## Rain at Haiyantang
 
-Original models and stills are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original code uses the [MIT license](https://opensource.org/license/mit). Third-party materials retain [their own terms](ATTRIBUTION.md).
+![The hall in rain, brass door rings, the dragon and the cascade](images/rain.jpg)
+
+Open `Rain-F12.blend` in set 04. Select the scene named “西楼十二辰 · 96 秒三维联剪” to access 35 editable 3D shots at 60 fps. Study mouths, water sheets and stone carvings in set 05. The archives contain no soundtrack or edited movie.
+
+[Rain build](source/Haiyantang-Rain60/README.md) · [Shot list and frame guide](docs/SHOTS.md)
+
+## Interpretation and reuse
+
+This is an artistic reconstruction based on historical images, site evidence and architectural interpretation. Some dimensions, colors, lost objects, planting and water behavior are conjectural. Please include a plate, object name or frame number and sources when submitting [corrections](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/issues).
+
+Original models, renders, animations and documentation use [CC BY 4.0](LICENSE-MODELS.md). When sharing, credit [eminencezyh-cmyk](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource), link to the license and note changes. Original code uses [MIT](LICENSE). [Upstream asset credits](ATTRIBUTION.md) list textures, skies, rocks and archival plates.

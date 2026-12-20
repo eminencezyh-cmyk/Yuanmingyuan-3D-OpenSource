@@ -1,0 +1,47 @@
+{
+  "base_sha256": "c8bffc3a1d68f28c2568633c0259c055cb7f9f12839b58caaef61361af99af04",
+  "steps": [
+    [
+      "roof60"
+    ],
+    [
+      "edgecraft"
+    ],
+    [
+      "linked60"
+    ],
+    [
+      "shellflow",
+      "pressure"
+    ],
+    [
+      "garland60",
+      "optics60"
+    ],
+    [
+      "castfinish"
+    ],
+    [
+      "channel60",
+      "leonin"
+    ],
+    [
+      "mineral60",
+      "eddies60"
+    ],
+    [
+      "mane60",
+      "wetcast",
+      "whitewater60"
+    ],
+    [
+      "grasp60"
+    ],
+    [
+      "fruit60"
+    ],
+    [
+      "spring60"
+    ]
+  ]
+}

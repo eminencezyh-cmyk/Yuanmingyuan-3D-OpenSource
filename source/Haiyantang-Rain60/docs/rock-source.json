@@ -1,0 +1,122 @@
+[
+  {
+    "asset": "rock_moss_set_01",
+    "source": "https://polyhaven.com/a/rock_moss_set_01",
+    "authors": {
+      "Kless Gyzen": "All"
+    },
+    "license": "CC0-1.0",
+    "file": "media/Grotto/rock_moss_set_01/rock_moss_set_01_2k.gltf",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/rock_moss_set_01/rock_moss_set_01_2k.gltf",
+    "sha256": "794beaf2f4dc0ab155114f286049dc912a8f3287520965ca8bf6bb0d821ae3e2",
+    "bytes": 9987
+  },
+  {
+    "asset": "rock_moss_set_01",
+    "source": "https://polyhaven.com/a/rock_moss_set_01",
+    "authors": {
+      "Kless Gyzen": "All"
+    },
+    "license": "CC0-1.0",
+    "file": "media/Grotto/rock_moss_set_01/rock_moss_set_01.bin",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_moss_set_01/rock_moss_set_01.bin",
+    "sha256": "de8360e6175879aaf02c171911069cf5f1852547f9ca7f10e440085dbcc3315e",
+    "bytes": 1466380
+  },
+  {
+    "asset": "rock_moss_set_01",
+    "source": "https://polyhaven.com/a/rock_moss_set_01",
+    "authors": {
+      "Kless Gyzen": "All"
+    },
+    "license": "CC0-1.0",
+    "file": "media/Grotto/rock_moss_set_01/textures/rock_moss_set_01_diff_2k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_moss_set_01/rock_moss_set_01_diff_2k.jpg",
+    "sha256": "bdee6da8baba67bd7e85e414e669cd46aab9afaf755114fb5163f0e68775c3d6",
+    "bytes": 649415
+  },
+  {
+    "asset": "rock_moss_set_01",
+    "source": "https://polyhaven.com/a/rock_moss_set_01",
+    "authors": {
+      "Kless Gyzen": "All"
+    },
+    "license": "CC0-1.0",
+    "file": "media/Grotto/rock_moss_set_01/textures/rock_moss_set_01_nor_gl_2k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_moss_set_01/rock_moss_set_01_nor_gl_2k.jpg",
+    "sha256": "f11c238a203eebd5e82da3a50468040a78d25fd2e46783c4ad79b1022b144c0d",
+    "bytes": 840957
+  },
+  {
+    "asset": "rock_moss_set_01",
+    "source": "https://polyhaven.com/a/rock_moss_set_01",
+    "authors": {
+      "Kless Gyzen": "All"
+    },
+    "license": "CC0-1.0",
+    "file": "media/Grotto/rock_moss_set_01/textures/rock_moss_set_01_rough_2k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_moss_set_01/rock_moss_set_01_rough_2k.jpg",
+    "sha256": "a05a8bd9f2563cf55b738484b894671df7b2391aa02d66451366c5ad38077cd2",
+    "bytes": 293827
+  },
+  {
+    "asset": "rock_moss_set_02",
+    "source": "https://polyhaven.com/a/rock_moss_set_02",
+    "authors": {
+      "Kless Gyzen": "All"
+    },
+    "license": "CC0-1.0",
+    "file": "media/Grotto/rock_moss_set_02/rock_moss_set_02_2k.gltf",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/rock_moss_set_02/rock_moss_set_02_2k.gltf",
+    "sha256": "d17cf3d4ea94bdc5007b249cdc2f42c8525cf312043a90c6762361ef5c03fd4a",
+    "bytes": 11608
+  },
+  {
+    "asset": "rock_moss_set_02",
+    "source": "https://polyhaven.com/a/rock_moss_set_02",
+    "authors": {
+      "Kless Gyzen": "All"
+    },
+    "license": "CC0-1.0",
+    "file": "media/Grotto/rock_moss_set_02/textures/rock_moss_set_02_diff_2k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_moss_set_02/rock_moss_set_02_diff_2k.jpg",
+    "sha256": "796cbab6ee2708f443f5a57e9081ac8747c703ab035e9cf3a438147bcde187f0",
+    "bytes": 750955
+  },
+  {
+    "asset": "rock_moss_set_02",
+    "source": "https://polyhaven.com/a/rock_moss_set_02",
+    "authors": {
+      "Kless Gyzen": "All"
+    },
+    "license": "CC0-1.0",
+    "file": "media/Grotto/rock_moss_set_02/rock_moss_set_02.bin",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_moss_set_02/rock_moss_set_02.bin",
+    "sha256": "2df9d8eaaca4207529b0f613d4886d3962d0b9ffc0cdfd2bc4bf35dbcd391cb5",
+    "bytes": 1316572
+  },
+  {
+    "asset": "rock_moss_set_02",
+    "source": "https://polyhaven.com/a/rock_moss_set_02",
+    "authors": {
+      "Kless Gyzen": "All"
+    },
+    "license": "CC0-1.0",
+    "file": "media/Grotto/rock_moss_set_02/textures/rock_moss_set_02_nor_gl_2k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_moss_set_02/rock_moss_set_02_nor_gl_2k.jpg",
+    "sha256": "5d2d7095a4ad459b40d3da2c5d9083e0735484a7df6033ac696e4379fb2e86f3",
+    "bytes": 1000512
+  },
+  {
+    "asset": "rock_moss_set_02",
+    "source": "https://polyhaven.com/a/rock_moss_set_02",
+    "authors": {
+      "Kless Gyzen": "All"
+    },
+    "license": "CC0-1.0",
+    "file": "media/Grotto/rock_moss_set_02/textures/rock_moss_set_02_rough_2k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_moss_set_02/rock_moss_set_02_rough_2k.jpg",
+    "sha256": "89a178fc23de0c3df2f316a869bcd74a3c17bc646405a3ba66e4c6c51230a9e6",
+    "bytes": 501755
+  }
+]
