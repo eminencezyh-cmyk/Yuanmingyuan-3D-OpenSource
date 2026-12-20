@@ -10,14 +10,14 @@ Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towar
 
 ## Downloads
 
-**Rolling release · 28 of 62 projects available.** Use the active links below. Extract the entire archive and open it in Blender 5.3.1. Images are packed.
+**Rolling release · 30 of 62 projects available.** Use the active links below. Extract the entire archive and open it in Blender 5.3.1. Images are packed.
 
 | Catalog | Files | Highlights | ZIP |
 | --- | ---: | --- | ---: |
 | [01 Haiyantang & the zodiac clock](docs/CATALOG.md#set-01) | 20 | Hall, reservoir, fountains, twelve separate figures and clock demonstration | [894 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/01-haiyantang.zip) |
 | [02 Dashuifa & Yuanyingguan](docs/CATALOG.md#set-02) | 22 | Palace, niche, throne, towers, stag and hounds | Uploading |
 | [03 Two courtyards & seven views](docs/CATALOG.md#set-03) | 2 | Two walking routes and seven historical camera matches | [352 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/03-xiyanglou.zip) |
-| [04 Rain at Haiyantang](docs/CATALOG.md#set-04) | 2 | 50-second master and 96-second, 35-shot scene edit | Uploading |
+| [04 Rain at Haiyantang](docs/CATALOG.md#set-04) | 2 | 50-second master and 96-second, 35-shot scene edit | [1,325 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/04-rain-studio.zip) |
 | [05 Details in rain](docs/CATALOG.md#set-05) | 10 | Mouth jets, fountain sheets, carvings, bronze and stairs | Uploading |
 | [06 Modeling the dragon](docs/CATALOG.md#set-06) | 4 | Nine-second build sequence and two reflected eye studies | [47.3 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/06-dragon.zip) |
 | [07 Early studies](docs/CATALOG.md#set-07) | 2 | First west-front study and early rain version | [256 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/07-early-studies.zip) |
@@ -28,7 +28,7 @@ Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towar
 
 Use a numbered ZIP for the models. GitHub's Code menu provides scripts and documentation. The additional input archives are only needed to build from source.
 
-[Historical evidence](docs/HISTORY.md)
+[Model gallery](docs/GALLERY.md) · [Historical evidence](docs/HISTORY.md)
 
 ## The zodiac clock
 

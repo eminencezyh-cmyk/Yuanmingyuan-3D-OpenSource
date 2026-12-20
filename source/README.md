@@ -53,7 +53,7 @@ blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P source/X
 早期体块研究不需要单独下载素材。No additional inputs are required.
 
 ```sh
-blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P source/Haiyantang/haiyantang.py
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P source/Haiyantang/haiyantang.py -- save
 ```
 
 ## 复现范围 · Scope
