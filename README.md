@@ -26,9 +26,9 @@
 
 **第一次打开**　建议先取第 01 组，打开 `Haiyantang-Qianlong/Haiyantang.blend`，定位到第 1321 帧看十二水柱齐喷。想单看兽首，请进入 `models/zodiac`。只看辰龙建模过程，下载第 06 组即可。
 
-**只需模型时**　直接下载上表中的 ZIP。GitHub 的绿色 Code 按钮提供脚本和文档。额外的素材包仅供从源码重建使用。
+**只想取一件**　[查看单件下载方法](tools/README.md)。例如从[主分支](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/archive/refs/heads/main.zip)解压目录运行 `python tools/get_one.py 12`，可以只下载 19.6 MiB 的龙首坐像。GitHub 的 Code 按钮提供源码和文档。
 
-[逐件看图](docs/GALLERY.md)　·　[复原依据与取舍](docs/HISTORY.md)　·　[批量下载与校验](tools/README.md)
+[逐件看图](docs/GALLERY.md)　·　[复原依据与取舍](docs/HISTORY.md)　·　[下载与校验工具](tools/README.md)
 
 ## 十二生肖水钟
 

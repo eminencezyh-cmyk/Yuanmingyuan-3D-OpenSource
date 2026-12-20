@@ -18,6 +18,12 @@ python tools/rebuild_rain.py downloads/07-early-studies/Haiyantang-Rain/Rain.ble
 
 最终文件位于 `build/rain/12/Rain60.blend`。每个阶段另存一份可打开的工程。中断后可在命令尾加入 `--resume` 继续。修改源码后如需从头计算，请用 `--out build/rain-new` 选择新目录。源文件只读入。脚本不会下载素材，也不会执行工程中内嵌的 Python 代码。
 
+### 水珠位置 · Surface droplets
+
+默认使用 [beads.npz](beads.npz) 中的十二组静态附着水珠。它来自第 04 组的可编辑网格，按 [CC BY 4.0](../../LICENSE-MODELS.md) 开放。这样可以避免曲面边缘附近的微小计算差异改变水珠数量。改过兽首轮廓后，可用 `--resample-drops --out build/rain-edited` 根据新的表面重新布点。滑动水珠仍由程序生成。
+
+The default build uses the original positions and ring widths of the twelve static bead meshes. This small reference dataset uses the model license. Add `--resample-drops --out build/rain-edited` after changing a head to recompute droplet contacts against the new geometry. Sliding droplets are procedural in both modes.
+
 ## 细节从哪里改
 
 | 内容 | 代码 | 检查方法 |

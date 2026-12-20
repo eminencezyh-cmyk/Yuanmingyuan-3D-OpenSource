@@ -33,6 +33,8 @@ def main():
     parser.add_argument("--out", type=Path, default=ROOT / "build" / "rain")
     parser.add_argument("--blender", default="blender", help="Blender executable")
     parser.add_argument("--threads", type=int, default=6)
+    parser.add_argument("--resample-drops", action="store_true",
+                        help="Recompute the positions of droplets after editing a head")
     parser.add_argument("--resume", action="store_true", help="Reuse completed local stages")
     args = parser.parse_args()
     config = load(RAIN / "stages.json")
@@ -62,6 +64,9 @@ def main():
             state = load(report)
             if state["sha256"] != sha256(target) or state["source_sha256"] != config["base_sha256"]:
                 parser.error(f"Checksum mismatch at {dest}. Choose another --out directory.")
+            mode = "resampled" if args.resample_drops else "reference"
+            if state.get("bead_mode", mode) != mode:
+                parser.error("Choose a fresh --out when changing droplet mode")
             if [p["module"] for p in state.get("passes", [])] != sum(config["steps"][:number], []):
                 parser.error(f"Stage order mismatch in {dest}")
         else:
@@ -73,6 +78,8 @@ def main():
             else:
                 command.extend([str(SRC / "prepare60.py"), "--", "--root", str(dest),
                                 "--media", str(RAIN), "--details", "--jets"])
+            if args.resample_drops and "wetcast" in batch:
+                command.append("--resample-drops")
             subprocess.run(command, cwd=ROOT, check=True)
             if not target.is_file() or not report.is_file() or load(report)["sha256"] != sha256(target):
                 raise RuntimeError(f"Blender did not produce a verified stage at {dest}")

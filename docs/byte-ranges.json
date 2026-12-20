@@ -1,0 +1,315 @@
+{
+  "version": "v1.0.0",
+  "models": {
+    "1": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 12088
+    },
+    "2": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 181287767
+    },
+    "3": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 214829180
+    },
+    "4": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 255794898
+    },
+    "5": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 300290119
+    },
+    "6": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 405311206
+    },
+    "7": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 485202493
+    },
+    "8": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 511167779
+    },
+    "9": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 531398246
+    },
+    "10": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 551740004
+    },
+    "11": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 572655968
+    },
+    "12": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 592916484
+    },
+    "13": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 613428289
+    },
+    "14": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 634044524
+    },
+    "15": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 654884762
+    },
+    "16": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 675279681
+    },
+    "17": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 695443587
+    },
+    "18": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 715756494
+    },
+    "19": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 735939218
+    },
+    "20": {
+      "filename": "01-haiyantang.zip",
+      "archive_bytes": 937814671,
+      "offset": 756534970
+    },
+    "21": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 12624
+    },
+    "22": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 239409279
+    },
+    "23": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 285481694
+    },
+    "24": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 322844863
+    },
+    "25": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 371880454
+    },
+    "26": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 515982082
+    },
+    "27": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 647909295
+    },
+    "28": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 687166702
+    },
+    "29": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 754731395
+    },
+    "30": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 792056807
+    },
+    "31": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 817519520
+    },
+    "32": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 842201989
+    },
+    "33": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 866852004
+    },
+    "34": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 891528151
+    },
+    "35": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 916183103
+    },
+    "36": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 940839649
+    },
+    "37": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 965528450
+    },
+    "38": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 990185743
+    },
+    "39": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 1014863356
+    },
+    "40": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 1039507952
+    },
+    "41": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 1064174040
+    },
+    "42": {
+      "filename": "02-dashuifa.zip",
+      "archive_bytes": 1114349562,
+      "offset": 1089260025
+    },
+    "43": {
+      "filename": "03-xiyanglou.zip",
+      "archive_bytes": 368581144,
+      "offset": 8489
+    },
+    "44": {
+      "filename": "03-xiyanglou.zip",
+      "archive_bytes": 368581144,
+      "offset": 350323030
+    },
+    "45": {
+      "filename": "04-rain-studio.zip",
+      "archive_bytes": 1389712451,
+      "offset": 8570
+    },
+    "47": {
+      "filename": "04-rain-studio.zip",
+      "archive_bytes": 1389712451,
+      "offset": 783082267
+    },
+    "46": {
+      "filename": "05-rain-details.zip",
+      "archive_bytes": 1412935820,
+      "offset": 10153
+    },
+    "48": {
+      "filename": "05-rain-details.zip",
+      "archive_bytes": 1412935820,
+      "offset": 178954208
+    },
+    "49": {
+      "filename": "05-rain-details.zip",
+      "archive_bytes": 1412935820,
+      "offset": 295370060
+    },
+    "50": {
+      "filename": "05-rain-details.zip",
+      "archive_bytes": 1412935820,
+      "offset": 379380327
+    },
+    "51": {
+      "filename": "05-rain-details.zip",
+      "archive_bytes": 1412935820,
+      "offset": 463973350
+    },
+    "52": {
+      "filename": "05-rain-details.zip",
+      "archive_bytes": 1412935820,
+      "offset": 547392406
+    },
+    "53": {
+      "filename": "05-rain-details.zip",
+      "archive_bytes": 1412935820,
+      "offset": 699188420
+    },
+    "54": {
+      "filename": "05-rain-details.zip",
+      "archive_bytes": 1412935820,
+      "offset": 911280795
+    },
+    "55": {
+      "filename": "05-rain-details.zip",
+      "archive_bytes": 1412935820,
+      "offset": 1007327408
+    },
+    "56": {
+      "filename": "05-rain-details.zip",
+      "archive_bytes": 1412935820,
+      "offset": 1194731987
+    },
+    "57": {
+      "filename": "06-dragon.zip",
+      "archive_bytes": 49619995,
+      "offset": 8969
+    },
+    "58": {
+      "filename": "06-dragon.zip",
+      "archive_bytes": 49619995,
+      "offset": 6119523
+    },
+    "59": {
+      "filename": "06-dragon.zip",
+      "archive_bytes": 49619995,
+      "offset": 12228183
+    },
+    "60": {
+      "filename": "06-dragon.zip",
+      "archive_bytes": 49619995,
+      "offset": 22290503
+    },
+    "61": {
+      "filename": "07-early-studies.zip",
+      "archive_bytes": 267951785,
+      "offset": 8327
+    },
+    "62": {
+      "filename": "07-early-studies.zip",
+      "archive_bytes": 267951785,
+      "offset": 19716854
+    }
+  }
+}

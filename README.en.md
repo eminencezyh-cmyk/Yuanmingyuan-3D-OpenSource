@@ -26,7 +26,7 @@ Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towar
 
 **First visit**　Open `Haiyantang-Qianlong/Haiyantang.blend` from set 01. Go to frame 1321 for the noon fountain. Individual animals are in `models/zodiac`. For the nine-second dragon demonstration alone, get set 06.
 
-Use a numbered ZIP for the models. GitHub's Code menu provides scripts and documentation. The additional input archives are only needed to build from source.
+**One model only**　From a current main-branch checkout, `python tools/get_one.py 12` retrieves the 19.6 MiB seated dragon. See the [single-file guide](tools/README.md) for details. GitHub's Code menu provides scripts and documentation. The additional input archives are only needed to build from source.
 
 [Model gallery](docs/GALLERY.md) · [Historical evidence](docs/HISTORY.md) · [Download tools](tools/README.md)
 

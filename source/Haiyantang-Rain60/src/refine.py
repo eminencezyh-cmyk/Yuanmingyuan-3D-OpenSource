@@ -4,6 +4,7 @@ import bpy,sys,hashlib,json,importlib,shutil,os,argparse,time
 assert bpy.app.background and not bpy.context.preferences.filepaths.use_scripts_auto_execute
 sys.path.insert(0,str(Path(__file__).parent.resolve()))
 p=argparse.ArgumentParser();p.add_argument('--dest',type=Path,required=True);p.add_argument('--media',type=Path,required=True)
+p.add_argument('--resample-drops', action='store_true')
 p.add_argument('--stages',required=True,nargs='+');a=p.parse_args(sys.argv[sys.argv.index('--')+1:])
 def digest(f):
     with f.open('rb')as fp:return hashlib.file_digest(fp,'sha256').hexdigest()
@@ -22,6 +23,9 @@ assert [rec['module'] for rec in history]+a.stages == ORDER[:len(history)+len(a.
 for mod in a.stages:
     assert mod.isidentifier() and mod not in meta['changes']
     st=time.perf_counter();m=importlib.import_module(mod)
+    if mod == 'wetcast':
+        m.USE_REFERENCE_BEADS = not a.resample_drops
+        meta['bead_mode'] = 'resampled' if a.resample_drops else 'reference'
     report=m.apply(s,new,a.media.resolve())
     print('PASS',mod,report,round(time.perf_counter()-st,3),flush=True)
     meta['changes'][mod]=report

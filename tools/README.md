@@ -6,6 +6,24 @@
 
 Download a ZIP manually from Releases or use Python 3.10+ from the repository root. No additional Python packages are needed. The commands below handle the seven model archives only. See the [build guide](../source/README.md) for optional source inputs.
 
+## 只取一个模型 · Retrieve one model
+
+在[模型目录](../docs/CATALOG.md)中查 ID，或运行下列命令。文件 ID 是 01–62，指向某份 .blend。分包编号是 01–07，指向整个 ZIP。
+
+The first command lists individual IDs. The second searches for a dragon. The final command gets just the seated dragon and the nine-second animation, keeping their original paths under `downloads/selected`.
+
+```sh
+python tools/get_one.py --list
+python tools/get_one.py --find dragon
+python tools/get_one.py 12 57
+```
+
+例如 `12` 是海晏堂独立龙首坐像，`57` 是 9 秒辰龙建模演示。默认把选中的工程、许可与署名文件放在 `downloads/selected`。选 `44` 时会自动补齐同目录的西洋楼场景 `43`。对已有 ZIP 也可用 `python tools/get_one.py 12 --local downloads` 离线提取。
+
+分包采用 ZIP 的存储模式。工具按[文件位置](../docs/byte-ranges.json)请求所需字节，再按[目录](../docs/catalog.json)中的 SHA-256 核验。如果网络不支持分段读取，使用下方的整包下载命令。模型被重新打包后，原始字节位置可能失效。
+
+The tool requests exact byte ranges from the stored ZIP entries and verifies the SHA-256 of each file. If your network does not support partial downloads, use the full archive commands below. ID 44 automatically includes its linked master, ID 43. For offline extraction from existing ZIP files, use `--local downloads`.
+
 ## 浏览分包 · List available sets
 
 ```sh
@@ -49,3 +67,23 @@ No network connection is made in this mode. Replace `all` with the desired numbe
 - [雨景额外素材的校验值](../docs/rain-inputs.sha256)
 - [预览所用机位与帧号](../docs/preview-frames.json)
 - [从早期工程重建雨景](../source/Haiyantang-Rain60/README.md)
+
+## 用 Blender 再检查 · Check extracted scenes in Blender
+
+```sh
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P tools/check_models.py -- --root downloads --sets 01 06
+```
+
+这一步用于完整解压的原始分包，省略 `--sets 01 06` 则检查七组。只读打开场景，核对几何数量、相机、帧号、贴图和链接库。第 04 组额外逐帧核对 35 段三维镜头的来源与切换。已修改或另存的工程会产生不同的文件摘要。
+
+This read-only Blender check expects entire extracted sets. Omit `--sets 01 06` to audit every set. It checks geometry counts, cameras, frames, packed textures and library links. For set 04 it checks the source mapping of every frame across all 35 shots. Run it on unmodified archives.
+
+## 生成离线图册 · Build the offline atlas
+
+```sh
+python tools/build_atlas.py
+```
+
+用浏览器打开 `build/Yuanmingyuan-Atlas.html`。图像和目录都在一个文件里，离线可搜索和筛选。下载模型和查看资料来源需要网络连接。
+
+Open `build/Yuanmingyuan-Atlas.html` in a browser. All previews and search data are embedded. Only downloads and external source links need a connection.

@@ -2,6 +2,10 @@
 
 [项目主页](../README.md) · [English](../README.en.md) · [版本下载](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases) · [JSON](catalog.json) · [SHA-256](SHA256SUMS.txt)
 
+**单件下载**　取得[主分支源码](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/archive/refs/heads/main.zip)并解压，在仓库根目录运行 `python tools/get_one.py 12`，其中 12 是下表的 ID。可一次指定多个编号。详见[下载指南](../tools/README.md)。
+
+Use the ID with `python tools/get_one.py 12` from a main-branch checkout to download an individual file. Set numbers and file IDs are independent.
+
 62 份文件分为七组。按文件名在对应 ZIP 中寻找工程。每份文件附所属场景、相机及几何统计，完整信息见 JSON。
 
 Find each file inside its numbered archive. **Faces** counts stored mesh polygons once per data-block, before modifiers. **Images** includes packed images from linked libraries. Figures overlap across study files, so adding them would count the same geometry multiple times.
@@ -20,28 +24,28 @@ Find each file inside its numbered archive. **Faces** counts stored mesh polygon
 
 Open Haiyantang-Qianlong/Haiyantang.blend. Try frame 1321 for the noon jets. Individual figures are in models/zodiac. Use study/Water-Clock.blend for a 42-second time demonstration. The clock in collection W00 has a manual_seconds control.
 
-| 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
-| --- | --- | ---: | ---: | ---: |
-| 海晏堂 · 午正<br>Haiyantang, noon | `Haiyantang-Qianlong/Haiyantang.blend` | 3,057,000 | 17 | 172.9 |
-| 西楼 · 十一间<br>Main hall, eleven bays | `Haiyantang-Qianlong/models/01-Hall.blend` | 292,041 | 7 | 32.0 |
-| 锡海 · 水车房与连廊<br>Reservoir and pump house | `Haiyantang-Qianlong/models/02-Reservoir.blend` | 220,715 | 11 | 39.1 |
-| 十二时辰 · 兽首人身<br>Zodiac ensemble | `Haiyantang-Qianlong/models/03-Zodiac.blend` | 777,277 | 3 | 42.4 |
-| 西面水法 · 石蚌与水力钟<br>Fountain and terraces | `Haiyantang-Qianlong/models/04-Fountain.blend` | 1,495,710 | 6 | 100.2 |
-| 园林 · 东西庭<br>Garden and forecourt | `Haiyantang-Qianlong/models/05-Garden.blend` | 1,048,534 | 14 | 76.2 |
-| 贝壳与双鱼 · 单体<br>Giant shell and twin fish | `Haiyantang-Qianlong/models/06-Shell.blend` | 104,617 | 5 | 24.8 |
-| 生肖坐像 · 鼠<br>Zodiac · Rat | `Haiyantang-Qianlong/models/zodiac/01-鼠.blend` | 58,358 | 3 | 19.3 |
-| 生肖坐像 · 牛<br>Zodiac · Ox | `Haiyantang-Qianlong/models/zodiac/02-牛.blend` | 61,380 | 3 | 19.4 |
-| 生肖坐像 · 虎<br>Zodiac · Tiger | `Haiyantang-Qianlong/models/zodiac/03-虎.blend` | 78,299 | 3 | 19.9 |
-| 生肖坐像 · 兔<br>Zodiac · Rabbit | `Haiyantang-Qianlong/models/zodiac/04-兔.blend` | 59,381 | 3 | 19.3 |
-| 生肖坐像 · 龙<br>Zodiac · Dragon | `Haiyantang-Qianlong/models/zodiac/05-龙.blend` | 66,890 | 3 | 19.6 |
-| 生肖坐像 · 蛇<br>Zodiac · Snake | `Haiyantang-Qianlong/models/zodiac/06-蛇.blend` | 68,934 | 3 | 19.7 |
-| 生肖坐像 · 马<br>Zodiac · Horse | `Haiyantang-Qianlong/models/zodiac/07-马.blend` | 76,620 | 3 | 19.9 |
-| 生肖坐像 · 羊<br>Zodiac · Goat | `Haiyantang-Qianlong/models/zodiac/08-羊.blend` | 62,994 | 3 | 19.5 |
-| 生肖坐像 · 猴<br>Zodiac · Monkey | `Haiyantang-Qianlong/models/zodiac/09-猴.blend` | 56,822 | 3 | 19.2 |
-| 生肖坐像 · 鸡<br>Zodiac · Rooster | `Haiyantang-Qianlong/models/zodiac/10-鸡.blend` | 61,539 | 3 | 19.4 |
-| 生肖坐像 · 狗<br>Zodiac · Dog | `Haiyantang-Qianlong/models/zodiac/11-狗.blend` | 57,084 | 3 | 19.2 |
-| 生肖坐像 · 猪<br>Zodiac · Pig | `Haiyantang-Qianlong/models/zodiac/12-猪.blend` | 68,976 | 3 | 19.6 |
-| 十二时辰 · 固定机位<br>Water clock demonstration | `Haiyantang-Qianlong/study/Water-Clock.blend` | 3,057,000 | 17 | 172.9 |
+| ID | 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
+| ---: | --- | --- | ---: | ---: | ---: |
+| 01 | 海晏堂 · 午正<br>Haiyantang, noon | `Haiyantang-Qianlong/Haiyantang.blend` | 3,057,000 | 17 | 172.9 |
+| 02 | 西楼 · 十一间<br>Main hall, eleven bays | `Haiyantang-Qianlong/models/01-Hall.blend` | 292,041 | 7 | 32.0 |
+| 03 | 锡海 · 水车房与连廊<br>Reservoir and pump house | `Haiyantang-Qianlong/models/02-Reservoir.blend` | 220,715 | 11 | 39.1 |
+| 04 | 十二时辰 · 兽首人身<br>Zodiac ensemble | `Haiyantang-Qianlong/models/03-Zodiac.blend` | 777,277 | 3 | 42.4 |
+| 05 | 西面水法 · 石蚌与水力钟<br>Fountain and terraces | `Haiyantang-Qianlong/models/04-Fountain.blend` | 1,495,710 | 6 | 100.2 |
+| 06 | 园林 · 东西庭<br>Garden and forecourt | `Haiyantang-Qianlong/models/05-Garden.blend` | 1,048,534 | 14 | 76.2 |
+| 07 | 贝壳与双鱼 · 单体<br>Giant shell and twin fish | `Haiyantang-Qianlong/models/06-Shell.blend` | 104,617 | 5 | 24.8 |
+| 08 | 生肖坐像 · 鼠<br>Zodiac · Rat | `Haiyantang-Qianlong/models/zodiac/01-鼠.blend` | 58,358 | 3 | 19.3 |
+| 09 | 生肖坐像 · 牛<br>Zodiac · Ox | `Haiyantang-Qianlong/models/zodiac/02-牛.blend` | 61,380 | 3 | 19.4 |
+| 10 | 生肖坐像 · 虎<br>Zodiac · Tiger | `Haiyantang-Qianlong/models/zodiac/03-虎.blend` | 78,299 | 3 | 19.9 |
+| 11 | 生肖坐像 · 兔<br>Zodiac · Rabbit | `Haiyantang-Qianlong/models/zodiac/04-兔.blend` | 59,381 | 3 | 19.3 |
+| 12 | 生肖坐像 · 龙<br>Zodiac · Dragon | `Haiyantang-Qianlong/models/zodiac/05-龙.blend` | 66,890 | 3 | 19.6 |
+| 13 | 生肖坐像 · 蛇<br>Zodiac · Snake | `Haiyantang-Qianlong/models/zodiac/06-蛇.blend` | 68,934 | 3 | 19.7 |
+| 14 | 生肖坐像 · 马<br>Zodiac · Horse | `Haiyantang-Qianlong/models/zodiac/07-马.blend` | 76,620 | 3 | 19.9 |
+| 15 | 生肖坐像 · 羊<br>Zodiac · Goat | `Haiyantang-Qianlong/models/zodiac/08-羊.blend` | 62,994 | 3 | 19.5 |
+| 16 | 生肖坐像 · 猴<br>Zodiac · Monkey | `Haiyantang-Qianlong/models/zodiac/09-猴.blend` | 56,822 | 3 | 19.2 |
+| 17 | 生肖坐像 · 鸡<br>Zodiac · Rooster | `Haiyantang-Qianlong/models/zodiac/10-鸡.blend` | 61,539 | 3 | 19.4 |
+| 18 | 生肖坐像 · 狗<br>Zodiac · Dog | `Haiyantang-Qianlong/models/zodiac/11-狗.blend` | 57,084 | 3 | 19.2 |
+| 19 | 生肖坐像 · 猪<br>Zodiac · Pig | `Haiyantang-Qianlong/models/zodiac/12-猪.blend` | 68,976 | 3 | 19.6 |
+| 20 | 十二时辰 · 固定机位<br>Water clock demonstration | `Haiyantang-Qianlong/study/Water-Clock.blend` | 3,057,000 | 17 | 172.9 |
 
 <a id="set-02"></a>
 
@@ -53,30 +57,30 @@ Open Haiyantang-Qianlong/Haiyantang.blend. Try frame 1321 for the noon jets. Ind
 
 Start at Dashuifa-Qianlong/Dashuifa.blend and try frame 819. Separate architectural studies are under models. The casts folder holds the stag, ten hounds and two curled-tail bronzes.
 
-| 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
-| --- | --- | ---: | ---: | ---: |
-| 大水法 · 逐鹿<br>The Great Fountain | `Dashuifa-Qianlong/Dashuifa.blend` | 4,892,067 | 17 | 228.3 |
-| 远瀛观 · 高台与正殿<br>Yuanyingguan | `Dashuifa-Qianlong/models/01-Yuanyingguan.blend` | 646,969 | 9 | 43.9 |
-| 石龛 · 蚌冠与七折跌水<br>Stone niche and cascades | `Dashuifa-Qianlong/models/02-Niche.blend` | 428,682 | 5 | 35.6 |
-| 十犬逐鹿 · 十三尊合组<br>The chase, complete group | `Dashuifa-Qianlong/models/03-Hunt.blend` | 761,462 | 5 | 46.8 |
-| 大水法 · 三池全套<br>Three fountain pools | `Dashuifa-Qianlong/models/04-Fountains.blend` | 2,149,947 | 12 | 137.4 |
-| 御苑 · 甬路、山石和树木<br>Garden and paths | `Dashuifa-Qianlong/models/05-Garden.blend` | 1,844,819 | 17 | 125.8 |
-| 观水法 · 石屏与御座<br>Guanshuifa and throne | `Dashuifa-Qianlong/models/06-Guanshuifa.blend` | 353,041 | 9 | 37.4 |
-| 两塔 · 十三级石塔与莲花泉<br>Twin fountain towers | `Dashuifa-Qianlong/models/07-Towers.blend` | 510,330 | 4 | 64.4 |
-| 北院 · 五库与七路<br>Northern court and stores | `Dashuifa-Qianlong/models/08-Stores.blend` | 101,669 | 11 | 35.6 |
-| D01 · 梅花公鹿<br>Sika stag | `Dashuifa-Qianlong/models/casts/D01-梅花公鹿.blend` | 79,444 | 5 | 24.3 |
-| D02 · 西北内猎犬<br>Inner NW hound | `Dashuifa-Qianlong/models/casts/D02-西北内猎犬.blend` | 55,342 | 5 | 23.5 |
-| D03 · 西北外猎犬<br>Outer NW hound | `Dashuifa-Qianlong/models/casts/D03-西北外猎犬.blend` | 54,626 | 5 | 23.5 |
-| D04 · 西中列猎犬<br>Middle west hound | `Dashuifa-Qianlong/models/casts/D04-西中列猎犬.blend` | 55,372 | 5 | 23.5 |
-| D05 · 西南内猎犬<br>Inner SW hound | `Dashuifa-Qianlong/models/casts/D05-西南内猎犬.blend` | 54,312 | 5 | 23.5 |
-| D06 · 西南外猎犬<br>Outer SW hound | `Dashuifa-Qianlong/models/casts/D06-西南外猎犬.blend` | 54,582 | 5 | 23.5 |
-| D07 · 东北内猎犬<br>Inner NE hound | `Dashuifa-Qianlong/models/casts/D07-东北内猎犬.blend` | 55,344 | 5 | 23.5 |
-| D08 · 东北外猎犬<br>Outer NE hound | `Dashuifa-Qianlong/models/casts/D08-东北外猎犬.blend` | 54,700 | 5 | 23.5 |
-| D09 · 东中列猎犬<br>Middle east hound | `Dashuifa-Qianlong/models/casts/D09-东中列猎犬.blend` | 55,276 | 5 | 23.5 |
-| D10 · 东南内猎犬<br>Inner SE hound | `Dashuifa-Qianlong/models/casts/D10-东南内猎犬.blend` | 54,216 | 5 | 23.5 |
-| D11 · 东南外猎犬<br>Outer SE hound | `Dashuifa-Qianlong/models/casts/D11-东南外猎犬.blend` | 54,806 | 5 | 23.5 |
-| D12 · 西端卷尾铜兽<br>Western curled-tail bronze | `Dashuifa-Qianlong/models/casts/D12-西端卷尾铜兽.blend` | 66,802 | 5 | 23.9 |
-| D13 · 东端卷尾铜兽<br>Eastern curled-tail bronze | `Dashuifa-Qianlong/models/casts/D13-东端卷尾铜兽.blend` | 66,640 | 5 | 23.9 |
+| ID | 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
+| ---: | --- | --- | ---: | ---: | ---: |
+| 21 | 大水法 · 逐鹿<br>The Great Fountain | `Dashuifa-Qianlong/Dashuifa.blend` | 4,892,067 | 17 | 228.3 |
+| 22 | 远瀛观 · 高台与正殿<br>Yuanyingguan | `Dashuifa-Qianlong/models/01-Yuanyingguan.blend` | 646,969 | 9 | 43.9 |
+| 23 | 石龛 · 蚌冠与七折跌水<br>Stone niche and cascades | `Dashuifa-Qianlong/models/02-Niche.blend` | 428,682 | 5 | 35.6 |
+| 24 | 十犬逐鹿 · 十三尊合组<br>The chase, complete group | `Dashuifa-Qianlong/models/03-Hunt.blend` | 761,462 | 5 | 46.8 |
+| 25 | 大水法 · 三池全套<br>Three fountain pools | `Dashuifa-Qianlong/models/04-Fountains.blend` | 2,149,947 | 12 | 137.4 |
+| 26 | 御苑 · 甬路、山石和树木<br>Garden and paths | `Dashuifa-Qianlong/models/05-Garden.blend` | 1,844,819 | 17 | 125.8 |
+| 27 | 观水法 · 石屏与御座<br>Guanshuifa and throne | `Dashuifa-Qianlong/models/06-Guanshuifa.blend` | 353,041 | 9 | 37.4 |
+| 28 | 两塔 · 十三级石塔与莲花泉<br>Twin fountain towers | `Dashuifa-Qianlong/models/07-Towers.blend` | 510,330 | 4 | 64.4 |
+| 29 | 北院 · 五库与七路<br>Northern court and stores | `Dashuifa-Qianlong/models/08-Stores.blend` | 101,669 | 11 | 35.6 |
+| 30 | D01 · 梅花公鹿<br>Sika stag | `Dashuifa-Qianlong/models/casts/D01-梅花公鹿.blend` | 79,444 | 5 | 24.3 |
+| 31 | D02 · 西北内猎犬<br>Inner NW hound | `Dashuifa-Qianlong/models/casts/D02-西北内猎犬.blend` | 55,342 | 5 | 23.5 |
+| 32 | D03 · 西北外猎犬<br>Outer NW hound | `Dashuifa-Qianlong/models/casts/D03-西北外猎犬.blend` | 54,626 | 5 | 23.5 |
+| 33 | D04 · 西中列猎犬<br>Middle west hound | `Dashuifa-Qianlong/models/casts/D04-西中列猎犬.blend` | 55,372 | 5 | 23.5 |
+| 34 | D05 · 西南内猎犬<br>Inner SW hound | `Dashuifa-Qianlong/models/casts/D05-西南内猎犬.blend` | 54,312 | 5 | 23.5 |
+| 35 | D06 · 西南外猎犬<br>Outer SW hound | `Dashuifa-Qianlong/models/casts/D06-西南外猎犬.blend` | 54,582 | 5 | 23.5 |
+| 36 | D07 · 东北内猎犬<br>Inner NE hound | `Dashuifa-Qianlong/models/casts/D07-东北内猎犬.blend` | 55,344 | 5 | 23.5 |
+| 37 | D08 · 东北外猎犬<br>Outer NE hound | `Dashuifa-Qianlong/models/casts/D08-东北外猎犬.blend` | 54,700 | 5 | 23.5 |
+| 38 | D09 · 东中列猎犬<br>Middle east hound | `Dashuifa-Qianlong/models/casts/D09-东中列猎犬.blend` | 55,276 | 5 | 23.5 |
+| 39 | D10 · 东南内猎犬<br>Inner SE hound | `Dashuifa-Qianlong/models/casts/D10-东南内猎犬.blend` | 54,216 | 5 | 23.5 |
+| 40 | D11 · 东南外猎犬<br>Outer SE hound | `Dashuifa-Qianlong/models/casts/D11-东南外猎犬.blend` | 54,806 | 5 | 23.5 |
+| 41 | D12 · 西端卷尾铜兽<br>Western curled-tail bronze | `Dashuifa-Qianlong/models/casts/D12-西端卷尾铜兽.blend` | 66,802 | 5 | 23.9 |
+| 42 | D13 · 东端卷尾铜兽<br>Eastern curled-tail bronze | `Dashuifa-Qianlong/models/casts/D13-东端卷尾铜兽.blend` | 66,640 | 5 | 23.9 |
 
 <a id="set-03"></a>
 
@@ -88,10 +92,10 @@ Start at Dashuifa-Qianlong/Dashuifa.blend and try frame 819. Separate architectu
 
 Keep both files together. Xiyanglou-Qianlong/Xiyanglou.blend contains both courtyards. Seven-Views.blend links it. Step through frames 1321–1327 in camera view to compare engravings 10–16. Reference overlays are viewport-only.
 
-| 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
-| --- | --- | ---: | ---: | ---: |
-| 西洋楼 · 两院联览<br>Linked courtyards | `Xiyanglou-Qianlong/Xiyanglou.blend` | 7,898,799 | 17 | 334.1 |
-| 乾隆七图 · 对读<br>Seven engraving comparisons | `Xiyanglou-Qianlong/Seven-Views.blend` | 7,898,799 | 24 | 17.4 |
+| ID | 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
+| ---: | --- | --- | ---: | ---: | ---: |
+| 43 | 西洋楼 · 两院联览<br>Linked courtyards | `Xiyanglou-Qianlong/Xiyanglou.blend` | 7,898,799 | 17 | 334.1 |
+| 44 | 乾隆七图 · 对读<br>Seven engraving comparisons | `Xiyanglou-Qianlong/Seven-Views.blend` | 7,898,799 | 24 | 17.4 |
 
 <a id="set-04"></a>
 
@@ -103,10 +107,10 @@ Keep both files together. Xiyanglou-Qianlong/Xiyanglou.blend contains both court
 
 Open Haiyantang-Rain60/Rain-F12.blend and choose the scene containing “96 秒三维联剪”. The 35 shots span frames 1–5760 at 60 fps. Try frame 4921 for the noon jets. Edit the source scenes to change camera or geometry. Rain60.blend is the 50-second base scene.
 
-| 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
-| --- | --- | ---: | ---: | ---: |
-| 雨落海晏堂 · 35 镜与四个场景<br>Rain, 35-shot edit and three source scenes | `Haiyantang-Rain60/Rain-F12.blend` | 19,005,596 | 34 | 746.8 |
-| 雨落海晏堂 · 午正<br>Rain, 50-second base scene | `Haiyantang-Rain60/Rain60.blend` | 12,975,473 | 34 | 578.5 |
+| ID | 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
+| ---: | --- | --- | ---: | ---: | ---: |
+| 45 | 雨落海晏堂 · 35 镜与四个场景<br>Rain, 35-shot edit and three source scenes | `Haiyantang-Rain60/Rain-F12.blend` | 19,005,596 | 34 | 746.8 |
+| 47 | 雨落海晏堂 · 午正<br>Rain, 50-second base scene | `Haiyantang-Rain60/Rain60.blend` | 12,975,473 | 34 | 578.5 |
 
 <a id="set-05"></a>
 
@@ -118,18 +122,18 @@ Outlets.blend 重点展示兽首口腔与射流。models 中是四份独立组�
 
 Outlets.blend focuses on the mouths and jets. Four stand-alone components are under models. Switch between three scenes in long/Water-Study.blend. The four views in long/Carvings.blend start at frames 1, 133, 283 and 421. Compare the three Fountain iterations separately.
 
-| 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
-| --- | --- | ---: | ---: | ---: |
-| 海晏堂 · 口内起水<br>Mouth and jet studies | `Haiyantang-Rain60/Outlets.blend` | 2,697,366 | 10 | 170.7 |
-| 西楼细部 · 石作与铜铸<br>Stone and bronze details | `Haiyantang-Rain60/long/Carvings.blend` | 2,440,154 | 12 | 111.0 |
-| 石上悬泉 · 边缘研究<br>Fountain edge study | `Haiyantang-Rain60/long/Fountain-Edges.blend` | 1,903,011 | 10 | 80.1 |
-| 石上悬泉 · 流态研究<br>Fountain flow study | `Haiyantang-Rain60/long/Fountain-Flow.blend` | 1,903,011 | 10 | 80.7 |
-| 石上悬泉 · 基础版本<br>Fountain, base study | `Haiyantang-Rain60/long/Fountain.blend` | 1,903,011 | 10 | 79.6 |
-| 三处水法 · 石蚌、抱梯与石狮<br>Three water features | `Haiyantang-Rain60/long/Water-Study.blend` | 2,757,407 | 20 | 144.8 |
-| 海晏堂 · 水池、抱梯、石蚌与射流<br>Pool, terraces and jets | `Haiyantang-Rain60/models/Fountain.blend` | 2,851,864 | 23 | 202.3 |
-| 海晏堂 · 园林与院墙<br>Garden and walls in rain | `Haiyantang-Rain60/models/Garden.blend` | 1,538,239 | 16 | 91.6 |
-| 海晏堂 · 正楼与蓄水楼<br>Hall and reservoir in rain | `Haiyantang-Rain60/models/Hall.blend` | 4,158,066 | 19 | 178.7 |
-| 十二生肖 · 铜首石身与须弥座<br>Zodiac figures in rain | `Haiyantang-Rain60/models/Zodiac.blend` | 4,209,098 | 11 | 208.1 |
+| ID | 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
+| ---: | --- | --- | ---: | ---: | ---: |
+| 46 | 海晏堂 · 口内起水<br>Mouth and jet studies | `Haiyantang-Rain60/Outlets.blend` | 2,697,366 | 10 | 170.7 |
+| 48 | 西楼细部 · 石作与铜铸<br>Stone and bronze details | `Haiyantang-Rain60/long/Carvings.blend` | 2,440,154 | 12 | 111.0 |
+| 49 | 石上悬泉 · 边缘研究<br>Fountain edge study | `Haiyantang-Rain60/long/Fountain-Edges.blend` | 1,903,011 | 10 | 80.1 |
+| 50 | 石上悬泉 · 流态研究<br>Fountain flow study | `Haiyantang-Rain60/long/Fountain-Flow.blend` | 1,903,011 | 10 | 80.7 |
+| 51 | 石上悬泉 · 基础版本<br>Fountain, base study | `Haiyantang-Rain60/long/Fountain.blend` | 1,903,011 | 10 | 79.6 |
+| 52 | 三处水法 · 石蚌、抱梯与石狮<br>Three water features | `Haiyantang-Rain60/long/Water-Study.blend` | 2,757,407 | 20 | 144.8 |
+| 53 | 海晏堂 · 水池、抱梯、石蚌与射流<br>Pool, terraces and jets | `Haiyantang-Rain60/models/Fountain.blend` | 2,851,864 | 23 | 202.3 |
+| 54 | 海晏堂 · 园林与院墙<br>Garden and walls in rain | `Haiyantang-Rain60/models/Garden.blend` | 1,538,239 | 16 | 91.6 |
+| 55 | 海晏堂 · 正楼与蓄水楼<br>Hall and reservoir in rain | `Haiyantang-Rain60/models/Hall.blend` | 4,158,066 | 19 | 178.7 |
+| 56 | 十二生肖 · 铜首石身与须弥座<br>Zodiac figures in rain | `Haiyantang-Rain60/models/Zodiac.blend` | 4,209,098 | 11 | 208.1 |
 
 <a id="set-06"></a>
 
@@ -141,12 +145,12 @@ Outlets.blend focuses on the mouths and jets. Four stand-alone components are un
 
 Open Haiyantang-Dragon/Dragon.blend and step through frames 1–540. Inspect the finished bronze at frame 476. src/Dragon-Cycles.blend is the render scene. The two additional eye studies use different reflections. The nine-second sequence visualizes the modeling process.
 
-| 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
-| --- | --- | ---: | ---: | ---: |
-| 辰龙 · 成形演示<br>Dragon modeling demonstration | `Haiyantang-Dragon/Dragon.blend` | 87,625 | 0 | 5.8 |
-| 辰龙 · Cycles 出图<br>Dragon render scene | `Haiyantang-Dragon/src/Dragon-Cycles.blend` | 87,625 | 0 | 5.8 |
-| 辰龙入画 · 龙睛映瓦<br>Eye study · roof reflection | `Haiyantang-Overture/edit/Blender/辰龙_龙睛映瓦.blend` | 87,625 | 1 | 9.6 |
-| 辰龙入画 · 龙睛入园<br>Eye study · garden reflection | `Haiyantang-Overture-R2/edit/Blender/辰龙_龙睛入园.blend` | 87,625 | 1 | 26.1 |
+| ID | 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
+| ---: | --- | --- | ---: | ---: | ---: |
+| 57 | 辰龙 · 成形演示<br>Dragon modeling demonstration | `Haiyantang-Dragon/Dragon.blend` | 87,625 | 0 | 5.8 |
+| 58 | 辰龙 · Cycles 出图<br>Dragon render scene | `Haiyantang-Dragon/src/Dragon-Cycles.blend` | 87,625 | 0 | 5.8 |
+| 59 | 辰龙入画 · 龙睛映瓦<br>Eye study · roof reflection | `Haiyantang-Overture/edit/Blender/辰龙_龙睛映瓦.blend` | 87,625 | 1 | 9.6 |
+| 60 | 辰龙入画 · 龙睛入园<br>Eye study · garden reflection | `Haiyantang-Overture-R2/edit/Blender/辰龙_龙睛入园.blend` | 87,625 | 1 | 26.1 |
 
 <a id="set-07"></a>
 
@@ -158,7 +162,7 @@ Haiyantang/Haiyantang.blend 是早期西面布局，Haiyantang-Rain/Rain.blend �
 
 Haiyantang/Haiyantang.blend is an early west-front study. Haiyantang-Rain/Rain.blend explores rain. Compare them to sets 01 and 04 to trace the development of the materials and geometry.
 
-| 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
-| --- | --- | ---: | ---: | ---: |
-| 海晏堂 · 初版西面<br>Early west facade | `Haiyantang/Haiyantang.blend` | 584,935 | 0 | 18.8 |
-| 雨时 · 初版场景<br>Early rain scene | `Haiyantang-Rain/Rain.blend` | 4,444,066 | 25 | 236.7 |
+| ID | 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
+| ---: | --- | --- | ---: | ---: | ---: |
+| 61 | 海晏堂 · 初版西面<br>Early west facade | `Haiyantang/Haiyantang.blend` | 584,935 | 0 | 18.8 |
+| 62 | 雨时 · 初版场景<br>Early rain scene | `Haiyantang-Rain/Rain.blend` | 4,444,066 | 25 | 236.7 |

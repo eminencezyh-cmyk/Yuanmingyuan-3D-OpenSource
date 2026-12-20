@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none';">
+<title>圆明园西洋楼 · 模型图册 | Yuanmingyuan</title>
+<style>
+:root{--ink:#183433;--muted:#566765;--paper:#f7f5ef;--brass:#9a6636;--line:#d8d9cf;--serif:"STSong","Songti SC","Noto Serif SC","SimSun",Georgia,serif;--sans:system-ui,"Microsoft YaHei","PingFang SC",sans-serif}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;scroll-behavior:smooth}
+body{margin:0;line-height:1.55}
+button,a,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+button,a{touch-action:manipulation}
+button:focus-visible, a:focus-visible, select:focus-visible,input:focus-visible{outline:3px solid #cf8c42;outline-offset:4px}
+a{text-decoration-thickness:1px;text-underline-offset:.2em}
+.shell{width:calc(100% - clamp(32px,8vw,152px));max-width:1570px;margin-inline:auto}
+.mast{display:flex;gap:24px;align-items:center;justify-content:space-between;padding:22px 0}
+.mark{display:flex;gap:13px;align-items:center}
+.seal{width:38px;height:38px;flex-shrink:0;color:#8a4c36}
+.mark b{display:block;font-size:17px;font-weight:560;letter-spacing:.12em}
+.mark small{display:block;letter-spacing:.22em;font-size:10px;color:var(--muted)}
+.nav{display:flex;gap:24px;align-items:center;font-size:14px}
+.nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
+#language{padding:6px 13px;border:1px solid #bcc4b8;border-radius:2px}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--ink);color:#fff;display:flex;align-items:flex-end;min-height:clamp(318px,33vw,535px)}
+.heroimg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:52% 48%}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#071e20db 0%,#0b202493 31%,#101f2305 72%),linear-gradient(0deg,#071a1f64 0%,#0e1b1e00 58%)}
+.herotext{padding:clamp(26px,4.1vw,76px)}
+.edition{margin:0 0 20px;display:flex;gap:14px;align-items:center;letter-spacing:.2em;font-size:12px;color:#ecd4ad;font-weight:550}
+.edition:before{content:"";display:inline-block;height:1px;width:38px;background:#dfbe81}
+h1{font:normal clamp(42px,5.3vw,88px)/1.18 var(--serif);letter-spacing:.08em;margin:0 0 18px}
+h1:lang(en){letter-spacing:-.03em;max-width:13em}
+.hero p:last-child{margin:0;font-size:clamp(14px,1.26vw,19px);color:#faf9f0;max-width:36em}
+header .sub{display:flex;justify-content:space-between;align-items:center;gap:26px;padding:17px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+.sub a{flex-shrink:0;color:var(--ink)}
+#browse{padding:38px 0 60px}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:22px;flex-wrap:wrap}
+h2{font:normal clamp(28px,2.5vw,38px)/1.2 var(--serif);margin:0}
+#matches{margin-left:14px;color:var(--brass);font:500 14px var(--sans);letter-spacing:.06em}
+.find{display:flex;align-items:center;gap:12px;max-width:100%}
+.find label{display:flex;align-items:center;gap:10px;border:1px solid #b9c3b9;padding:9px 12px;border-radius:2px;background:#fffefa;min-width:140px}
+.find svg{flex-shrink:0}
+.find input{min-width:0;width:clamp(150px,19vw,320px);border:none;outline:none;background:transparent}
+.find label:focus-within{outline:2px solid #a76b32}
+#sort{border:1px solid #b9c3b9;background:#fffefa;padding:10px 12px;border-radius:2px;font-size:14px}
+#filters{display:flex;gap:8px;flex-wrap:wrap;padding:0 0 28px}
+#filters button{padding:8px 15px;border:1px solid #c5cfc5;border-radius:2px;font-size:14px;white-space:nowrap}
+#filters button:hover{border-color:var(--ink)}
+#filters [aria-pressed=true]{background:var(--ink);color:#faf8f0;border-color:var(--ink)}
+#cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:33px 20px}
+.card{display:block;min-width:0;text-align:left;position:relative}
+.card .picture{display:flex;align-items:center;justify-content:center;position:relative;width:100%;aspect-ratio:1.46;overflow:hidden;background:#1b3032}
+.card img{width:100%;height:100%;object-fit:contain;transition:transform .25s}
+.card .wide img{object-fit:cover}
+.card .tall img{object-fit:cover;object-position:50% 48%}
+.card:hover img{transform:scale(1.04)}
+.card:hover .label{text-decoration:underline;text-underline-offset:4px}
+.card .label{display:block;line-height:1.43;margin:12px 0 4px;font-size:17px;font-weight:580;overflow-wrap:anywhere}
+.card .info{display:flex;align-items:flex-start;justify-content:space-between;gap:6px;color:var(--muted);font-size:13px}
+.card small{font-size:12px;line-height:1.4;color:#6a7873;overflow-wrap:anywhere}
+.card .bytes{flex-shrink:0;font-variant-numeric:tabular-nums}
+.ind{position:absolute;top:9px;left:9px;color:#fcf7e8;background:#0e282aD8;padding:3px 8px;font-size:11px;font-weight:500;letter-spacing:.08em;line-height:1.6;border-radius:1px}
+#nothing{text-align:center;padding:78px 0 100px}
+#nothing button{background:var(--ink);color:var(--paper);padding:9px 21px;margin-top:8px}
+footer{padding:26px 0 46px;display:flex;gap:16px;justify-content:space-between;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer a{margin-right:1em}
+dialog{background:#f8f6ef;border:none;padding:0;width:min(1170px,94vw);max-width:94vw;max-height:93dvh;margin:auto;overflow:auto;color:var(--ink);box-shadow:0 30px 90px #09212550}
+dialog::backdrop{background:#071a1bd9}
+body:has(dialog[open]){overflow:hidden}
+.dgrid{display:grid;grid-template-columns:minmax(0,1.58fr) minmax(320px,1fr)}
+.viewer{background:#1b3032;position:relative;display:flex;align-items:center;justify-content:center;min-height:480px}
+.viewer img{width:100%;height:100%;position:absolute;inset:0;object-fit:contain;max-height:85dvh}
+.close{position:absolute;right:14px;top:14px;z-index:3;display:grid;place-items:center;width:38px;height:38px;font-size:25px;border:1px solid #b9c3b9;background:#faf9f0;color:var(--ink);border-radius:50%}
+.pager{position:absolute;bottom:17px;right:17px;display:flex;gap:5px;align-items:center;color:white;background:#102324df;border:1px solid #85a8a633;border-radius:2px}
+.pager button{width:47px;height:42px;font-size:21px}
+.pager span{min-width:63px;text-align:center;font-size:12px;letter-spacing:.05em}
+.detail{padding:45px 30px 30px;min-width:0;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{color:var(--brass);font-size:13px;letter-spacing:.045em;margin:0 36px 20px 0}
+.detail h2{overflow-wrap:anywhere;font-size:clamp(22px,2vw,34px);line-height:1.3}
+#other{font-size:14px;color:var(--muted);margin:5px 0 6px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:15px 12px;margin:18px 0;padding:18px 0;border-block:1px solid var(--line)}
+dd{margin:2px 0 0;font:500 17px var(--sans);font-variant-numeric:tabular-nums}
+dt,#location{font-size:12px;color:var(--muted)}
+#filepath{display:block;overflow-wrap:anywhere;font:13px/1.7 Consolas,monospace;margin:7px 0;color:#2b5149;user-select:all}
+#single{display:block;font-size:12px;margin:9px 0 3px;color:var(--muted)}
+#command{display:block;word-break:break-word;user-select:all;margin:4px 0 2px;font:13px/1.5 Consolas,monospace;color:#284e48}
+#hint{color:var(--muted);font-size:13px;margin:8px 0 17px}
+#download{display:block;text-align:center;background:var(--ink);color:white;text-decoration:none;border-radius:2px;padding:13px 6px;font-size:15px}
+#download:hover{background:#295651}
+@media(max-width:1050px){#cards{grid-template-columns:repeat(3,minmax(0,1fr))}.nav{gap:16px}.hero{min-height:320px}}
+@media(max-width:780px){
+.shell{width:calc(100% - 38px)}.mast{padding:15px 0;gap:10px}.mark{gap:9px}.mark b{font-size:15px}.seal{width:31px;height:31px}.mark small{font-size:8px}.nav{gap:12px}.nav a{display:none}
+.hero{min-height:330px}.hero:before{background:linear-gradient(0deg,#061a1dec 0,#0c2b3055 68%,#03191d10)}.herotext{padding:23px}.edition{font-size:10px;margin-bottom:12px}
+h1{font-size:clamp(30px,7.4vw,52px);margin-bottom:10px}
+header .sub{display:block;font-size:13px;padding:14px 0}.sub a{display:inline-block;margin-top:8px}
+#browse{padding-top:26px}.toolbar{margin-bottom:16px}.find{width:100%;gap:8px}.find label{flex:1;min-width:90px}.find input{width:100%;font-size:16px}#sort{max-width:37%;padding:10px 4px}
+#filters{gap:6px;padding:0 0 21px}#filters button{padding:6px 9px;font-size:13px}
+#cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.card .label{font-size:14px;margin:9px 0 2px}.card .picture{aspect-ratio:1.14}.card .ind{font-size:10px;padding:2px 5px;top:5px;left:5px}.card .info{display:block;font-size:12px}.card small{display:block;font-size:11px;min-height:1.45em}
+footer{flex-direction:column}
+.dgrid{display:block}.viewer{min-height:0;height:40dvh}.detail{padding:21px}.eyebrow{margin-bottom:10px}dl{margin:12px 0;gap:10px;padding:12px 0}dd{font-size:15px}.pager{bottom:8px;right:8px}.pager button{height:38px;width:40px}.close{right:8px;top:8px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="shell">
+<div class="mast">
+<div class="mark">
+<svg class="seal" viewBox="0 0 42 42" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="square"><rect x="1.5" y="1.5" width="39" height="39" rx="1"/><path d="M6 17h30M9 17v18h24V17M13 35V24h5v11m6 0V24h5v11M6 13h7l5-5h6l5 5h7M21 4v5m-6 4h12M13 21h16"/></svg>
+<div><b id="brand"></b><small>YUANMINGYUAN · 3D</small></div></div>
+<div class="nav"><a id="repo" target="_blank" rel="noopener">GitHub ↗</a><a id="all" target="_blank" rel="noopener"></a><button id="language" type="button">English</button></div>
+</div>
+<div class="hero">
+<img id="hero" class="heroimg" alt="">
+<div class="herotext"><p class="edition">BLENDER　/　V1.0</p><h1 id="headline"></h1><p id="strap"></p></div></div>
+<div class="sub"><span id="help"></span><a id="catalog" target="_blank" rel="noopener"></a></div>
+</header>
+<main class="shell" id="browse">
+<div class="toolbar"><h2><span id="heading"></span><span id="matches" aria-live="polite"></span></h2>
+<div class="find"><label><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><input id="search" type="search" autocomplete="off"></label><select id="sort"><option value="index"></option><option value="size"></option><option value="faces"></option></select></div></div>
+<div id="filters" role="group"></div>
+<div id="cards"></div>
+<div id="nothing" hidden><p id="empty"></p><button id="reset"></button></div>
+</main>
+<footer class="shell"><div><a id="owner" target="_blank" rel="noopener"></a><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a><a id="credits" target="_blank" rel="noopener"></a></div><span id="disclaimer"></span></footer>
+<dialog id="window" aria-labelledby="title"><button class="close" id="close"><span aria-hidden="true">×</span></button>
+<div class="dgrid"><div class="viewer"><img id="preview" alt=""><div class="pager"><button id="prev">←</button><span id="page"></span><button id="next">→</button></div></div>
+<div class="detail"><p class="eyebrow" id="set"></p><h2 id="title"></h2><p id="other"></p>
+<dl id="metrics"></dl><div id="location"></div><code id="filepath"></code><a target="_blank" rel="noopener" id="single"></a><code id="command"></code><p id="hint"></p>
+<a id="download" target="_blank" rel="noopener"></a></div></div></dialog>
+<script id="data" type="application/json">{{CATALOG_JSON}}</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const data=JSON.parse($("data").textContent);
+let en=false, active="", visible=[], cursor=-1;
+const text=(cn,eng)=>en?eng:cn;
+const el=(name,cls,value)=>{const n=document.createElement(name);if(cls)n.className=cls;if(value!==undefined)n.textContent=value;return n};
+const pack=id=>data.packages.find(p=>p.id===id);
+const short=id=>id.slice(0,2);
+const size=b=>((b/1048576).toLocaleString("en-US",{maximumFractionDigits:1}))+" MiB";
+const names=["海晏堂","大水法","两院联景","雨景主场景","雨景细部","辰龙","早期习作"];
+const english=["Haiyantang","Great Fountain","Both courts","Rain masters","Rain details","Dragon","Early studies"];
+const group=id=>(en?english:names)[Number(short(id))-1];
+const title=m=>en?m.en:m.zh;
+const queries=["正楼 水法 水钟 生肖 天干地支 阶梯 建筑 clock architecture","大水法 远瀛观 观水法 喷泉 逐鹿 建筑 fountains architecture","七图对照 两院联景 西洋楼 版画 联览 engravings views","雨落海晏堂 正片 运镜 雨景 animation 96秒","石作 铜首 雨景 水法 细部 studies","建模过程 龙首 眼睛 辰龙 dragon eye","原型 初版 西楼 雨景"];
+function tokens(m){
+ const k=Number(short(m.package))-1;
+ const extras=[8,9,10,11,12,13,14,15,16,17,18,19].includes(m.id)?" 十二生肖 兽首 铜首 坐像 head zodiac":"";
+ const sign=m.id>=8&&m.id<=19?"子鼠 丑牛 寅虎 卯兔 辰龙 巳蛇 午马 未羊 申猴 酉鸡 戌狗 亥猪".split(" ")[m.id-8]:"";
+ const animal=sign?" 十二兽首 "+sign+" "+sign.slice(1)+"首 "+sign.slice(1)+"头":"";
+ const water=m.id===46?" 出水口 喷口 水流 口腔 mouth spout":"";
+ return [m.zh,m.en,m.file,m.view,m.package,queries[k]+extras+animal+water].join(" ").toLowerCase();
+}
+function filters(){
+ const root=$("filters");
+ root.setAttribute("aria-label",text("模型分组","Archive filters"));
+ root.replaceChildren();
+ for(const id of ["",...data.packages.map(q=>q.id)]){
+  const b=el("button","",id?short(id)+"  "+group(id):text("全部","All"));
+  b.dataset.filter=id;b.setAttribute("aria-pressed",String(id===active));
+  b.onclick=()=>{active=id;for(const x of root.children)x.setAttribute("aria-pressed",String(x.dataset.filter===active));draw()};
+  root.append(b);
+ }
+}
+function update(){
+ document.documentElement.lang=en?"en":"zh-CN";
+ const phrases={
+  brand:["圆明园西洋楼","Yuanmingyuan"],
+  all:["全部下载 ↗","All downloads ↗"],
+  language:["English","中文"],
+  headline:["圆明园西洋楼","The Western Mansions"],
+  strap:["海晏堂与十二生肖水钟　·　大水法与远瀛观","Haiyantang, the zodiac clock and the Great Fountain"],
+  help:["62 份 Blender 工程，分为 7 包。点击缩略图查看模型路径和下载入口。","62 Blender files in 7 archives. Select an image for the model path and download."],
+  catalog:["文件目录与校验值 ↗","Files and checksums ↗"],
+  heading:["模型图录","Model gallery"],
+  credits:["素材来源 ↗","Credits ↗"],
+  location:["解压后打开","Open after extraction"],
+  disclaimer:["历史场景艺术复原，部分细节为推拟。","An artistic reconstruction with conjectural details."],
+  empty:["没有与当前条件匹配的模型。","No models match your filters."],
+  reset:["清空筛选","Clear filters"]
+ };
+ for(const [id,labels] of Object.entries(phrases))$(id).textContent=labels[Number(en)];
+ $("search").placeholder=text("搜索名称或文件","Find a model");
+ $("search").setAttribute("aria-label",$("search").placeholder);
+ $("sort").setAttribute("aria-label",text("排序","Sort"));
+ const opts=en?["Set order","Largest first","Most faces"]:["按分包排列","文件从大到小","面数从多到少"];
+ for(const [i,o] of Array.from($("sort").options).entries())o.textContent=opts[i];
+ $("prev").setAttribute("aria-label",text("上一份","Previous file"));
+ $("next").setAttribute("aria-label",text("下一份","Next file"));
+ $("close").setAttribute("aria-label",text("关闭","Close"));
+ $("hero").alt=text("海晏堂西立面及喷水池","The western facade of Haiyantang and the water clock");
+ filters();draw();
+}
+function draw(){
+ const search=$("search").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ visible=data.models.filter(m=>(!active||m.package===active)&&search.every(q=>tokens(m).includes(q)));
+ const order=$("sort").value;
+ if(order!=="index")visible.sort((a,b)=>b[order==="size"?"bytes":"faces"]-a[order==="size"?"bytes":"faces"]);
+ $("matches").textContent=String(visible.length)+" / "+data.models.length;
+ $("nothing").hidden=!!visible.length;
+ const fragment=document.createDocumentFragment();
+ visible.forEach((m,index)=>{
+  const card=el("button","card");
+  card.type="button";card.setAttribute("aria-label",title(m)+" · "+m.file);
+  card.onclick=()=>openItem(index);
+  const fit=[1,6,20,21,26,43,44,46,53,54,55,56,57,58,61].includes(m.id)?"wide":[45,47,48,49,50,51,52,59,60,62].includes(m.id)?"tall":"";
+  const frame=el("span","picture "+fit),photo=el("img");
+  photo.alt=title(m);photo.src=m.img;photo.decoding="async";photo.loading=index<8?"eager":"lazy";
+  frame.append(photo,el("span","ind",short(m.package)+" · "+group(m.package)));
+  const meta=el("span","info");
+  meta.append(el("small","",en?m.zh:m.en),el("span","bytes",size(m.bytes)));
+  card.append(frame,el("span","label",title(m)),meta);
+  fragment.append(card);
+ });
+ $("cards").replaceChildren(fragment);
+}
+function openItem(idx){
+ if(!visible.length)return;
+ cursor=(idx+visible.length)%visible.length;
+ const m=visible[cursor],p=pack(m.package);
+ $("preview").src=m.img;$("preview").alt=title(m);
+ $("title").textContent=title(m);$("other").textContent=en?m.zh:m.en;
+ $("set").textContent=short(p.id)+"  /  "+group(p.id);
+ $("page").parentElement.style.display=visible.length>1?"flex":"none";
+ $("page").textContent=(cursor+1)+" / "+visible.length;
+ $("filepath").textContent=m.file;
+ $("single").textContent=text("只下载本件 · 使用说明 ↗","Individual download · Instructions ↗");
+ $("single").href=data.repository+"/blob/main/tools/README.md";
+ $("command").textContent="python tools/get_one.py "+m.id;
+ const stats=[[text("文件大小","File size"),size(m.bytes)],[text("多边形","Mesh faces"),m.faces.toLocaleString("en-US")],[text("相机","Cameras"),m.cameras],[text("预览帧","Preview frame"),m.frame]];
+ $("metrics").replaceChildren(...stats.map(([label,value])=>{const block=el("div");block.append(el("dt","",label),el("dd","",String(value)));return block}));
+ let hint=text("整包解压后，用 Blender 5.3.1 打开上面的文件。","Extract the entire ZIP, then open the file above in Blender 5.3.1.");
+ if(m.id===44)hint=text("请把 Seven-Views.blend 与 Xiyanglou.blend 放在一起，用方向键查看 1321 至 1327 帧。","Keep Seven-Views.blend beside Xiyanglou.blend and step through frames 1321–1327.");
+ if(m.id===45)hint=text("在顶部场景菜单选择「西楼十二辰 · 96 秒三维联剪」，即可在 35 个镜头间浏览。","Select the scene named “西楼十二辰 · 96 秒三维联剪” for the 35-shot edit.");
+ if(m.id===57)hint=text("从第 1 帧播放至第 540 帧，查看 9 秒造型演示。","Play frames 1–540 for the nine-second modeling sequence.");
+ $("hint").textContent=hint;
+ $("download").href=p.url;
+ $("download").textContent=text("下载第 "+short(p.id)+" 组","Download set "+short(p.id))+"  ·  "+size(p.bytes)+" ↗";
+ if(!$("window").open)$("window").showModal();
+ $("window").scrollTop=0;
+}
+$("hero").src=data.cover;
+$("repo").href=data.repository;
+$("catalog").href=data.repository+"/blob/main/docs/CATALOG.md";
+$("all").href=data.repository+"/releases/tag/"+data.version;
+$("owner").textContent="© 2026 "+data.author;$("owner").href=data.repository;
+$("credits").href=data.credits;
+$("reset").onclick=()=>{active="";$("search").value="";$("sort").value="index";filters();draw();$("search").focus()};
+$("language").onclick=()=>{en=!en;update()};
+$("sort").onchange=draw;$("search").oninput=draw;
+$("prev").onclick=()=>openItem(cursor-1);$("next").onclick=()=>openItem(cursor+1);
+$("close").onclick=()=>$("window").close();
+$("window").addEventListener("keydown",e=>{
+ if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();openItem(cursor+(e.key==="ArrowRight"?1:-1))}
+});
+$("window").addEventListener("click",e=>{if(e.target===$("window"))$("window").close()});
+update();
+</script>
+</body>
+</html>

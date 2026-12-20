@@ -25,6 +25,32 @@ def droplet(kit,P,N,size,mat,tweak,swell=1.):
     x=u*(width*dimple);y=v*(tall*dimple)+w**2*.129;z=w*(.52+.49*tweak)*swell
     q=np.array(P)[None,None,:]+(x[...,None]*np.array(a)+y[...,None]*np.array(b)+z[...,None]*np.array(N))*size
     kit.add(q,mat,True,True)
+USE_REFERENCE_BEADS = True
+
+
+def reference_beads(animal, wet):
+    """Reuse the released surface beads. Ray hits can change at triangle edges."""
+    import hashlib
+    from pathlib import Path
+    file = Path(__file__).resolve().parents[1] / "beads.npz"
+    if hashlib.sha256(file.read_bytes()).hexdigest() != "d7260324bc88646c360f277144883312c5e355dbe2974b839aa6a4e4fd70eb69":
+        raise ValueError("Unexpected reference bead data. Restore source/Haiyantang-Rain60/beads.npz.")
+    index = "鼠牛虎兔龙蛇马羊猴鸡狗猪".index(animal)
+    with np.load(file, allow_pickle=False) as values:
+        coords, widths = values[f"p{index:02d}"], values[f"r{index:02d}"]
+    result = Shape()
+    start = 0
+    for width in widths:
+        n = int(width)
+        rows = {11: 7, 16: 10, 24: 15}[n]
+        end = start + n * rows
+        result.add(coords[start:end].reshape(rows, n, 3), wet, True, True)
+        start = end
+    if start != len(coords):
+        raise ValueError("Incomplete bead geometry")
+    return result, len(widths)
+
+
 def adhere(s):
     wet=clear_liquid('瓦雨余沾 · 铜面水珠',.0197)
     sel=bpy.data.collections.new('十二铜首 · 水珠映天')
@@ -62,9 +88,13 @@ def adhere(s):
                 R=.000238+.001743*env.random()**2.19
                 if env.random()<.027:R*=1.61
                 add(p,n,R)
+        # Continue sampling for moving beads. Only static surface beads are locked.
+        bead_count = len(places)
+        if USE_REFERENCE_BEADS:
+            kit, bead_count = reference_beads(animal, wet)
         obj=kit.flush(col,animal+' · 铜面弯月水珠',loc);obj.visible_shadow=False;sel.objects.link(obj)
         old.hide_render=True;old.hide_viewport=True
-        book[animal]=dict(initial=len(sizes),final=len(places),mean_old_offset_mm=round(1000.*float(np.mean(off)),3),max_old_offset_mm=round(1000.*max(off),3))
+        book[animal]=dict(initial=len(sizes),final=bead_count,mean_old_offset_mm=round(1000.*float(np.mean(off)),3),max_old_offset_mm=round(1000.*max(off),3))
         if animal not in '牛兔马龙':continue
         # Select a clean steep region. A larger bead slips under gravity, with the rim catching intermittently.
         timing={'牛':(1660,1763),'兔':(1806,1917),'马':(2111,2236),'龙':(2274,2384)}[animal]
