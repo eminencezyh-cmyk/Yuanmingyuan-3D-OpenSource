@@ -14,7 +14,7 @@
 
 ## 从公开链接下载 · Anonymous download verification
 
-表格中的通过表示从公开链接下载的 ZIP 与本地发行文件逐字节摘要相同，且 ZIP 内部 CRC 复查通过。分包共 5,540,965,428 字节，约 5.16 GiB。
+表格中的通过表示从公开链接下载的 ZIP 与本地发行文件逐字节摘要相同，且 ZIP 内部 CRC 复查通过。分包共 5,540,965,428 字节，约 5.16 GiB。随后用[公开检查工具](../tools/check_models.py)重新打开七个下载包中的 62 份工程，全部通过 Blender 复查。
 
 | ZIP | 文件数 / Models | 字节 / Bytes | 下载核对 / Download |
 | --- | ---: | ---: | --- |
@@ -22,7 +22,7 @@
 | `02-dashuifa.zip` | 22 | 1,114,349,562 | 通过 / Pass |
 | `03-xiyanglou.zip` | 2 | 368,581,144 | 通过 / Pass |
 | `04-rain-studio.zip` | 2 | 1,389,712,451 | 通过 / Pass |
-| `05-rain-details.zip` | 10 | 1,412,935,820 | 上传校验中 / In progress |
+| `05-rain-details.zip` | 10 | 1,412,935,820 | 通过 / Pass |
 | `06-dragon.zip` | 4 | 49,619,995 | 通过 / Pass |
 | `07-early-studies.zip` | 2 | 267,951,785 | 通过 / Pass |
 
@@ -46,7 +46,7 @@
 
 These checks compare counts and dependencies from the original files and exported copies. All 62 files were reopened from clean archives with automatic script execution disabled and rendered at selected frames. The edit in set 04 was checked against the complete 35-shot timeline. The second file in set 03 needs its adjacent master. Previews are spot checks, not a full animation render.
 
-For each package marked **Pass**, a fresh public download matched the local release SHA-256 and passed ZIP integrity checks. The seven source builds above matched their reference object, mesh, vertex, face and camera counts. The joined build retained three unused distant-hill materials. Small numerical differences remain in regenerated geometry. Use the distributed .blend files as the versioned reference, and compare SHA-256 only for unmodified downloads.
+For each package marked **Pass**, a fresh public download matched the local release SHA-256 and passed ZIP integrity checks. All 62 downloaded files were extracted and reopened successfully with the published [Blender audit tool](../tools/check_models.py). The seven source builds above matched their reference object, mesh, vertex, face and camera counts. The joined build retained three unused distant-hill materials. Small numerical differences remain in regenerated geometry. Use the distributed .blend files as the versioned reference, and compare SHA-256 only for unmodified downloads.
 
 ## 边界 · Scope
 
