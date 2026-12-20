@@ -10,7 +10,7 @@ Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towar
 
 ## Downloads
 
-**Rolling release · 52 of 62 projects available.** Use the active links below. Extract the entire archive and open it in Blender 5.3.1. Images are packed.
+**62 Blender projects in 7 independent archives, 5.16 GiB in total.** Tested in Blender 5.3.1. Textures are packed. No add-ons are required to open or edit the scenes.
 
 | Catalog | Files | Highlights | ZIP |
 | --- | ---: | --- | ---: |
@@ -18,7 +18,7 @@ Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towar
 | [02 Dashuifa & Yuanyingguan](docs/CATALOG.md#set-02) | 22 | Palace, niche, throne, towers, stag and hounds | [1,063 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/02-dashuifa.zip) |
 | [03 Two courtyards & seven views](docs/CATALOG.md#set-03) | 2 | Two walking routes and seven historical camera matches | [352 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/03-xiyanglou.zip) |
 | [04 Rain at Haiyantang](docs/CATALOG.md#set-04) | 2 | 50-second master and 96-second, 35-shot scene edit | [1,325 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/04-rain-studio.zip) |
-| [05 Details in rain](docs/CATALOG.md#set-05) | 10 | Mouth jets, fountain sheets, carvings, bronze and stairs | Uploading |
+| [05 Details in rain](docs/CATALOG.md#set-05) | 10 | Mouth jets, fountain sheets, carvings, bronze and stairs | [1,347 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/05-rain-details.zip) |
 | [06 Modeling the dragon](docs/CATALOG.md#set-06) | 4 | Nine-second build sequence and two reflected eye studies | [47.3 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/06-dragon.zip) |
 | [07 Early studies](docs/CATALOG.md#set-07) | 2 | First west-front study and early rain version | [256 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/07-early-studies.zip) |
 
@@ -28,7 +28,7 @@ Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towar
 
 **One model only**　From a current main-branch checkout, `python tools/get_one.py 12` retrieves the 19.6 MiB seated dragon. See the [single-file guide](tools/README.md) for details. GitHub's Code menu provides scripts and documentation. The additional input archives are only needed to build from source.
 
-[Model gallery](docs/GALLERY.md) · [Historical evidence](docs/HISTORY.md) · [Validation](docs/VALIDATION.md) · [Download tools](tools/README.md)
+[Model gallery](docs/GALLERY.md) · [Historical evidence](docs/HISTORY.md) · [Validation](docs/VALIDATION.md) · [Download tools](tools/README.md) · [Offline atlas](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/Yuanmingyuan-Atlas.html)
 
 ## The zodiac clock
 

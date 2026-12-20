@@ -10,7 +10,7 @@
 
 ## 选择下载
 
-**分批上传中，已开放 52 / 62 份工程。** 下表中带下载链接的分包已上线。解压后可用 Blender 5.3.1 直接打开，贴图已打包。
+**62 份工程，7 个独立模型包，共 5.16 GiB。** 用 Blender 5.3.1 打开。贴图已打包，查看和编辑模型无需安装插件。
 
 | 分包目录 | 工程数 | 主要内容 | 下载 ZIP |
 | --- | ---: | --- | ---: |
@@ -18,7 +18,7 @@
 | [02 大水法与远瀛观](docs/CATALOG.md#set-02) | 22 | 高台与正殿、石龛、观水法、双塔、逐鹿群塑 | [1,063 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/02-dashuifa.zip) |
 | [03 西洋楼两院联景](docs/CATALOG.md#set-03) | 2 | 跨院漫游与七张清代铜版画机位对照 | [352 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/03-xiyanglou.zip) |
 | [04 雨落海晏堂](docs/CATALOG.md#set-04) | 2 | 50 秒基础场景与 96 秒、35 镜三维联剪 | [1,325 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/04-rain-studio.zip) |
-| [05 石作、铜铸与水法](docs/CATALOG.md#set-05) | 10 | 石刻、铜首、兽口射流、双鱼石蚌与阶水 | 待上线 |
+| [05 石作、铜铸与水法](docs/CATALOG.md#set-05) | 10 | 石刻、铜首、兽口射流、双鱼石蚌与阶水 | [1,347 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/05-rain-details.zip) |
 | [06 辰龙成形](docs/CATALOG.md#set-06) | 4 | 9 秒建模演示、材质与两种眼部倒影 | [47.3 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/06-dragon.zip) |
 | [07 早期习作](docs/CATALOG.md#set-07) | 2 | 初版西立面与早期雨景 | [256 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/07-early-studies.zip) |
 
@@ -28,7 +28,7 @@
 
 **只想取一件**　[查看单件下载方法](tools/README.md)。例如从[主分支](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/archive/refs/heads/main.zip)解压目录运行 `python tools/get_one.py 12`，可以只下载 19.6 MiB 的龙首坐像。GitHub 的 Code 按钮提供源码和文档。
 
-[逐件看图](docs/GALLERY.md)　·　[复原依据与取舍](docs/HISTORY.md)　·　[下载与验证记录](docs/VALIDATION.md)　·　[下载与校验工具](tools/README.md)
+[逐件看图](docs/GALLERY.md)　·　[复原依据与取舍](docs/HISTORY.md)　·　[下载与验证记录](docs/VALIDATION.md)　·　[下载与校验工具](tools/README.md)　·　[下载离线图册](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/Yuanmingyuan-Atlas.html)
 
 ## 十二生肖水钟
 
