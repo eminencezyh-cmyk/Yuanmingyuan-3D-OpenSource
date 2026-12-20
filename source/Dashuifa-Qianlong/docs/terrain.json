@@ -1,0 +1,147 @@
+{
+  "credit": "Global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey. Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration. Mapzen terrain tiles via AWS Open Data.",
+  "sources": [
+    {
+      "tile": "N40E116",
+      "bytes": 12732418,
+      "sha256": "8845fa2156d785f7fecfc743770b22c2b345ee2af0890bc35234c725774ee349",
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N40/N40E116.hgt.gz"
+    },
+    {
+      "tile": "N40E115",
+      "bytes": 14010901,
+      "sha256": "835f3af7ffd4918442e80e0936d460967a86ec808c3a5eedacf2b723cfe059ce",
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N40/N40E115.hgt.gz"
+    },
+    {
+      "tile": "N39E116",
+      "bytes": 6012851,
+      "sha256": "1795e26860f965d414ff8924cf47af100e950370335d9989dc81ad78c49d57bf",
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N39/N39E116.hgt.gz"
+    },
+    {
+      "tile": "N39E115",
+      "bytes": 13241799,
+      "sha256": "4d01c39206ab6aa7e9ced0f45bdf6b9e224ad972886c612b7468aeb2a29b330c",
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N39/N39E115.hgt.gz"
+    }
+  ],
+  "coordinate_source": "https://commons.wikimedia.org/wiki/File:Yuanmingyuan_Ruins_of_Dashuifa_202510.jpg",
+  "mapzen": "https://registry.opendata.aws/terrain-tiles/",
+  "format": "https://github.com/tilezen/joerd/blob/master/docs/formats.md",
+  "approximate_origin": [
+    40.01202,
+    116.30663
+  ],
+  "center_pixel_m": 45,
+  "ground_datum_local_m": 47.0,
+  "reference": "WGS84 geodetic, Skadi elevations relative to EGM96. Origin is an approximation for distant skyline only. Ellipsoidal curvature included, atmospheric refraction and local geoid variation omitted.",
+  "scope": "Photographic context. Inner 1950 m leveled, transition to filtered elevations up to 4250 m. Modern buildings not modeled. Global ground elevations never determine the heights of court structures.",
+  "sample_smoothing_sigma_grid": 0.983,
+  "eye_m": 2,
+  "query_count": 3665280,
+  "azimuth_samples": 1920,
+  "distance_max_m": 56000,
+  "vertices": 328320,
+  "radial_rows": 171,
+  "max_angle_deg": 2.97661,
+  "max_azimuth_deg": 266.25,
+  "sectors": [
+    {
+      "direction": 0.0,
+      "peak_deg": 1.3063,
+      "peak_azimuth": 1.3125,
+      "distance_m": 54008.5
+    },
+    {
+      "direction": 22.5,
+      "peak_deg": 1.0552,
+      "peak_azimuth": 18.375,
+      "distance_m": 36184.8
+    },
+    {
+      "direction": 45.0,
+      "peak_deg": 0.3018,
+      "peak_azimuth": 56.0625,
+      "distance_m": 55822.6
+    },
+    {
+      "direction": 67.5,
+      "peak_deg": 0.3205,
+      "peak_azimuth": 56.4375,
+      "distance_m": 55735.7
+    },
+    {
+      "direction": 90.0,
+      "peak_deg": 0.1187,
+      "peak_azimuth": 96.9375,
+      "distance_m": 7620.0
+    },
+    {
+      "direction": 112.5,
+      "peak_deg": 0.2012,
+      "peak_azimuth": 104.4375,
+      "distance_m": 5609.0
+    },
+    {
+      "direction": 135.0,
+      "peak_deg": 0.2052,
+      "peak_azimuth": 129.9375,
+      "distance_m": 7168.0
+    },
+    {
+      "direction": 157.5,
+      "peak_deg": 0.381,
+      "peak_azimuth": 168.0,
+      "distance_m": 4307.0
+    },
+    {
+      "direction": 180.0,
+      "peak_deg": 0.2933,
+      "peak_azimuth": 188.0625,
+      "distance_m": 4307.0
+    },
+    {
+      "direction": 202.5,
+      "peak_deg": 0.1811,
+      "peak_azimuth": 208.5,
+      "distance_m": 12550.1
+    },
+    {
+      "direction": 225.0,
+      "peak_deg": 1.2613,
+      "peak_azimuth": 232.31250000000003,
+      "distance_m": 43462.5
+    },
+    {
+      "direction": 247.5,
+      "peak_deg": 2.4796,
+      "peak_azimuth": 258.5625,
+      "distance_m": 11671.9
+    },
+    {
+      "direction": 270.0,
+      "peak_deg": 2.9766,
+      "peak_azimuth": 266.25,
+      "distance_m": 11759.1
+    },
+    {
+      "direction": 292.5,
+      "peak_deg": 2.8698,
+      "peak_azimuth": 288.75,
+      "distance_m": 23430.3
+    },
+    {
+      "direction": 315.0,
+      "peak_deg": 1.6541,
+      "peak_azimuth": 307.31250000000006,
+      "distance_m": 42491.2
+    },
+    {
+      "direction": 337.5,
+      "peak_deg": 1.374,
+      "peak_azimuth": 332.25,
+      "distance_m": 36629.1
+    }
+  ]
+}

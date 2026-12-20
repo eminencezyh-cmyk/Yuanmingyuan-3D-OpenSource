@@ -1,0 +1,74 @@
+{
+  "url": "https://commons.wikimedia.org/wiki/File:西洋楼透视图铜版画.20幅.清乾隆年间内府雕版.pdf",
+  "file_page_revision": 1179529697,
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source_pdf_sha256": "58421c72e058c8774aecfbc7c25a40e08fad1fbbc6cca914d8380fd07c3c04ec",
+  "source_bytes": 62689131,
+  "accessed": "2026-12-13",
+  "source": "英国曼彻斯特大学图书馆藏。书格整理，Zeroiszen 于 2015 年上传至 Wikimedia Commons，文件页标注 CC0。",
+  "pages": {
+    "10": {
+      "page": 13,
+      "plate": 10,
+      "file": "plates/Q10.jpg",
+      "sha256": "912eed588d2775de7f85a7566fb6bdc4b11fcc2a3098cf18b150fe03622fa0db",
+      "width": 4000,
+      "height": 2373,
+      "bytes": 2896433
+    },
+    "11": {
+      "page": 14,
+      "plate": 11,
+      "file": "plates/Q11.jpg",
+      "sha256": "cb7d0a7dd5548250eab888d69faa478aa00465be623160e509deace8aedb2fe5",
+      "width": 4000,
+      "height": 2439,
+      "bytes": 2377964
+    },
+    "12": {
+      "page": 15,
+      "plate": 12,
+      "file": "plates/Q12.jpg",
+      "sha256": "048524b1b72cce77596ee4be64bd9a484cd0cc94baaaf28a794b23e9eb04064d",
+      "width": 4000,
+      "height": 2440,
+      "bytes": 2779258
+    },
+    "13": {
+      "page": 16,
+      "plate": 13,
+      "file": "plates/Q13.jpg",
+      "sha256": "ccbbcab7890f688a62fdade0e53b75cfceb09d5eb193a77db34ac04de473c41c",
+      "width": 4000,
+      "height": 2443,
+      "bytes": 2232976
+    },
+    "14": {
+      "page": 17,
+      "plate": 14,
+      "file": "plates/Q14.jpg",
+      "sha256": "b22e776c2355bc6b391ade5d78739b715b58a47413b7aa7fddf6dfdec62d27f2",
+      "width": 4000,
+      "height": 2423,
+      "bytes": 2607563
+    },
+    "15": {
+      "page": 18,
+      "plate": 15,
+      "file": "plates/Q15.jpg",
+      "sha256": "8fd683eeaf1f3cb0562aeab3cc10d2e1f285fad0bb474c7dfa60686b2d588bff",
+      "width": 4000,
+      "height": 2387,
+      "bytes": 2538056
+    },
+    "16": {
+      "page": 19,
+      "plate": 16,
+      "file": "plates/Q16.jpg",
+      "sha256": "f5b6c75446f020177a477ba7f3a69f7675ca6226f8a148e485dd0ae41dad1198",
+      "width": 4000,
+      "height": 2355,
+      "bytes": 2437666
+    }
+  }
+}
