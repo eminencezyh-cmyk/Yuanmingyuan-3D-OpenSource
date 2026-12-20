@@ -1,0 +1,55 @@
+# 发布验证 · Release checks
+
+[项目首页](../README.md) · [发行页](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.0.0) · [图册](GALLERY.md) · [复查命令](../tools/README.md)
+
+首版使用 Blender 5.3.1，在独立目录操作发布副本。测试日期为 2026 年 12 月 20 日。原始工程单独保留。
+
+## 归档检查
+
+- **62 份 .blend，67 个场景**　逐个打开导出前的文件和重新解压的副本，核对对象、网格、顶点、多边形、相机、材质、动作、时间线、帧率与当前镜头。独立版本保留了未在当前场景中使用、但仍有研究价值的网格和动作。
+- **图像与引用**　逐文件验证已打包图像的内容摘要。第 03 组的 Seven-Views.blend 通过相对路径引用同目录中的 Xiyanglou.blend。其他 61 份工程没有外部 Blender 链接库。附加到本地的数据块保留相对来源记录，可在不加载源文件的情况下使用。
+- **声音与隐私**　从发布副本中移除声音数据、剪辑声轨和工作记录。扫描本地绝对路径。第 59 号工程一张反射图的 PNG 文本块包含制作路径，已在保留图像数据块的情况下移除。
+- **画面**　每份工程都在关闭自动执行脚本的独立 Blender 环境中打开，并实际渲染至少一个画面。参阅[62 张预览](GALLERY.md)和[帧号清单](preview-frames.json)。这些是抽帧检查，完整长片没有随模型重新渲染。
+- **96 秒联剪**　第 04 组含 35 段三维场景条。核对 1–5,760 帧的来源场景、机位和原始帧号，覆盖连续无缺口。时间线为每秒 60 帧。详见[机位表](SHOTS.md)。
+
+## 从公开链接下载 · Anonymous download verification
+
+表格中的通过表示从公开链接下载的 ZIP 与本地发行文件逐字节摘要相同，且 ZIP 内部 CRC 复查通过。分包共 5,540,965,428 字节，约 5.16 GiB。
+
+| ZIP | 文件数 / Models | 字节 / Bytes | 下载核对 / Download |
+| --- | ---: | ---: | --- |
+| `01-haiyantang.zip` | 20 | 937,814,671 | 通过 / Pass |
+| `02-dashuifa.zip` | 22 | 1,114,349,562 | 通过 / Pass |
+| `03-xiyanglou.zip` | 2 | 368,581,144 | 通过 / Pass |
+| `04-rain-studio.zip` | 2 | 1,389,712,451 | 通过 / Pass |
+| `05-rain-details.zip` | 10 | 1,412,935,820 | 上传校验中 / In progress |
+| `06-dragon.zip` | 4 | 49,619,995 | 通过 / Pass |
+| `07-early-studies.zip` | 2 | 267,951,785 | 通过 / Pass |
+
+[主要分包及目录摘要](SHA256SUMS.txt) · [雨景补充输入摘要](rain-inputs.sha256) · [每份模型摘要](catalog.json)
+
+## 从源码重建 · Rebuild results
+
+在独立目录按[重建指南](../source/README.md)重新生成以下七份工程。表中均为原始网格统计，未应用修改器。同一数据块的多个实例只计一次。
+
+| ID | 工程 | 对象 / Objects | 顶点 / Vertices | 多边形 / Faces | 相机 / Cameras |
+| ---: | --- | ---: | ---: | ---: | ---: |
+| 01 | `Haiyantang.blend` | 4,237 | 3,820,693 | 3,057,000 | 25 |
+| 21 | `Dashuifa.blend` | 3,551 | 5,600,014 | 4,892,067 | 27 |
+| 43 | `Xiyanglou.blend` | 6,613 | 9,355,262 | 7,898,799 | 59 |
+| 44 | `Seven-Views.blend` | 6,620 | 9,355,262 | 7,898,799 | 66 |
+| 47 | `Rain60.blend` | 6,013 | 13,892,431 | 12,975,473 | 42 |
+| 58 | `Dragon-Cycles.blend` | 92 | 90,930 | 87,625 | 1 |
+| 61 | `Haiyantang.blend` | 186 | 873,263 | 584,935 | 9 |
+
+七个工程的对象、网格、顶点、多边形和相机计数与对应发行文件一致。联景重建后有三份无对象使用的远坡材质，发行版保存时已清除。雨景的静态水珠位置随源码保存，允许切换到程序化重采样。比较雨景 622 份网格时，对顶点数组不同的网格按局部坐标双向搜索最近点。本次观察到的最大最近点距离约 0.0002774 个局部坐标单位。此数值衡量构建差异，与历史复原精度无关。
+
+These checks compare counts and dependencies from the original files and exported copies. All 62 files were reopened from clean archives with automatic script execution disabled and rendered at selected frames. The edit in set 04 was checked against the complete 35-shot timeline. The second file in set 03 needs its adjacent master. Previews are spot checks, not a full animation render.
+
+For each package marked **Pass**, a fresh public download matched the local release SHA-256 and passed ZIP integrity checks. The seven source builds above matched their reference object, mesh, vertex, face and camera counts. The joined build retained three unused distant-hill materials. Small numerical differences remain in regenerated geometry. Use the distributed .blend files as the versioned reference, and compare SHA-256 only for unmodified downloads.
+
+## 边界 · Scope
+
+场景是可编辑的艺术复原。测试不代表对考古精度、其他 Blender 版本、每一帧的视觉表现、所有平台或硬件作出保证。详细使用条件见[许可说明](../LICENSE-MODELS.md)。
+
+The scenes are editable interpretations. The checks cover the listed Blender version, test files and sampled views. They do not certify archaeological accuracy or every frame on every device.

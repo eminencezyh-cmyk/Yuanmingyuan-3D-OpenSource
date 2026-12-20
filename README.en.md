@@ -28,7 +28,7 @@ Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towar
 
 **One model only**　From a current main-branch checkout, `python tools/get_one.py 12` retrieves the 19.6 MiB seated dragon. See the [single-file guide](tools/README.md) for details. GitHub's Code menu provides scripts and documentation. The additional input archives are only needed to build from source.
 
-[Model gallery](docs/GALLERY.md) · [Historical evidence](docs/HISTORY.md) · [Download tools](tools/README.md)
+[Model gallery](docs/GALLERY.md) · [Historical evidence](docs/HISTORY.md) · [Validation](docs/VALIDATION.md) · [Download tools](tools/README.md)
 
 ## The zodiac clock
 

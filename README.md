@@ -28,7 +28,7 @@
 
 **只想取一件**　[查看单件下载方法](tools/README.md)。例如从[主分支](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/archive/refs/heads/main.zip)解压目录运行 `python tools/get_one.py 12`，可以只下载 19.6 MiB 的龙首坐像。GitHub 的 Code 按钮提供源码和文档。
 
-[逐件看图](docs/GALLERY.md)　·　[复原依据与取舍](docs/HISTORY.md)　·　[下载与校验工具](tools/README.md)
+[逐件看图](docs/GALLERY.md)　·　[复原依据与取舍](docs/HISTORY.md)　·　[下载与验证记录](docs/VALIDATION.md)　·　[下载与校验工具](tools/README.md)
 
 ## 十二生肖水钟
 

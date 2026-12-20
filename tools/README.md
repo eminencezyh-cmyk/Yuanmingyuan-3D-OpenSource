@@ -87,3 +87,16 @@ python tools/build_atlas.py
 用浏览器打开 `build/Yuanmingyuan-Atlas.html`。图像和目录都在一个文件里，离线可搜索和筛选。下载模型和查看资料来源需要网络连接。
 
 Open `build/Yuanmingyuan-Atlas.html` in a browser. All previews and search data are embedded. Only downloads and external source links need a connection.
+
+## 从单件模型渲染图册机位 · Render one preview
+
+例如单独取得海晏堂龙首，随后离线渲染一帧。此示例从仓库根目录运行，输出到 `build/previews`，不改变原工程。
+
+```sh
+python tools/get_one.py 12
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P tools/render_preview.py -- 12 --root downloads/selected
+```
+
+整包已解压到 `downloads` 时可省略 `--root`。将 12 换成其他文件 ID 即可查看对应机位。`--frame` 可指定帧号，`--samples` 控制采样数。默认用 CPU，支持 OptiX 的设备可加 `--optix`。如目标图片已存在，请使用 `--out` 指定其他目录。
+
+For any file ID in the catalog, this command loads the released camera and renders one PNG using the settings in [preview-frames.json](../docs/preview-frames.json). The default root is `downloads` for full archives. Individual files go under `downloads/selected`. The default device is CPU. Use `--optix` on a compatible GPU. Override the frame or sample count with `--frame` and `--samples`. Set `--out` to avoid overwriting an existing image. The tool does not save changes to the Blender file.
