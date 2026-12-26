@@ -1,8 +1,10 @@
 # 圆明园西洋楼 · 三维复原
 
-[下载模型](#downloads)　·　[62 份工程目录](docs/CATALOG.md)　·　[重建源码](source/README.md)　·　[English](README.en.md)
+[下载模型](#downloads)　·　[64 份工程目录](docs/CATALOG.md)　·　[重建源码](source/README.md)　·　[English](README.en.md)
 
 ![从西面望向海晏堂，十二生肖水钟环绕石蚌](images/haiyantang.jpg)
+
+**新发布　[大水法与远瀛观 · 朝露](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/08-dashuifa-dawn.zip)**　下载第 08 组，打开 `Dashuifa-Dawn-Camera.blend`，第 3758 帧看开场全景。[浏览 24 镜](docs/dashuifa/README.md)　·　[发行说明](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.1.0)
 
 沿着海晏堂的弧形水池，可以看清十二尊生肖坐像的姿态。走上两侧石阶，经过正楼和蓄水楼，再往东便是大水法与远瀛观。这里收录了两院的总场景，也把屋顶、喷泉、铜兽和石雕拆成了可单独编辑的 Blender 工程。
 
@@ -10,7 +12,7 @@
 
 ## 选择下载
 
-**62 份工程，7 个独立模型包，共 5.16 GiB。** 用 Blender 5.3.1 打开。贴图已打包，查看和编辑模型无需安装插件。
+**64 份工程，8 个独立模型包，共 6.26 GiB。** 用 Blender 5.3.1 打开。贴图已打包，查看和编辑模型无需安装插件。
 
 | 分包目录 | 工程数 | 主要内容 | 下载 ZIP |
 | --- | ---: | --- | ---: |
@@ -21,14 +23,15 @@
 | [05 石作、铜铸与水法](docs/CATALOG.md#set-05) | 10 | 石刻、铜首、兽口射流、双鱼石蚌与阶水 | [1,347 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/05-rain-details.zip) |
 | [06 辰龙成形](docs/CATALOG.md#set-06) | 4 | 9 秒建模演示、材质与两种眼部倒影 | [47.3 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/06-dragon.zip) |
 | [07 早期习作](docs/CATALOG.md#set-07) | 2 | 初版西立面与早期雨景 | [256 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/07-early-studies.zip) |
+| [08 大水法与远瀛观 · 朝露](docs/CATALOG.md#set-08) | 2 | 64 秒、24 镜摄影修订版与完整基础版 | [1,131 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/08-dashuifa-dawn.zip) |
 
-[全部发行文件](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.0.0)　·　[文件校验值](docs/SHA256SUMS.txt)　·　[机器可读目录](docs/catalog.json)
+[全部发行文件](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases)　·　[文件校验值](docs/SHA256SUMS.txt)　·　[机器可读目录](docs/catalog.json)
 
 **第一次打开**　建议先取第 01 组，打开 `Haiyantang-Qianlong/Haiyantang.blend`，定位到第 1321 帧看十二水柱齐喷。想单看兽首，请进入 `models/zodiac`。只看辰龙建模过程，下载第 06 组即可。
 
 **只想取一件**　[查看单件下载方法](tools/README.md)。例如从[主分支](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/archive/refs/heads/main.zip)解压目录运行 `python tools/get_one.py 12`，可以只下载 19.6 MiB 的龙首坐像。GitHub 的 Code 按钮提供源码和文档。
 
-[逐件看图](docs/GALLERY.md)　·　[复原依据与取舍](docs/HISTORY.md)　·　[下载与验证记录](docs/VALIDATION.md)　·　[下载与校验工具](tools/README.md)　·　[下载离线图册](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/Yuanmingyuan-Atlas.html)
+[逐件看图](docs/GALLERY.md)　·　[复原依据与取舍](docs/HISTORY.md)　·　[下载与验证记录](docs/VALIDATION.md)　·　[下载与校验工具](tools/README.md)　·　[下载离线图册](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/Yuanmingyuan-Atlas.html)
 
 ## 十二生肖水钟
 
@@ -37,6 +40,16 @@
 第 01 组的 `study/Water-Clock.blend` 把十二时辰压缩到 42 秒。子鼠到亥猪依次出水，午时另有齐喷段落。上图按时辰排列，庭院里则沿水池两侧分列。
 
 ## 大水法与远瀛观
+
+![从观水法一侧看双塔、三池和远瀛观](images/dawn/01.jpg)
+
+[第 08 组](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/08-dashuifa-dawn.zip)两份工程各自完整，每份内嵌 45 张贴图。看短片中的场景，先打开 **63 号摄影版**。想对照鹿角铜套和莲心飞沫的修订，打开 **64 号基础版**。若只想找双塔、石龛、铜鹿等早期独立模型，见第 02 组。
+
+| 铜鹿回眸 · 第 1815 帧 | 七盘水帘 · 第 2483 帧 | 百锦圆窗 · 第 3293 帧 |
+| --- | --- | --- |
+| ![逐鹿池中的铜鹿](images/dawn/12.jpg) | ![石唇与水帘](images/dawn/16.jpg) | ![远瀛观圆窗](images/dawn/21.jpg) |
+
+[24 镜画面与时间轴](docs/dashuifa/README.md)　·　[从基础版重建摄影修订](source/Dashuifa-Dawn/README.md)　·　[只下载第 63 号文件](tools/README.md)
 
 | 正对远瀛观的逐鹿池 | 海晏堂与大水法的空间关系 |
 | --- | --- |

@@ -34,6 +34,10 @@
 
 由海晏堂向东，穿过双塔之间的庭院，朝北可见远瀛观高台，向南回望则可看见观水法。比对时可参照圆明园遗址公园的[远瀛观介绍](https://www.yuanmingyuanpark.cn/cgll/zyjd/ccy/201101/t20110105_231506.html)与[考古现场记录](https://www.yuanmingyuanpark.cn/xw/202005/t20200518_4405220.html)。
 
+## 第 08 组 · 观水法与朝露分镜
+
+[第 14–16 幅铜版画](https://visualizingcultures.mit.edu/garden_perfect_brightness_02/ymy2_essay02.html)分别提供远瀛观、大水法与观水法的正面视角。第 08 组把这些视角放进同一场景。观看[24 镜](dashuifa/README.md)时，可以从第 3 镜的轴线感受庭院深度，也可以在第 2、23 镜回望[观水法的石屏、御座和双鹤](https://visualizingcultures.mit.edu/garden_perfect_brightness_02/gallery/pages/ymy2016_GrandFtn_throne.htm)。局部金属表面、织物、雕纹与喷水表现服务于近距离镜头。
+
 ## 哪些部分仍有推测
 
 - **建筑**　版画与遗址可以互相约束立面和相对位置。未保留下来的背面、局部构造、室内布置及材料颜色含有推拟。

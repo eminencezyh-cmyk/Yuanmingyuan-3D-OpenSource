@@ -101,7 +101,7 @@ def main():
             "Use Blender in background mode with --disable-autoexec.")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=ROOT / "downloads")
-    parser.add_argument("--sets", nargs="+", choices=[f"{n:02d}" for n in range(1, 8)])
+    parser.add_argument("--sets", nargs="+", choices=[f"{n:02d}" for n in range(1, 9)])
     args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else [])
     items = [x for x in load("catalog.json")["models"] if not args.sets or x["package"][:2] in args.sets]
     for item in items:

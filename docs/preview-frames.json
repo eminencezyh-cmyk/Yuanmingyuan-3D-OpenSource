@@ -742,5 +742,29 @@
     "height": 768,
     "engine": "CYCLES",
     "samples": 12
+  },
+  {
+    "id": 63,
+    "package": "08-dashuifa-dawn",
+    "file": "Dashuifa-Dawn/Dashuifa-Dawn-Camera.blend",
+    "image": "images/models/63.jpg",
+    "scene": "大水法 · 朝露　|　远瀛观",
+    "frame": 3758,
+    "width": 960,
+    "height": 540,
+    "engine": "CYCLES",
+    "samples": 16
+  },
+  {
+    "id": 64,
+    "package": "08-dashuifa-dawn",
+    "file": "Dashuifa-Dawn/Dashuifa-Dawn.blend",
+    "image": "images/models/64.jpg",
+    "scene": "大水法 · 朝露　|　远瀛观",
+    "frame": 1815,
+    "width": 960,
+    "height": 540,
+    "engine": "CYCLES",
+    "samples": 16
   }
 ]

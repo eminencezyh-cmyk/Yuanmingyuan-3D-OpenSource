@@ -1,5 +1,5 @@
 {
-  "version": "v1.0.0",
+  "version": "v1.1.0",
   "repository": "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource",
   "blender": "5.3.1",
   "author": "eminencezyh-cmyk",
@@ -75,6 +75,16 @@
       "sha256": "e0801da10ff378f3fbfe8d8bb6c19f2d7b9b4641e517e234dc98c6b393dc7c73",
       "url": "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/07-early-studies.zip",
       "start": "Haiyantang/Haiyantang.blend"
+    },
+    {
+      "id": "08-dashuifa-dawn",
+      "filename": "08-dashuifa-dawn.zip",
+      "title": "大水法与远瀛观 · 朝露 / Dashuifa at Dawn",
+      "count": 2,
+      "bytes": 1185870292,
+      "sha256": "caa9497a1281a70249e17e11b7bb7721965c79dcb3946172f8c8d10dc13723e6",
+      "url": "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/08-dashuifa-dawn.zip",
+      "start": "Dashuifa-Dawn/Dashuifa-Dawn-Camera.blend"
     }
   ],
   "build_inputs": {
@@ -2328,6 +2338,76 @@
             3840
           ],
           "markers": 9,
+          "engine": "CYCLES",
+          "strips": {}
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "package": "08-dashuifa-dawn",
+      "file": "Dashuifa-Dawn/Dashuifa-Dawn-Camera.blend",
+      "zh": "大水法与远瀛观 · 朝露摄影版",
+      "en": "Dashuifa at Dawn · Camera revision",
+      "bytes": 593702539,
+      "sha256": "29eae9deeba11b4f131449c9123b22fd36ea60d4c46cf36d76d5d63df9a6ae2f",
+      "objects": 3779,
+      "meshes": 701,
+      "vertices": 12731154,
+      "faces": 11214587,
+      "materials": 155,
+      "packed_images": 45,
+      "cameras": 50,
+      "active_scene": "大水法 · 朝露　|　远瀛观",
+      "linked_blend": [],
+      "scenes": [
+        {
+          "name": "大水法 · 朝露　|　远瀛观",
+          "start": 1,
+          "end": 3840,
+          "current": 3758,
+          "camera": "朝 23　朝露 · 两塔三池",
+          "fps": 60,
+          "res": [
+            1920,
+            1080
+          ],
+          "markers": 23,
+          "engine": "CYCLES",
+          "strips": {}
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "package": "08-dashuifa-dawn",
+      "file": "Dashuifa-Dawn/Dashuifa-Dawn.blend",
+      "zh": "大水法与远瀛观 · 朝露基础版",
+      "en": "Dashuifa at Dawn · Base scene",
+      "bytes": 592153560,
+      "sha256": "fb8ea94abf4446a8572c4337652db2d3a2d4303ce9411570b429f9290b37af31",
+      "objects": 3779,
+      "meshes": 701,
+      "vertices": 12731154,
+      "faces": 11214587,
+      "materials": 155,
+      "packed_images": 45,
+      "cameras": 50,
+      "active_scene": "大水法 · 朝露　|　远瀛观",
+      "linked_blend": [],
+      "scenes": [
+        {
+          "name": "大水法 · 朝露　|　远瀛观",
+          "start": 1,
+          "end": 3840,
+          "current": 3758,
+          "camera": "朝 23　朝露 · 两塔三池",
+          "fps": 60,
+          "res": [
+            1920,
+            1080
+          ],
+          "markers": 23,
           "engine": "CYCLES",
           "strips": {}
         }

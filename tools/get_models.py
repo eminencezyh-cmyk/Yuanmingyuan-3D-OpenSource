@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download, verify and optionally unpack the seven Blender model archives."""
+"""Download, verify and optionally unpack the eight Blender model archives."""
 import argparse
 from contextlib import nullcontext
 import hashlib
@@ -14,9 +14,14 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 PROJECT = "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource"
-BASE = PROJECT + "/releases/download/v1.0.0/"
 BLOCK = 1024 * 1024
 SIMPLE_FILES = {"ATTRIBUTION.md", "LICENSE-MODELS.md", "README.md", "SHA256SUMS.txt"}
+
+
+def download_url(name):
+    # The first seven archives stay on the release that originally published them.
+    version = "v1.1.0" if name == "08-dashuifa-dawn.zip" else "v1.0.0"
+    return f"{PROJECT}/releases/download/{version}/{name}"
 
 
 def stream_hash(stream):
@@ -43,7 +48,7 @@ def catalog():
         name = package["filename"]
         if name != package["id"] + ".zip" or name != Path(name).name or "\\" in name:
             raise ValueError("Invalid archive name")
-        if expected[name] != package["sha256"] or package["url"] != BASE + name:
+        if expected[name] != package["sha256"] or package["url"] != download_url(name):
             raise ValueError("Inconsistent download metadata")
         key = package["id"][:2]
         models = [m for m in data["models"] if m["package"] == package["id"]]
@@ -69,7 +74,7 @@ def fetch(package, dest, offline):
         if offset > expected:
             raise ValueError(f"Unexpected partial download size at {part}")
         if offset < expected:
-            req = Request(BASE + name, headers={"User-Agent": "Yuanmingyuan-3D/1.0"})
+            req = Request(download_url(name), headers={"User-Agent": "Yuanmingyuan-3D/1.1"})
             if offset:
                 req.add_header("Range", f"bytes={offset}-")
             print(f"Downloading {name} ({expected / BLOCK:.1f} MiB)", flush=True)
@@ -160,7 +165,7 @@ def main():
         return 0
     keys = list(items) if args.sets == ["all"] else list(dict.fromkeys(k.zfill(2) for k in args.sets))
     if any(key not in items for key in keys):
-        parser.error("Select 01 through 07, or all")
+        parser.error("Select 01 through 08, or all")
     dest = args.dest.resolve()
     dest.mkdir(exist_ok=True, parents=True)
     failed = []

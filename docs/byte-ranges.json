@@ -1,5 +1,5 @@
 {
-  "version": "v1.0.0",
+  "version": "v1.1.0",
   "models": {
     "1": {
       "filename": "01-haiyantang.zip",
@@ -310,6 +310,16 @@
       "filename": "07-early-studies.zip",
       "archive_bytes": 267951785,
       "offset": 19716854
+    },
+    "63": {
+      "filename": "08-dashuifa-dawn.zip",
+      "archive_bytes": 1185870292,
+      "offset": 13586
+    },
+    "64": {
+      "filename": "08-dashuifa-dawn.zip",
+      "archive_bytes": 1185870292,
+      "offset": 593716205
     }
   }
 }

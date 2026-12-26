@@ -28,7 +28,7 @@ def main():
     views = json.loads((ROOT / "docs" / "preview-frames.json").read_text(encoding="utf8"))
     models = {m["id"]: m for m in catalog["models"]}
     if args.model_id not in models:
-        parser.error("Use a file ID from 1 to 62.")
+        parser.error("Use a file ID from 1 to 64.")
     model = models[args.model_id]
     view = next(v for v in views if v["id"] == args.model_id)
     inspect_file(model, args.root.resolve())

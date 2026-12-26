@@ -6,13 +6,13 @@
 
 Use the ID with `python tools/get_one.py 12` from a main-branch checkout to download an individual file. Set numbers and file IDs are independent.
 
-62 份文件分为七组。按文件名在对应 ZIP 中寻找工程。每份文件附所属场景、相机及几何统计，完整信息见 JSON。
+64 份文件分为八组。按文件名在对应 ZIP 中寻找工程。每份文件附所属场景、相机及几何统计，完整信息见 JSON。
 
 Find each file inside its numbered archive. **Faces** counts stored mesh polygons once per data-block, before modifiers. **Images** includes packed images from linked libraries. Figures overlap across study files, so adding them would count the same geometry multiple times.
 
 面数按网格数据块计数，未经修改器求值，同一文件内共享的网格只计一次。贴图计数包含链接库图像。各研究版中有相同几何，跨文件不做累加。列表中的尺寸以 MiB 为单位。
 
-[01 海晏堂与十二生肖水钟](#set-01) · [02 大水法与远瀛观](#set-02) · [03 西洋楼两院联景](#set-03) · [04 雨落海晏堂](#set-04) · [05 石作、铜铸与水法](#set-05) · [06 辰龙成形](#set-06) · [07 早期习作](#set-07)
+[01 海晏堂与十二生肖水钟](#set-01) · [02 大水法与远瀛观](#set-02) · [03 西洋楼两院联景](#set-03) · [04 雨落海晏堂](#set-04) · [05 石作、铜铸与水法](#set-05) · [06 辰龙成形](#set-06) · [07 早期习作](#set-07) · [08 大水法与远瀛观 · 朝露](#set-08)
 
 <a id="set-01"></a>
 
@@ -166,3 +166,18 @@ Haiyantang/Haiyantang.blend is an early west-front study. Haiyantang-Rain/Rain.b
 | ---: | --- | --- | ---: | ---: | ---: |
 | 61 | 海晏堂 · 初版西面<br>Early west facade | `Haiyantang/Haiyantang.blend` | 584,935 | 0 | 18.8 |
 | 62 | 雨时 · 初版场景<br>Early rain scene | `Haiyantang-Rain/Rain.blend` | 4,444,066 | 25 | 236.7 |
+
+<a id="set-08"></a>
+
+## 08　大水法与远瀛观 · 朝露 / Dashuifa at Dawn
+
+[`08-dashuifa-dawn.zip`](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/08-dashuifa-dawn.zip)　·　1,130.9 MiB　·　[24 镜 / Shot gallery](dashuifa/README.md)
+
+建议先打开 63 号摄影版。第 3758 帧可看开场全景，第 1973 帧可对比鹿角出水口。两份工程均可独立使用。
+
+Open 63 at frame 3758 for the opening panorama. Compare frame 1973 in both scenes for the antler fittings. Both files are self-contained.
+
+| ID | 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
+| ---: | --- | --- | ---: | ---: | ---: |
+| 63 | 大水法与远瀛观 · 朝露摄影版<br>Dashuifa at Dawn · Camera revision | `Dashuifa-Dawn/Dashuifa-Dawn-Camera.blend` | 11,214,587 | 45 | 566.2 |
+| 64 | 大水法与远瀛观 · 朝露基础版<br>Dashuifa at Dawn · Base scene | `Dashuifa-Dawn/Dashuifa-Dawn.blend` | 11,214,587 | 45 | 564.7 |

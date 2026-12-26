@@ -5,13 +5,13 @@ title: "圆明园西洋楼三维复原 · Yuanmingyuan, The Western Mansions"
 authors:
   - name: "eminencezyh-cmyk"
     website: "https://github.com/eminencezyh-cmyk"
-version: "1.0.0"
-date-released: "2026-12-20"
+version: "1.1.0"
+date-released: "2026-12-26"
 url: "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource"
 repository-code: "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource"
-repository-artifact: "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.0.0"
+repository-artifact: "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.1.0"
 license: CC-BY-4.0
-abstract: "An interpretive 3D reconstruction of Haiyantang, the zodiac water clock, Dashuifa and Yuanyingguan in the Old Summer Palace. The collection contains 62 editable Blender files across seven archives. Original Blender code is separately covered by the MIT license."
+abstract: "An interpretive 3D reconstruction of Haiyantang, the zodiac water clock, Dashuifa and Yuanyingguan in the Old Summer Palace. The collection contains 64 editable Blender files across eight archives. Original Blender code is separately covered by the MIT license."
 keywords:
   - Yuanmingyuan
   - Blender

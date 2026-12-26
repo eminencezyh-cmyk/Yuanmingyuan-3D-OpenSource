@@ -25,8 +25,21 @@ This project-wide register covers all packages. Individual files use subsets of 
 | [wood table](https://polyhaven.com/a/wood_table) | Dimitrios Savva |
 | [worn mossy plasterwall](https://polyhaven.com/a/worn_mossy_plasterwall) | Amal Kumar |
 | [worn rock natural 01](https://polyhaven.com/a/worn_rock_natural_01) | Rob Tuytel, Dimitrios Savva |
+| [crepe satin](https://polyhaven.com/a/crepe_satin) | colormass, Rico Cilliers |
+| [rosewood veneer 02](https://polyhaven.com/a/rosewood_veneer_02) | Jenelle van Heerden |
+| [sandy gravel 02](https://polyhaven.com/a/sandy_gravel_02) | Dario Barresi |
+| [velour velvet](https://polyhaven.com/a/velour_velvet) | colormass, Rico Cilliers |
 
 [Leaf Set 028](https://ambientcg.com/view?id=LeafSet028) by ambientCG · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · [Source terms](https://docs.ambientcg.com/license/). 雨景落叶使用了色彩、法线与粗糙度数据。
+
+## 朝露 · 表面细节与材质检查 / Surface detail and material review
+
+第 08 组制作时使用了是栗子老师呀（Dalizi2026）发布的 [lizi-pbr-skill](https://github.com/Dalizi2026/lizi-pbr-skill/tree/ffe593bf3cd32ac20569e8ffe23ffcb7dd80b94c) 检查材质。按该版本的[素材许可说明](https://github.com/Dalizi2026/lizi-pbr-skill/blob/ffe593bf3cd32ac20569e8ffe23ffcb7dd80b94c/LICENSE)，以下七张表面细节图沿用 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。不分发工具代码、提示词、预设和文档。打开模型不需要安装此工具。
+
+The following detail maps keep their upstream CC0 terms as documented by the tool author. The tool, its prompts, presets and documentation are separate from this distribution.
+
+- `dust_speckle.png`, `fingerprints_smudges.png`, `micro_scratches.png`, `oil_grime_streaks.png`
+- `pitting_micro_dents.png`, `surface_roughness_var.png`, `wood_grain_pores.png`
 
 ## 远景地形 · Distant terrain
 

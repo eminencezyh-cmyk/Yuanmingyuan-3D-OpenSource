@@ -1,10 +1,10 @@
 <a id="top"></a>
 
-# 逐件看图 · Gallery of 62 Blender files
+# 逐件看图 · Gallery of 64 Blender files
 
 [项目首页](../README.md) · [详细目录](CATALOG.md) · [English home](../README.en.md) · [下载](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases)
 
-[01 海晏堂与十二生肖水钟](#group-01) · [02 大水法与远瀛观](#group-02) · [03 西洋楼两院联景](#group-03) · [04 雨落海晏堂](#group-04) · [05 石作、铜铸与水法](#group-05) · [06 辰龙成形](#group-06) · [07 早期习作](#group-07)
+[01 海晏堂与十二生肖水钟](#group-01) · [02 大水法与远瀛观](#group-02) · [03 西洋楼两院联景](#group-03) · [04 雨落海晏堂](#group-04) · [05 石作、铜铸与水法](#group-05) · [06 辰龙成形](#group-06) · [07 早期习作](#group-07) · [08 大水法与远瀛观 · 朝露](#group-08)
 
 以下每张图都由相应的发布文件解压后重新渲染。点开图片可看大图。相机、帧号及试渲设置见[记录](preview-frames.json)。部分独立组件带透明背景，图册采用深青色底。水流和材质研究中的相邻版本可对照浏览。
 
@@ -115,5 +115,17 @@ Every preview was rendered from the matching extracted .blend file. Tap an image
 | 工程 / Model | 工程 / Model |
 | :---: | :---: |
 | <a href="../images/models/61.jpg"><img src="../images/models/61.jpg" alt="海晏堂 · 初版西面" width="414"></a><br>**海晏堂 · 初版西面**<br>Early west facade · f1 | <a href="../images/models/62.jpg"><img src="../images/models/62.jpg" alt="雨时 · 初版场景" width="292"></a><br>**雨时 · 初版场景**<br>Early rain scene · f508 |
+
+[返回页首 / Top](#top)
+
+<a id="group-08"></a>
+
+## 08　大水法与远瀛观 · 朝露 / Dashuifa at Dawn
+
+[文件路径与说明 / File paths](CATALOG.md#set-08)　·　[24 镜 / Shot gallery](dashuifa/README.md)　·　`08-dashuifa-dawn.zip`
+
+| 工程 / Model | 工程 / Model |
+| :---: | :---: |
+| <a href="../images/models/63.jpg"><img src="../images/models/63.jpg" alt="大水法双塔与远瀛观" width="414"></a><br>**大水法与远瀛观 · 朝露摄影版**<br>Camera revision · f3758 | <a href="../images/models/64.jpg"><img src="../images/models/64.jpg" alt="逐鹿池中的铜鹿" width="414"></a><br>**大水法与远瀛观 · 朝露基础版**<br>Base scene · f1815 |
 
 [返回页首 / Top](#top)

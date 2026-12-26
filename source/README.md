@@ -67,3 +67,11 @@ The numbered archives are the editable source of record for the component studie
 ## 5　雨景 · Rain
 
 [从早期雨景重建 50 秒主场景](Haiyantang-Rain60/README.md) · Rebuild the Rain60 master and inspect its 18 refinement passes. Use the **current main branch** for this additional workflow.
+
+## 6　大水法与远瀛观 · 朝露 / Dashuifa at Dawn
+
+[重建摄影修订](Dashuifa-Dawn/README.md)　·　[24 镜对照](../docs/dashuifa/README.md)
+
+第 08 组以 64 号完整基础版为输入，重建 63 号摄影版的鹿角铜套形态键和莲心镜头的近裁剪动画。场景本身保存在原生 Blender 文件中。第 02 组的日景生成脚本对应早期版本。
+
+Use base scene 64 to reproduce the fitted bronze ferrules and near-plane animation in scene 63. The earlier daylight scripts in section 2 describe a separate version.

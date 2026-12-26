@@ -1,10 +1,23 @@
 # 发布验证 · Release checks
 
-[项目首页](../README.md) · [发行页](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.0.0) · [图册](GALLERY.md) · [复查命令](../tools/README.md)
+[项目首页](../README.md) · [发行页](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases) · [图册](GALLERY.md) · [复查命令](../tools/README.md)
+
+## v1.1.0　朝露 · Dashuifa at Dawn
+
+2026 年 12 月 26 日，使用 Blender 5.3.1 后台模式、默认配置和禁用自动脚本的环境检查第 08 组。第 01–07 组的下载地址与 ZIP 校验值保持不变。
+
+- 校验 `08-dashuifa-dawn.zip` 的 1,185,870,292 字节和 SHA-256，重新解压并独立打开两个场景。每份包含 3779 个对象、701 个网格、155 份材质、45 张内嵌图像。两份场景存在大量相同几何。
+- 与制作原件对照，核验几何数量、动作、材质、相机、分镜和贴图。四张织物贴图移除了带来源路径的 JPEG 元数据，压缩图像数据未改动。发布副本无外部链接库、音频、视频和缺失 ID。
+- 在摄影版抽查第 83、862、1973、2483、3135、3758 帧，在基础版抽查第 1815、1973 帧。再从解压后的两份文件各渲染一张 960 × 540、16 采样的[图册预览](GALLERY.md#group-08)。
+- 核对[镜头表](dashuifa/README.md)，24 镜正好覆盖 3840 个工程帧。从 64 号基础版重算鹿角连接处，4055 个顶点发生调整，结果与 63 号摄影版保存的形态键一致。逐帧在三个快门时刻核对两个动画通道。
+
+The new archive was unpacked and both scenes were loaded independently with automatic script execution disabled. The gallery views were rendered from the extracted files. The fitted geometry and the two stepped animation channels were checked by [rebuilding from the base file](../source/Dashuifa-Dawn/README.md). These are sampled renders, with exhaustive frame mapping and channel checks.
+
+## v1.0.0　原始七组 · Original seven archives
 
 首版使用 Blender 5.3.1，在独立目录操作发布副本。测试日期为 2026 年 12 月 20 日。原始工程单独保留。
 
-## 归档检查
+### 归档检查
 
 - **62 份 .blend，67 个场景**　逐个打开导出前的文件和重新解压的副本，核对对象、网格、顶点、多边形、相机、材质、动作、时间线、帧率与当前镜头。独立版本保留了未在当前场景中使用、但仍有研究价值的网格和动作。
 - **图像与引用**　逐文件验证已打包图像的内容摘要。第 03 组的 Seven-Views.blend 通过相对路径引用同目录中的 Xiyanglou.blend。其他 61 份工程没有外部 Blender 链接库。附加到本地的数据块保留相对来源记录，可在不加载源文件的情况下使用。
@@ -12,7 +25,7 @@
 - **画面**　每份工程都在关闭自动执行脚本的独立 Blender 环境中打开，并实际渲染至少一个画面。参阅[62 张预览](GALLERY.md)和[帧号清单](preview-frames.json)。这些是抽帧检查，完整长片没有随模型重新渲染。
 - **96 秒联剪**　第 04 组含 35 段三维场景条。核对 1–5,760 帧的来源场景、机位和原始帧号，覆盖连续无缺口。时间线为每秒 60 帧。详见[机位表](SHOTS.md)。
 
-## 从公开链接下载 · Anonymous download verification
+### 从公开链接下载 · Anonymous download verification
 
 表格中的通过表示从公开链接下载的 ZIP 与本地发行文件逐字节摘要相同，且 ZIP 内部 CRC 复查通过。分包共 5,540,965,428 字节，约 5.16 GiB。随后用[公开检查工具](../tools/check_models.py)重新打开七个下载包中的 62 份工程，全部通过 Blender 复查。
 
@@ -28,7 +41,7 @@
 
 [主要分包及目录摘要](SHA256SUMS.txt) · [雨景补充输入摘要](rain-inputs.sha256) · [每份模型摘要](catalog.json)
 
-## 从源码重建 · Rebuild results
+### 从源码重建 · Rebuild results
 
 在独立目录按[重建指南](../source/README.md)重新生成以下七份工程。表中均为原始网格统计，未应用修改器。同一数据块的多个实例只计一次。
 

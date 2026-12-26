@@ -1,8 +1,10 @@
 # Yuanmingyuan · The Western Mansions
 
-[Downloads](#downloads) · [62-file catalog](docs/CATALOG.md) · [Build from source](source/README.md) · [中文](README.md)
+[Downloads](#downloads) · [64-file catalog](docs/CATALOG.md) · [Build from source](source/README.md) · [中文](README.md)
 
 ![View across the zodiac water clock towards Haiyantang](images/haiyantang.jpg)
+
+**New · [Dashuifa at Dawn](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/08-dashuifa-dawn.zip)**　Open `Dashuifa-Dawn-Camera.blend` in set 08. Jump to frame 3758 for the opening panorama. [Browse all 24 shots](docs/dashuifa/README.md) · [Release notes](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.1.0)
 
 Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towards the Great Fountain beneath Yuanyingguan. The project brings two courtyards in Beijing’s Old Summer Palace into Blender. Explore the full site or open individual fountains, sculptures and buildings for close study.
 
@@ -10,7 +12,7 @@ Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towar
 
 ## Downloads
 
-**62 Blender projects in 7 independent archives, 5.16 GiB in total.** Tested in Blender 5.3.1. Textures are packed. No add-ons are required to open or edit the scenes.
+**64 Blender projects in 8 independent archives, 6.26 GiB in total.** Tested in Blender 5.3.1. Textures are packed. No add-ons are required to open or edit the scenes.
 
 | Catalog | Files | Highlights | ZIP |
 | --- | ---: | --- | ---: |
@@ -21,14 +23,15 @@ Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towar
 | [05 Details in rain](docs/CATALOG.md#set-05) | 10 | Mouth jets, fountain sheets, carvings, bronze and stairs | [1,347 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/05-rain-details.zip) |
 | [06 Modeling the dragon](docs/CATALOG.md#set-06) | 4 | Nine-second build sequence and two reflected eye studies | [47.3 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/06-dragon.zip) |
 | [07 Early studies](docs/CATALOG.md#set-07) | 2 | First west-front study and early rain version | [256 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/07-early-studies.zip) |
+| [08 Dashuifa at Dawn](docs/CATALOG.md#set-08) | 2 | 64-second camera revision and complete base scene, 24 shots | [1,131 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/08-dashuifa-dawn.zip) |
 
-[All release files](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.0.0) · [Checksums](docs/SHA256SUMS.txt) · [JSON catalog](docs/catalog.json)
+[All release files](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases) · [Checksums](docs/SHA256SUMS.txt) · [JSON catalog](docs/catalog.json)
 
 **First visit**　Open `Haiyantang-Qianlong/Haiyantang.blend` from set 01. Go to frame 1321 for the noon fountain. Individual animals are in `models/zodiac`. For the nine-second dragon demonstration alone, get set 06.
 
 **One model only**　From a current main-branch checkout, `python tools/get_one.py 12` retrieves the 19.6 MiB seated dragon. See the [single-file guide](tools/README.md) for details. GitHub's Code menu provides scripts and documentation. The additional input archives are only needed to build from source.
 
-[Model gallery](docs/GALLERY.md) · [Historical evidence](docs/HISTORY.md) · [Validation](docs/VALIDATION.md) · [Download tools](tools/README.md) · [Offline atlas](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/Yuanmingyuan-Atlas.html)
+[Model gallery](docs/GALLERY.md) · [Historical evidence](docs/HISTORY.md) · [Validation](docs/VALIDATION.md) · [Download tools](tools/README.md) · [Offline atlas](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/Yuanmingyuan-Atlas.html)
 
 ## The zodiac clock
 
@@ -37,6 +40,16 @@ Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towar
 Set 01 includes a 42-second demonstration in `study/Water-Clock.blend`. This plate orders the figures by time. In the courtyard, six figures sit on each bank.
 
 ## The Great Fountain and Yuanyingguan
+
+![Panorama from the opening shot](images/dawn/01.jpg)
+
+[Set 08](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/08-dashuifa-dawn.zip) contains two complete, independent scenes with 45 packed images each. Choose **63** for the camera version, or **64** for the base scene. For the earlier studies of individual parts, use set 02. The 64-second edit draws on 23 cameras. Its opening and closing shots share one continuous move.
+
+| Bronze deer · F1815 | Water curtain · F2483 | Round window · F3293 |
+| --- | --- | --- |
+| ![Bronze stag](images/dawn/12.jpg) | ![Water curtain](images/dawn/16.jpg) | ![Glazed window](images/dawn/21.jpg) |
+
+[24 shots and frame numbers](docs/dashuifa/README.md) · [Recreate the two camera adjustments](source/Dashuifa-Dawn/README.md) · [Get file 63 only](tools/README.md)
 
 | Facing the palace | A walk through the two courtyards |
 | --- | --- |

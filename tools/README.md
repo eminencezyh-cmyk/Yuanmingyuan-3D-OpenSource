@@ -2,13 +2,27 @@
 
 [项目首页](../README.md) · [按图找模型](../docs/GALLERY.md) · [按文件名找模型](../docs/CATALOG.md) · [Releases](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases)
 
-查看模型可以直接从发行页下载 ZIP。批量下载、断点续传或核对完整性，可在仓库根目录运行以下命令。只需要 Python 3.10 或以上版本的标准库。命令只处理七个模型包。生成工程所需的附加素材见[源码指南](../source/README.md)。
+查看模型可以直接从发行页下载 ZIP。批量下载、断点续传或核对完整性，可在仓库根目录运行以下命令。只需要 Python 3.10 或以上版本的标准库。命令只处理八个模型包。生成工程所需的附加素材见[源码指南](../source/README.md)。
 
-Download a ZIP manually from Releases or use Python 3.10+ from the repository root. No additional Python packages are needed. The commands below handle the seven model archives only. See the [build guide](../source/README.md) for optional source inputs.
+Download a ZIP manually from Releases or use Python 3.10+ from the repository root. No additional Python packages are needed. The commands below handle the eight model archives only. See the [build guide](../source/README.md) for optional source inputs.
+
+## 大水法 · 朝露 / Dashuifa at Dawn
+
+下载第 08 组中的摄影版（约 566 MiB），或改用下面第二个命令下载整个分包。二选一即可。组 01–07 仍从 v1.0.0 下载，第 08 组从 v1.1.0 下载。详见[24 镜对照](../docs/dashuifa/README.md)。
+
+Choose **one** of these commands. The first downloads just the camera scene. The second retrieves both complete scenes with documentation and checksums.
+
+```sh
+python tools/get_one.py 63
+```
+
+```sh
+python tools/get_models.py 08 --extract
+```
 
 ## 只取一个模型 · Retrieve one model
 
-在[模型目录](../docs/CATALOG.md)中查 ID，或运行下列命令。文件 ID 是 01–62，指向某份 .blend。分包编号是 01–07，指向整个 ZIP。
+在[模型目录](../docs/CATALOG.md)中查 ID，或运行下列命令。文件 ID 是 01–64，指向某份 .blend。分包编号是 01–08，指向整个 ZIP。
 
 The first command lists individual IDs. The second searches for a dragon. The final command gets just the seated dragon and the nine-second animation, keeping their original paths under `downloads/selected`.
 
@@ -46,9 +60,9 @@ Archive and individual model hashes are both checked. With `--extract`, the ZIP 
 python tools/get_models.py all
 ```
 
-七个 ZIP 合计约 5.16 GiB。若全部解压并保留压缩包，请预留约 11 GiB。加 `--dest` 可指定存放目录。如果下载中断，请重跑同一命令。服务器支持时会从 `.part` 文件续传。遇到摘要不符的完整文件会停止处理该分包并保留原件。
+八个 ZIP 合计约 6.26 GiB。若全部解压并保留压缩包，请预留约 13 GiB。加 `--dest` 可指定存放目录。如果下载中断，请重跑同一命令。服务器支持时会从 `.part` 文件续传。遇到摘要不符的完整文件会停止处理该分包并保留原件。
 
-The archives total 5.16 GiB. Reserve about 11 GiB to keep all ZIPs and unpack them. Use `--dest` for a different folder. Run the same command to resume an interrupted transfer where the server supports byte ranges. A mismatched ZIP is left in place for review.
+The archives total 6.26 GiB. Reserve about 13 GiB to keep all ZIPs and unpack them. Use `--dest` for a different folder. Run the same command to resume an interrupted transfer where the server supports byte ranges. A mismatched ZIP is left in place for review.
 
 ## 离线核验 · Offline verification
 
@@ -63,7 +77,7 @@ No network connection is made in this mode. Replace `all` with the desired numbe
 ## 复查场景 · Inspect the scenes
 
 - [文件清单与逐项 SHA-256](../docs/catalog.json)
-- [七个模型包与日景重建素材的校验清单](../docs/SHA256SUMS.txt)
+- [八个模型包与日景重建素材的校验清单](../docs/SHA256SUMS.txt)
 - [雨景额外素材的校验值](../docs/rain-inputs.sha256)
 - [预览所用机位与帧号](../docs/preview-frames.json)
 - [从早期工程重建雨景](../source/Haiyantang-Rain60/README.md)
@@ -74,7 +88,7 @@ No network connection is made in this mode. Replace `all` with the desired numbe
 blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P tools/check_models.py -- --root downloads --sets 01 06
 ```
 
-这一步用于完整解压的原始分包，省略 `--sets 01 06` 则检查七组。只读打开场景，核对几何数量、相机、帧号、贴图和链接库。第 04 组额外逐帧核对 35 段三维镜头的来源与切换。已修改或另存的工程会产生不同的文件摘要。
+这一步用于完整解压的原始分包，省略 `--sets 01 06` 则检查八组。只读打开场景，核对几何数量、相机、帧号、贴图和链接库。第 04 组额外逐帧核对 35 段三维镜头的来源与切换。已修改或另存的工程会产生不同的文件摘要。
 
 This read-only Blender check expects entire extracted sets. Omit `--sets 01 06` to audit every set. It checks geometry counts, cameras, frames, packed textures and library links. For set 04 it checks the source mapping of every frame across all 35 shots. Run it on unmodified archives.
 

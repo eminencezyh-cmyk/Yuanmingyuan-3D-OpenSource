@@ -142,11 +142,11 @@ const el=(name,cls,value)=>{const n=document.createElement(name);if(cls)n.classN
 const pack=id=>data.packages.find(p=>p.id===id);
 const short=id=>id.slice(0,2);
 const size=b=>((b/1048576).toLocaleString("en-US",{maximumFractionDigits:1}))+" MiB";
-const names=["海晏堂","大水法","两院联景","雨景主场景","雨景细部","辰龙","早期习作"];
-const english=["Haiyantang","Great Fountain","Both courts","Rain masters","Rain details","Dragon","Early studies"];
+const names=["海晏堂","大水法","两院联景","雨景主场景","雨景细部","辰龙","早期习作","大水法 · 朝露"];
+const english=["Haiyantang","Great Fountain","Both courts","Rain masters","Rain details","Dragon","Early studies","Dashuifa at Dawn"];
 const group=id=>(en?english:names)[Number(short(id))-1];
 const title=m=>en?m.en:m.zh;
-const queries=["正楼 水法 水钟 生肖 天干地支 阶梯 建筑 clock architecture","大水法 远瀛观 观水法 喷泉 逐鹿 建筑 fountains architecture","七图对照 两院联景 西洋楼 版画 联览 engravings views","雨落海晏堂 正片 运镜 雨景 animation 96秒","石作 铜首 雨景 水法 细部 studies","建模过程 龙首 眼睛 辰龙 dragon eye","原型 初版 西楼 雨景"];
+const queries=["正楼 水法 水钟 生肖 天干地支 阶梯 建筑 clock architecture","大水法 远瀛观 观水法 喷泉 逐鹿 建筑 fountains architecture","七图对照 两院联景 西洋楼 版画 联览 engravings views","雨落海晏堂 正片 运镜 雨景 animation 96秒","石作 铜首 雨景 水法 细部 studies","建模过程 龙首 眼睛 辰龙 dragon eye","原型 初版 西楼 雨景","大水法 远瀛观 观水法 逐鹿 双鹤 铜鹿 八叉角泉 七盘 跌水 朝露 24镜 64秒 摄影版 喷泉 fountain deer crane dawn"];
 function tokens(m){
  const k=Number(short(m.package))-1;
  const extras=[8,9,10,11,12,13,14,15,16,17,18,19].includes(m.id)?" 十二生肖 兽首 铜首 坐像 head zodiac":"";
@@ -174,7 +174,7 @@ function update(){
   language:["English","中文"],
   headline:["圆明园西洋楼","The Western Mansions"],
   strap:["海晏堂与十二生肖水钟　·　大水法与远瀛观","Haiyantang, the zodiac clock and the Great Fountain"],
-  help:["62 份 Blender 工程，分为 7 包。点击缩略图查看模型路径和下载入口。","62 Blender files in 7 archives. Select an image for the model path and download."],
+  help:["64 份 Blender 工程，分为 8 包。点击缩略图查看模型路径和下载入口。","64 Blender files in 8 archives. Select an image for the model path and download."],
   catalog:["文件目录与校验值 ↗","Files and checksums ↗"],
   heading:["模型图录","Model gallery"],
   credits:["素材来源 ↗","Credits ↗"],
@@ -207,7 +207,7 @@ function draw(){
   const card=el("button","card");
   card.type="button";card.setAttribute("aria-label",title(m)+" · "+m.file);
   card.onclick=()=>openItem(index);
-  const fit=[1,6,20,21,26,43,44,46,53,54,55,56,57,58,61].includes(m.id)?"wide":[45,47,48,49,50,51,52,59,60,62].includes(m.id)?"tall":"";
+  const fit=[1,6,20,21,26,43,44,46,53,54,55,56,57,58,61,63,64].includes(m.id)?"wide":[45,47,48,49,50,51,52,59,60,62].includes(m.id)?"tall":"";
   const frame=el("span","picture "+fit),photo=el("img");
   photo.alt=title(m);photo.src=m.img;photo.decoding="async";photo.loading=index<8?"eager":"lazy";
   frame.append(photo,el("span","ind",short(m.package)+" · "+group(m.package)));
@@ -237,6 +237,8 @@ function openItem(idx){
  if(m.id===44)hint=text("请把 Seven-Views.blend 与 Xiyanglou.blend 放在一起，用方向键查看 1321 至 1327 帧。","Keep Seven-Views.blend beside Xiyanglou.blend and step through frames 1321–1327.");
  if(m.id===45)hint=text("在顶部场景菜单选择「西楼十二辰 · 96 秒三维联剪」，即可在 35 个镜头间浏览。","Select the scene named “西楼十二辰 · 96 秒三维联剪” for the 35-shot edit.");
  if(m.id===57)hint=text("从第 1 帧播放至第 540 帧，查看 9 秒造型演示。","Play frames 1–540 for the nine-second modeling sequence.");
+ if(m.id===63)hint=text("摄影版 · 第 3758 帧看开场全景，第 1973 帧看鹿角铜套，第 862 帧看莲心飞沫。","Camera revision · F3758 opening panorama, F1973 antler jets, F862 lotus spray.");
+ if(m.id===64)hint=text("基础版 · 第 1815 帧看铜鹿，第 2483 帧看七盘跌水。可与第 63 号文件对照。","Base scene · F1815 bronze stag, F2483 cascade. Compare with file 63.");
  $("hint").textContent=hint;
  $("download").href=p.url;
  $("download").textContent=text("下载第 "+short(p.id)+" 组","Download set "+short(p.id))+"  ·  "+size(p.bytes)+" ↗";
@@ -246,7 +248,7 @@ function openItem(idx){
 $("hero").src=data.cover;
 $("repo").href=data.repository;
 $("catalog").href=data.repository+"/blob/main/docs/CATALOG.md";
-$("all").href=data.repository+"/releases/tag/"+data.version;
+$("all").href=data.repository+"/releases";
 $("owner").textContent="© 2026 "+data.author;$("owner").href=data.repository;
 $("credits").href=data.credits;
 $("reset").onclick=()=>{active="";$("search").value="";$("sort").value="index";filters();draw();$("search").focus()};
