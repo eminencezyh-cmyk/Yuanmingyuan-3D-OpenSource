@@ -13,6 +13,12 @@
 
 The new archive was unpacked and both scenes were loaded independently with automatic script execution disabled. The gallery views were rendered from the extracted files. The fitted geometry and the two stepped animation channels were checked by [rebuilding from the base file](../source/Dashuifa-Dawn/README.md). These are sampled renders, with exhaustive frame mapping and channel checks.
 
+### 公开下载复查 · Public download check
+
+从 [v1.1.0 公开发行页](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.1.0)以未登录方式分段读取第 08 组。用 `get_one.py` 下载两份完整工程，再取 ZIP 其余三个区段。按字节顺序计算整包 SHA-256，结果与[发布清单](SHA256SUMS.txt)一致。下载得到的 63、64 号文件均通过 `check_models.py` 的 Blender 复查。目录、校验表和离线图册也通过未登录下载核验。
+
+The anonymous range requests covered every byte of the ZIP. Both downloaded projects reopened in Blender 5.3.1 and matched the published catalog. The public offline gallery and its checksum match the local build.
+
 ## v1.0.0　原始七组 · Original seven archives
 
 首版使用 Blender 5.3.1，在独立目录操作发布副本。测试日期为 2026 年 12 月 20 日。原始工程单独保留。
