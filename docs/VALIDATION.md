@@ -15,6 +15,12 @@
 
 Both scenes were rebuilt from the offline kit, opened without script auto-execution and compared with their production files. Stored mesh data, packed images and sampled camera transforms matched. These checks concern the digital scene and do not establish historical accuracy.
 
+### 第 09 组公开下载复查 · Public download check
+
+从 [v1.2.0 公开发行页](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.2.0)以未登录方式下载并校验全部 6 个附件。模型包共 740,959,540 字节，离线重建包共 119,681,428 字节。分段下载覆盖两个 ZIP 的全部内容，两个文件的 SHA-256 都与[公开清单](SHA256SUMS.txt)一致。校验重建包内 126 个文件，再用仓库工具从下载的模型包中分别取出 65、66 号工程。两份均在 Blender 5.3.1 中重新打开并通过检查。
+
+All six assets were downloaded without signing in and matched the published build. The range checks covered every byte of both archives. Both public scenes reopened successfully in Blender 5.3.1, and all 126 files in the rebuild manifest passed verification.
+
 ## v1.1.0　朝露 · Dashuifa at Dawn
 
 2026 年 12 月 26 日，使用 Blender 5.3.1 后台模式、默认配置和禁用自动脚本的环境检查第 08 组。第 01–07 组的下载地址与 ZIP 校验值保持不变。
