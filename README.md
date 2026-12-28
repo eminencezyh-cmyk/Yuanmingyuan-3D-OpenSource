@@ -1,18 +1,18 @@
 # 圆明园西洋楼 · 三维复原
 
-[下载模型](#downloads)　·　[64 份工程目录](docs/CATALOG.md)　·　[重建源码](source/README.md)　·　[English](README.en.md)
+[下载模型](#downloads)　·　[66 份工程目录](docs/CATALOG.md)　·　[重建源码](source/README.md)　·　[English](README.en.md)
 
 ![从西面望向海晏堂，十二生肖水钟环绕石蚌](images/haiyantang.jpg)
 
-**新发布　[大水法与远瀛观 · 朝露](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/08-dashuifa-dawn.zip)**　下载第 08 组，打开 `Dashuifa-Dawn-Camera.blend`，第 3758 帧看开场全景。[浏览 24 镜](docs/dashuifa/README.md)　·　[发行说明](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.1.0)
+**新发布　[线法山与湖东线法画](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/09-xianfashan.zip)**　先看第 3150 帧的街道，再看第 3390 帧的木架。[浏览 22 镜](docs/xianfashan/README.md)　·　[发行说明](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.2.0)
 
-沿着海晏堂的弧形水池，可以看清十二尊生肖坐像的姿态。走上两侧石阶，经过正楼和蓄水楼，再往东便是大水法与远瀛观。这里收录了两院的总场景，也把屋顶、喷泉、铜兽和石雕拆成了可单独编辑的 Blender 工程。
+沿着海晏堂的弧形水池，可以看清十二尊生肖坐像的姿态。走上两侧石阶，经过正楼和蓄水楼，再往东便是大水法与远瀛观。继续向东，线法山的盘山路绕着八角亭，隔水便是湖东线法画。这里收录了整座庭院的场景，也把屋顶、喷泉、铜兽和石雕拆成了可单独编辑的 Blender 工程。
 
 <a id="downloads"></a>
 
 ## 选择下载
 
-**64 份工程，8 个独立模型包，共 6.26 GiB。** 用 Blender 5.3.1 打开。贴图已打包，查看和编辑模型无需安装插件。
+**66 份工程，9 个独立模型包，共 6.95 GiB。** 用 Blender 5.3.1 打开。贴图已打包，查看和编辑模型无需安装插件。
 
 | 分包目录 | 工程数 | 主要内容 | 下载 ZIP |
 | --- | ---: | --- | ---: |
@@ -24,6 +24,7 @@
 | [06 辰龙成形](docs/CATALOG.md#set-06) | 4 | 9 秒建模演示、材质与两种眼部倒影 | [47.3 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/06-dragon.zip) |
 | [07 早期习作](docs/CATALOG.md#set-07) | 2 | 初版西立面与早期雨景 | [256 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/07-early-studies.zip) |
 | [08 大水法与远瀛观 · 朝露](docs/CATALOG.md#set-08) | 2 | 64 秒、24 镜摄影修订版与完整基础版 | [1,131 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/08-dashuifa-dawn.zip) |
+| [09 线法山与湖东线法画](docs/CATALOG.md#set-09) | 2 | 60 秒、22 镜影院版与基础版，含画墙及背架 | [707 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/09-xianfashan.zip) |
 
 [全部发行文件](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases)　·　[文件校验值](docs/SHA256SUMS.txt)　·　[机器可读目录](docs/catalog.json)
 
@@ -31,7 +32,21 @@
 
 **只想取一件**　[查看单件下载方法](tools/README.md)。例如从[主分支](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/archive/refs/heads/main.zip)解压目录运行 `python tools/get_one.py 12`，可以只下载 19.6 MiB 的龙首坐像。GitHub 的 Code 按钮提供源码和文档。
 
-[逐件看图](docs/GALLERY.md)　·　[复原依据与取舍](docs/HISTORY.md)　·　[下载与验证记录](docs/VALIDATION.md)　·　[下载与校验工具](tools/README.md)　·　[下载离线图册](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/Yuanmingyuan-Atlas.html)
+[逐件看图](docs/GALLERY.md)　·　[复原依据与取舍](docs/HISTORY.md)　·　[下载与验证记录](docs/VALIDATION.md)　·　[下载与校验工具](tools/README.md)　·　[下载离线图册](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/Yuanmingyuan-Atlas.html)
+
+## 线法山与湖东线法画
+
+![从西门俯看线法山、八角亭和东门](images/xianfashan/hill.jpg)
+
+打开 **65 号 `Xianfashan-Cinema.blend`**。把时间线拉到第 3150 帧，路面在远处接上了画里的山谷。跳到第 3390 帧，能看见屋后撑起景墙的木架。按小键盘 0 退出摄影机，试着沿岸横移，看哪一扇窗最先露出破绽。
+
+| 第 3150 帧 · 正看街道 | 第 3390 帧 · 斜看画背 |
+| :---: | :---: |
+| [![湖东线法画正面](images/xianfashan/street.jpg)](images/xianfashan/street.jpg) | [![画墙与支架](images/xianfashan/back.jpg)](images/xianfashan/back.jpg) |
+
+第 09 组的两份文件都可独立打开。**66 号基础版**从西门起步。影院版先俯瞰山亭，另做了门饰、檐角与背架。两者均以乾隆铜版图第十七至二十图等史料为参照。远山是 ImageGen 新绘的布景，尺寸、色彩和画背均含艺术推拟。
+
+[下载两份工程](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/09-xianfashan.zip)　·　[22 镜图册](docs/xianfashan/README.md)　·　[从空场景构建](source/Xianfashan/README.md)　·　[离线重建包 114 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/Xianfashan-Rebuild.zip)
 
 ## 十二生肖水钟
 

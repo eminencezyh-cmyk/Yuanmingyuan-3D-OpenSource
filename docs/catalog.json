@@ -1,5 +1,5 @@
 {
-  "version": "v1.1.0",
+  "version": "v1.2.0",
   "repository": "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource",
   "blender": "5.3.1",
   "author": "eminencezyh-cmyk",
@@ -85,6 +85,16 @@
       "sha256": "caa9497a1281a70249e17e11b7bb7721965c79dcb3946172f8c8d10dc13723e6",
       "url": "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/08-dashuifa-dawn.zip",
       "start": "Dashuifa-Dawn/Dashuifa-Dawn-Camera.blend"
+    },
+    {
+      "id": "09-xianfashan",
+      "filename": "09-xianfashan.zip",
+      "title": "线法山与湖东线法画 / Perspective Hill and the Painted Street",
+      "count": 2,
+      "bytes": 740959540,
+      "sha256": "a893c0831b6fd0e473e1159c08dc9e04e5b3ef0833dcea72723aa59f87e0c420",
+      "url": "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/09-xianfashan.zip",
+      "start": "Xianfashan/Xianfashan-Cinema.blend"
     }
   ],
   "build_inputs": {
@@ -2412,6 +2422,85 @@
           "strips": {}
         }
       ]
+    },
+    {
+      "id": 65,
+      "package": "09-xianfashan",
+      "file": "Xianfashan/Xianfashan-Cinema.blend",
+      "zh": "线法山与湖东线法画 · 影院版",
+      "en": "Perspective Hill and the Painted Street · Cinema",
+      "bytes": 398487231,
+      "sha256": "54d42e3b4797269884f7173c7d7b28b1d17e4abd5c3cc9b303644cb5339816a9",
+      "objects": 5304,
+      "meshes": 337,
+      "vertices": 11001893,
+      "faces": 8144864,
+      "materials": 78,
+      "packed_images": 20,
+      "cameras": 22,
+      "active_scene": "线法山与湖东线法画",
+      "linked_blend": [],
+      "scenes": [
+        {
+          "name": "线法山与湖东线法画",
+          "start": 1,
+          "end": 3600,
+          "current": 1,
+          "camera": "06　回环 · 俯看登山路",
+          "fps": 60,
+          "res": [
+            1920,
+            1080
+          ],
+          "markers": 22,
+          "engine": "CYCLES",
+          "strips": {}
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "package": "09-xianfashan",
+      "file": "Xianfashan/Xianfashan.blend",
+      "zh": "线法山与湖东线法画 · 基础版",
+      "en": "Perspective Hill and the Painted Street · Base",
+      "bytes": 342458718,
+      "sha256": "83685c821d22e813e257e7a2e8611d3f85f92dc7d9361039806548a6244afdd2",
+      "objects": 5255,
+      "meshes": 297,
+      "vertices": 9051476,
+      "faces": 6850960,
+      "materials": 74,
+      "packed_images": 20,
+      "cameras": 22,
+      "active_scene": "线法山与湖东线法画",
+      "linked_blend": [],
+      "scenes": [
+        {
+          "name": "线法山与湖东线法画",
+          "start": 1,
+          "end": 3600,
+          "current": 1,
+          "camera": "01　十七图 · 列柏迎门",
+          "fps": 60,
+          "res": [
+            2560,
+            1440
+          ],
+          "markers": 22,
+          "engine": "CYCLES",
+          "strips": {}
+        }
+      ]
+    }
+  ],
+  "supplements": [
+    {
+      "package": "09-xianfashan",
+      "filename": "Xianfashan-Rebuild.zip",
+      "bytes": 119681428,
+      "sha256": "741b7e4ca2d9150000afc1eca7ccecdef74ad2ebd0198ab771af4cafa998ad8e",
+      "url": "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/Xianfashan-Rebuild.zip"
     }
   ]
 }

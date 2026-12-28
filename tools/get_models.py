@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download, verify and optionally unpack the eight Blender model archives."""
+"""Download, verify and optionally unpack the nine Blender model archives."""
 import argparse
 from contextlib import nullcontext
 import hashlib
@@ -19,8 +19,11 @@ SIMPLE_FILES = {"ATTRIBUTION.md", "LICENSE-MODELS.md", "README.md", "SHA256SUMS.
 
 
 def download_url(name):
-    # The first seven archives stay on the release that originally published them.
-    version = "v1.1.0" if name == "08-dashuifa-dawn.zip" else "v1.0.0"
+    # Each package remains on the release that first shipped its bytes.
+    version = {
+        "08-dashuifa-dawn.zip": "v1.1.0",
+        "09-xianfashan.zip": "v1.2.0",
+    }.get(name, "v1.0.0")
     return f"{PROJECT}/releases/download/{version}/{name}"
 
 
@@ -74,7 +77,7 @@ def fetch(package, dest, offline):
         if offset > expected:
             raise ValueError(f"Unexpected partial download size at {part}")
         if offset < expected:
-            req = Request(download_url(name), headers={"User-Agent": "Yuanmingyuan-3D/1.1"})
+            req = Request(download_url(name), headers={"User-Agent": "Yuanmingyuan-3D/1.2"})
             if offset:
                 req.add_header("Range", f"bytes={offset}-")
             print(f"Downloading {name} ({expected / BLOCK:.1f} MiB)", flush=True)
@@ -165,7 +168,7 @@ def main():
         return 0
     keys = list(items) if args.sets == ["all"] else list(dict.fromkeys(k.zfill(2) for k in args.sets))
     if any(key not in items for key in keys):
-        parser.error("Select 01 through 08, or all")
+        parser.error("Select 01 through 09, or all")
     dest = args.dest.resolve()
     dest.mkdir(exist_ok=True, parents=True)
     failed = []

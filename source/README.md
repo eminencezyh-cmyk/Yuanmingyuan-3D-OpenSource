@@ -2,9 +2,9 @@
 
 [主页](../README.md) · [模型目录](../docs/CATALOG.md) · [下载页](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases)
 
-只想查看或编辑模型，可直接下载对应的编号 ZIP。这里保留用于构造建筑、雕塑、水景、庭院和动画的 Blender Python 源码。所有命令都从本仓库根目录运行。请使用干净的工作目录，重建会写入对应的同名工程。
+只想查看或编辑模型，可直接下载对应的编号 ZIP。这里保留用于构造建筑、雕塑、水景、庭院和动画的 Blender Python 源码。除第 09 组另有说明外，命令从本仓库根目录运行。请使用干净的工作目录，重建会写入对应的同名工程。
 
-To open an existing model, use its numbered ZIP. These scripts construct selected scenes from their geometry definitions. Run all commands from a fresh checkout. Rebuilding writes the listed files and may replace a previous local build.
+To open an existing model, use its numbered ZIP. These scripts construct selected scenes from their geometry definitions. Run from a fresh checkout except for set 09, which uses the extracted build kit. Rebuilding writes the listed files and may replace a previous local build.
 
 **测试环境 / Tested environment**　Blender 5.3.1 · Python and NumPy as bundled with Blender. Command examples use `blender` on PATH.
 
@@ -75,3 +75,9 @@ The numbered archives are the editable source of record for the component studie
 第 08 组以 64 号完整基础版为输入，重建 63 号摄影版的鹿角铜套形态键和莲心镜头的近裁剪动画。场景本身保存在原生 Blender 文件中。第 02 组的日景生成脚本对应早期版本。
 
 Use base scene 64 to reproduce the fitted bronze ferrules and near-plane animation in scene 63. The earlier daylight scripts in section 2 describe a separate version.
+
+## 线法山与湖东线法画 · Perspective Hill and the Painted Street
+
+第 09 组有独立的[离线重建包](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/Xianfashan-Rebuild.zip)。解压后可从空场景建立 66 号基础版，再添加构件、重新安排开场，得到 65 号影院版。也可以直接以 66 号工程开始第二步。仓库保留[建模代码与命令](Xianfashan/README.md)，素材与文献笔记随重建包分发。
+
+Unpack the separate kit and follow the [build instructions](Xianfashan/README.md). It includes all inputs for a fresh build. The ready-made base scene, file 66, can also serve as the input for step 2.

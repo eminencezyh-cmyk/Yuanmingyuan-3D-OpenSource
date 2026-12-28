@@ -6,13 +6,13 @@
 
 Use the ID with `python tools/get_one.py 12` from a main-branch checkout to download an individual file. Set numbers and file IDs are independent.
 
-64 份文件分为八组。按文件名在对应 ZIP 中寻找工程。每份文件附所属场景、相机及几何统计，完整信息见 JSON。
+66 份文件分为九组。按文件名在对应 ZIP 中寻找工程。每份文件附所属场景、相机及几何统计，完整信息见 JSON。
 
 Find each file inside its numbered archive. **Faces** counts stored mesh polygons once per data-block, before modifiers. **Images** includes packed images from linked libraries. Figures overlap across study files, so adding them would count the same geometry multiple times.
 
 面数按网格数据块计数，未经修改器求值，同一文件内共享的网格只计一次。贴图计数包含链接库图像。各研究版中有相同几何，跨文件不做累加。列表中的尺寸以 MiB 为单位。
 
-[01 海晏堂与十二生肖水钟](#set-01) · [02 大水法与远瀛观](#set-02) · [03 西洋楼两院联景](#set-03) · [04 雨落海晏堂](#set-04) · [05 石作、铜铸与水法](#set-05) · [06 辰龙成形](#set-06) · [07 早期习作](#set-07) · [08 大水法与远瀛观 · 朝露](#set-08)
+[01 海晏堂与十二生肖水钟](#set-01) · [02 大水法与远瀛观](#set-02) · [03 西洋楼两院联景](#set-03) · [04 雨落海晏堂](#set-04) · [05 石作、铜铸与水法](#set-05) · [06 辰龙成形](#set-06) · [07 早期习作](#set-07) · [08 大水法与远瀛观 · 朝露](#set-08) · [09 线法山与湖东线法画](#set-09)
 
 <a id="set-01"></a>
 
@@ -181,3 +181,18 @@ Open 63 at frame 3758 for the opening panorama. Compare frame 1973 in both scene
 | ---: | --- | --- | ---: | ---: | ---: |
 | 63 | 大水法与远瀛观 · 朝露摄影版<br>Dashuifa at Dawn · Camera revision | `Dashuifa-Dawn/Dashuifa-Dawn-Camera.blend` | 11,214,587 | 45 | 566.2 |
 | 64 | 大水法与远瀛观 · 朝露基础版<br>Dashuifa at Dawn · Base scene | `Dashuifa-Dawn/Dashuifa-Dawn.blend` | 11,214,587 | 45 | 564.7 |
+
+<a id="set-09"></a>
+
+## 09　线法山与湖东线法画 / Perspective Hill and the Painted Street
+
+[`09-xianfashan.zip`](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/09-xianfashan.zip)　·　706.6 MiB　·　[22 镜 / Shot guide](xianfashan/README.md)　·　[独立重建包 / Offline kit](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/Xianfashan-Rebuild.zip)
+
+65 号从山亭全景开始，第 3150 帧和第 3390 帧分别可看画街正面和木架背面。66 号沿用西门开场。两份工程均可独立打开。
+
+Start with file 65. Compare frames 3150 and 3390 to see how the street fits together. File 66 approaches from the west gate. Both are independent.
+
+| ID | 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
+| ---: | --- | --- | ---: | ---: | ---: |
+| 65 | 线法山与湖东线法画 · 影院版<br>Perspective Hill and the Painted Street · Cinema | `Xianfashan/Xianfashan-Cinema.blend` | 8,144,864 | 20 | 380.0 |
+| 66 | 线法山与湖东线法画 · 基础版<br>Perspective Hill and the Painted Street · Base | `Xianfashan/Xianfashan.blend` | 6,850,960 | 20 | 326.6 |

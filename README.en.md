@@ -1,18 +1,18 @@
 # Yuanmingyuan · The Western Mansions
 
-[Downloads](#downloads) · [64-file catalog](docs/CATALOG.md) · [Build from source](source/README.md) · [中文](README.md)
+[Downloads](#downloads) · [66-file catalog](docs/CATALOG.md) · [Build from source](source/README.md) · [中文](README.md)
 
 ![View across the zodiac water clock towards Haiyantang](images/haiyantang.jpg)
 
-**New · [Dashuifa at Dawn](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/08-dashuifa-dawn.zip)**　Open `Dashuifa-Dawn-Camera.blend` in set 08. Jump to frame 3758 for the opening panorama. [Browse all 24 shots](docs/dashuifa/README.md) · [Release notes](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.1.0)
+**New · [Perspective Hill and the Painted Street](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/09-xianfashan.zip)**　Compare the street at frame 3150 with the timber supports at frame 3390. [22 shots](docs/xianfashan/README.md) · [Release notes](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.2.0)
 
-Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towards the Great Fountain beneath Yuanyingguan. The project brings two courtyards in Beijing’s Old Summer Palace into Blender. Explore the full site or open individual fountains, sculptures and buildings for close study.
+Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towards the Great Fountain beneath Yuanyingguan. Continue east to the octagonal pavilion on Perspective Hill and the painted street beyond the water. Explore the full site or open individual fountains, sculptures and buildings for close study.
 
 <a id="downloads"></a>
 
 ## Downloads
 
-**64 Blender projects in 8 independent archives, 6.26 GiB in total.** Tested in Blender 5.3.1. Textures are packed. No add-ons are required to open or edit the scenes.
+**66 Blender projects in 9 independent archives, 6.95 GiB in total.** Tested in Blender 5.3.1. Textures are packed. No add-ons are required to open or edit the scenes.
 
 | Catalog | Files | Highlights | ZIP |
 | --- | ---: | --- | ---: |
@@ -24,6 +24,7 @@ Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towar
 | [06 Modeling the dragon](docs/CATALOG.md#set-06) | 4 | Nine-second build sequence and two reflected eye studies | [47.3 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/06-dragon.zip) |
 | [07 Early studies](docs/CATALOG.md#set-07) | 2 | First west-front study and early rain version | [256 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/07-early-studies.zip) |
 | [08 Dashuifa at Dawn](docs/CATALOG.md#set-08) | 2 | 64-second camera revision and complete base scene, 24 shots | [1,131 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/08-dashuifa-dawn.zip) |
+| [09 Perspective Hill and the Painted Street](docs/CATALOG.md#set-09) | 2 | 60 seconds, 22 shots, cinema and base scenes | [707 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/09-xianfashan.zip) |
 
 [All release files](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases) · [Checksums](docs/SHA256SUMS.txt) · [JSON catalog](docs/catalog.json)
 
@@ -31,7 +32,21 @@ Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towar
 
 **One model only**　From a current main-branch checkout, `python tools/get_one.py 12` retrieves the 19.6 MiB seated dragon. See the [single-file guide](tools/README.md) for details. GitHub's Code menu provides scripts and documentation. The additional input archives are only needed to build from source.
 
-[Model gallery](docs/GALLERY.md) · [Historical evidence](docs/HISTORY.md) · [Validation](docs/VALIDATION.md) · [Download tools](tools/README.md) · [Offline atlas](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/Yuanmingyuan-Atlas.html)
+[Model gallery](docs/GALLERY.md) · [Historical evidence](docs/HISTORY.md) · [Validation](docs/VALIDATION.md) · [Download tools](tools/README.md) · [Offline atlas](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/Yuanmingyuan-Atlas.html)
+
+## Perspective Hill and the Painted Street
+
+![An aerial view of the hill, octagonal pavilion and two gates](images/xianfashan/hill.jpg)
+
+In file **65**, `Xianfashan-Cinema.blend`, look down the street at frame 3150. The paving meets a painted valley. At frame 3390 you can see timber braces behind the facades. Press Numpad 0 to leave the camera and move along the bank to find the seam yourself.
+
+| Frame 3150 · On axis | Frame 3390 · Behind the street |
+| :---: | :---: |
+| [![Painted street](images/xianfashan/street.jpg)](images/xianfashan/street.jpg) | [![Stage supports](images/xianfashan/back.jpg)](images/xianfashan/back.jpg) |
+
+File 66 starts at the west gate. The cinema revision opens with an aerial view and adds ornament and timber bracing. Both files open independently. The models draw on plates 17–20 from the Qianlong album. The painted valley was made with ImageGen for this scene. Dimensions, colors and bracing are interpretive.
+
+[Download both scenes](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/09-xianfashan.zip) · [22 shots](docs/xianfashan/README.md) · [Build from scratch](source/Xianfashan/README.md) · [Offline kit, 114 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/Xianfashan-Rebuild.zip)
 
 ## The zodiac clock
 

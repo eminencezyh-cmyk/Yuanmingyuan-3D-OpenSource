@@ -766,5 +766,29 @@
     "height": 540,
     "engine": "CYCLES",
     "samples": 16
+  },
+  {
+    "id": 65,
+    "package": "09-xianfashan",
+    "file": "Xianfashan/Xianfashan-Cinema.blend",
+    "image": "images/models/65.jpg",
+    "scene": "线法山与湖东线法画",
+    "frame": 1,
+    "width": 960,
+    "height": 540,
+    "engine": "CYCLES",
+    "samples": 16
+  },
+  {
+    "id": 66,
+    "package": "09-xianfashan",
+    "file": "Xianfashan/Xianfashan.blend",
+    "image": "images/models/66.jpg",
+    "scene": "线法山与湖东线法画",
+    "frame": 3150,
+    "width": 960,
+    "height": 540,
+    "engine": "CYCLES",
+    "samples": 16
   }
 ]

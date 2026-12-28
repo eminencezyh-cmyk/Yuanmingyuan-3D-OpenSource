@@ -38,6 +38,12 @@
 
 [第 14–16 幅铜版画](https://visualizingcultures.mit.edu/garden_perfect_brightness_02/ymy2_essay02.html)分别提供远瀛观、大水法与观水法的正面视角。第 08 组把这些视角放进同一场景。观看[24 镜](dashuifa/README.md)时，可以从第 3 镜的轴线感受庭院深度，也可以在第 2、23 镜回望[观水法的石屏、御座和双鹤](https://visualizingcultures.mit.edu/garden_perfect_brightness_02/gallery/pages/ymy2016_GrandFtn_throne.htm)。局部金属表面、织物、雕纹与喷水表现服务于近距离镜头。
 
+## 第 09 组 · 从线法山望向湖东
+
+[《西洋楼透视图铜版画》](https://www.dpm.org.cn/ancient/yuanmingqing/160017.html)末四图提供西门、山亭、东门和湖东画面的观察次序。第 09 组将这些视点放在同一场地。工程中的摄影机 01、05、13、18 保留第十七至二十图供对照，正式渲染时关闭。
+
+从[第 20 镜转到第 21 镜](xianfashan/README.md)，原先沿一条街排列的门窗逐渐露出侧面。这里以有进深的屋面、分景墙和一面山景画布演示透视。画背的斜撑、板材、紧固件及其尺寸是对构造的推拟。街道末端的风景是本项目用 ImageGen 新绘的画面，不能作为清代原画的证据。地样量点、比例推算、视点取舍与资料出处见[重建包](../source/Xianfashan/README.md)中的 `docs/research.md` 和 `docs/measurements.csv`。
+
 ## 哪些部分仍有推测
 
 - **建筑**　版画与遗址可以互相约束立面和相对位置。未保留下来的背面、局部构造、室内布置及材料颜色含有推拟。
@@ -52,3 +58,5 @@ The model interprets the late Qianlong-period Western Mansions. Compare the [Pal
 The table describes marked points, effective focal length and median image-plane residual at a reference page width of 1,200 pixels. These values quantify image alignment only. Engraved perspective, interpretation of the marks and the modeled surfaces all contribute to residuals. The two courts share one scene, with paths and plantings inferred across their junction.
 
 Details of lost sculptures, interiors, paint, planting, water pressure and timing remain conjectural. The noon interval and rainfall are presentation choices. For corrections, please include the file, object or frame, the corresponding image or archival record, and the change you propose.
+
+Set 09 follows plates 17–20 from the west gate to the perspective scenery beyond Fanghe. The [last three camera moves](xianfashan/README.md) show how shallow facades, a painted landscape and timber supports can create depth from one viewpoint. The supports are hypothetical and the backdrop is an ImageGen painting made for this reconstruction.

@@ -2,6 +2,19 @@
 
 [项目首页](../README.md) · [发行页](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases) · [图册](GALLERY.md) · [复查命令](../tools/README.md)
 
+## v1.2.0　画中游 · Perspective Hill and the Painted Street
+
+2026 年 12 月 28 日，使用 Blender 5.3.1 后台模式、默认配置和禁用自动脚本的环境检查第 09 组。前八组的文件、地址和校验值保留原样。
+
+- 用仓库工具检验并解压第 09 组，再从本地 ZIP 单独提取 65、66 号文件，SHA-256 分别与[目录](catalog.json)一致。两份场景均可独立打开。每份有 20 张内嵌图像和 22 台摄影机，无缺失数据、外部链接库、音频或视频。
+- 解压离线重建包，从空文件生成基础版，再生成影院版。对照制作原件、压缩包里的公开版和重建结果，逐网格核对顶点坐标、面起始位置、面角顶点索引、材质索引和 UV，另核对贴图内容、第一帧的网格对象变换及材质槽。这些检查全部通过。压缩文件自身因路径、设备设置和署名信息等存在差异。
+- 影院版有 5304 个对象、337 份网格和 78 份材质。基础版有 5255 个对象、297 份网格和 74 份材质。两份工程包含大量相同几何，不能把两版的数量相加当作单一场景统计。
+- 两版均按每镜首、中、末各取一帧，分别比对 66 组机位矩阵、焦距与焦点距离。验证[22 镜表](xianfashan/README.md)在两份工程中均完整覆盖第 1–3600 帧。重建的影院版同时检查 3578 对镜头内相邻帧。
+- 在公开版抽查 11 张 Cycles 渲染图。影院版取第 1、578、1433、2190、2813、3150、3308、3390、3495 帧，基础版取第 930、3150 帧。另从解压的工程重新渲染[图册预览](GALLERY.md#group-09)，尺寸 960 × 540，每像素 16 采样。
+- 对离线图册测试 1420、390、320 像素宽度，检查 66 份工程的筛选、搜索和下载链接。测试在离线环境完成。
+
+Both scenes were rebuilt from the offline kit, opened without script auto-execution and compared with their production files. Stored mesh data, packed images and sampled camera transforms matched. These checks concern the digital scene and do not establish historical accuracy.
+
 ## v1.1.0　朝露 · Dashuifa at Dawn
 
 2026 年 12 月 26 日，使用 Blender 5.3.1 后台模式、默认配置和禁用自动脚本的环境检查第 08 组。第 01–07 组的下载地址与 ZIP 校验值保持不变。

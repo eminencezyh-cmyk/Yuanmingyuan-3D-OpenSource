@@ -16,6 +16,7 @@ This project-wide register covers all packages. Individual files use subsets of 
 | [kloofendal 48d partly cloudy puresky](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) | Greg Zaal, Jarod Guest |
 | [kloofendal overcast puresky](https://polyhaven.com/a/kloofendal_overcast_puresky) | Greg Zaal |
 | [lichen rock](https://polyhaven.com/a/lichen_rock) | Rico Cilliers |
+| [marble rock 01](https://polyhaven.com/a/marble_rock_01) | Amal Kumar |
 | [marble rock 02](https://polyhaven.com/a/marble_rock_02) | Amal Kumar |
 | [rock moss set 01](https://polyhaven.com/a/rock_moss_set_01) | Kless Gyzen |
 | [rock moss set 02](https://polyhaven.com/a/rock_moss_set_02) | Kless Gyzen |
@@ -57,6 +58,14 @@ Plates 10–16 from the Qianlong-period album of the Western Mansions, Universit
 
 - Wikimedia file description revision 1179529697
 - Source PDF SHA-256 · 58421c72e058c8774aecfbc7c25a40e08fad1fbbc6cca914d8380fd07c3c04ec
+
+## 线法山与湖东线法画 · Perspective Hill and the Painted Street
+
+- 第 09 组使用上列同套铜版图的第 17–20 图。四张对照图只挂在摄影机背景中，默认关闭。开源重建包中列出图源和各页校验值。
+- 街尽头的远山画布 `Fanghe-Hills.png` 由本项目使用 ImageGen 新绘，作为当代布景使用。画中景物与颜色属创作，不能作为清代原画的证据。其余景墙、楼面、瓦顶、门窗及背架使用三维几何。原作者在享有权利的范围内按本项目模型许可分享这张布景图。
+- 西侧远景沿用本仓库第 08 组的建筑轮廓和山脊数据，改动了网格、坐标、材质与远雾。重建包的 `docs/sources.md`、`docs/Beijing-Relief.json` 与 `docs/Dawn-West.json` 记录来源及改动。上游地形和 Poly Haven 素材保留原许可。
+
+Group 09 includes plates 17–20 of the album credited above for camera comparison. The valley at the end of the street is a new ImageGen scenic painting. It is shared under the project model license to the extent that the author holds rights. No historical accuracy is claimed for the painting or its colors. The distant skyline reuses simplified architecture and terrain from group 08 with local transforms, materials and haze. Original third-party terms apply.
 
 ## 范围 · Scope
 
