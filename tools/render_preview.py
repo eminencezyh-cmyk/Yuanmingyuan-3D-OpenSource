@@ -28,9 +28,11 @@ def main():
     views = json.loads((ROOT / "docs" / "preview-frames.json").read_text(encoding="utf8"))
     models = {m["id"]: m for m in catalog["models"]}
     if args.model_id not in models:
-        parser.error("Use a file ID from 1 to 66.")
+        parser.error(f"Use a file ID from {min(models)} to {max(models)}.")
     model = models[args.model_id]
     view = next(v for v in views if v["id"] == args.model_id)
+    require((view["package"], view["file"]) == (model["package"], model["file"]),
+            "Preview does not match its model")
     inspect_file(model, args.root.resolve())
     scene = bpy.data.scenes[view["scene"]]
     bpy.context.window.scene = scene
@@ -72,6 +74,17 @@ def main():
     target = folder / f"{args.model_id:02d}-frame-{frame:04d}.png"
     require(not target.exists() and not target.is_symlink(), f"Choose another output folder. Exists: {target}")
     scene.frame_set(frame)
+    # Survey cameras can have a different aspect ratio from the saved viewport.
+    # On animated scenes a custom frame follows the bound timeline camera.
+    if view.get("camera"):
+        camera = scene.objects.get(view["camera"])
+        require(camera and camera.type == "CAMERA", "Missing preview camera")
+        if any(marker.camera for marker in scene.timeline_markers):
+            require(frame != view["frame"] or scene.camera == camera, "Unexpected timeline camera")
+        else:
+            scene.camera = camera
+        scene.render.resolution_x = view["width"]
+        scene.render.resolution_y = view["height"]
     scene.render.filepath = str(target)
     result = bpy.ops.render.render(write_still=True, scene=scene.name)
     require("FINISHED" in result and target.is_file(), "Render failed")

@@ -2,6 +2,17 @@
 
 [项目首页](../README.md) · [发行页](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases) · [图册](GALLERY.md) · [复查命令](../tools/README.md)
 
+## v1.3.0　养雀笼 · 晨光过廊 / The Aviary at Dawn
+
+2026 年 12 月 30 日，在 Blender 5.3.1 后台以出厂设置、禁用脚本自动运行的方式检查第 10 组。前九组的模型条目、文件地址和校验值保持不变。
+
+- 解压两个 ZIP，核对模型包内 5 份文件和重建包内 60 份文件的 SHA-256。整组解压与按索引单独提取的 67、68 号文件完全一致。两个工程均能独立打开，各含 18 张内嵌图像，无缺失依赖、外链工程、视频或声音。
+- 发布副本与各自制作原件逐网格比对了顶点、面角索引、面起始位置和材质索引，并核对贴图、首帧网格对象变换及材质槽。动画版检查了 22 镜的首、中、尾共 66 个相机时刻，另在 9 个时刻比对骨骼姿态和形态键取值，结果一致。时间线连续覆盖 1–3600 帧。
+- 单独解压离线重建包，从空场景生成 68 号基础版，再构建 67 号动画版。重新打开两份生成文件，核对物件、几何、相机、贴图和喷水动画，并检查两只孔雀各 12 根骨骼的动画。详见[重建记录](../source/Yangquelong/validation.json)。
+- 在 Edge 离线检查 1420、390 和 320 像素三种宽度下的中英文筛选、键盘操作、68 张图片和下载地址。图册可由仓库工具逐字节重建。
+
+The two scenes open independently in Blender 5.3.1. The grouped and individual extraction paths return identical files. The camera checks cover 66 samples in 22 shots. Nine frames were sampled separately for bone poses and shape keys. The [offline rebuild](../source/Yangquelong/README.md) was tested in a clean directory.
+
 ## v1.2.0　画中游 · Perspective Hill and the Painted Street
 
 2026 年 12 月 28 日，使用 Blender 5.3.1 后台模式、默认配置和禁用自动脚本的环境检查第 09 组。前八组的文件、地址和校验值保留原样。

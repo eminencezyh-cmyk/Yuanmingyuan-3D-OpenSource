@@ -6,13 +6,13 @@
 
 Use the ID with `python tools/get_one.py 12` from a main-branch checkout to download an individual file. Set numbers and file IDs are independent.
 
-66 份文件分为九组。按文件名在对应 ZIP 中寻找工程。每份文件附所属场景、相机及几何统计，完整信息见 JSON。
+68 份文件分为十组。按文件名在对应 ZIP 中寻找工程。每份文件附所属场景、相机及几何统计，完整信息见 JSON。
 
 Find each file inside its numbered archive. **Faces** counts stored mesh polygons once per data-block, before modifiers. **Images** includes packed images from linked libraries. Figures overlap across study files, so adding them would count the same geometry multiple times.
 
 面数按网格数据块计数，未经修改器求值，同一文件内共享的网格只计一次。贴图计数包含链接库图像。各研究版中有相同几何，跨文件不做累加。列表中的尺寸以 MiB 为单位。
 
-[01 海晏堂与十二生肖水钟](#set-01) · [02 大水法与远瀛观](#set-02) · [03 西洋楼两院联景](#set-03) · [04 雨落海晏堂](#set-04) · [05 石作、铜铸与水法](#set-05) · [06 辰龙成形](#set-06) · [07 早期习作](#set-07) · [08 大水法与远瀛观 · 朝露](#set-08) · [09 线法山与湖东线法画](#set-09)
+[01 海晏堂与十二生肖水钟](#set-01) · [02 大水法与远瀛观](#set-02) · [03 西洋楼两院联景](#set-03) · [04 雨落海晏堂](#set-04) · [05 石作、铜铸与水法](#set-05) · [06 辰龙成形](#set-06) · [07 早期习作](#set-07) · [08 大水法与远瀛观 · 朝露](#set-08) · [09 线法山与湖东线法画](#set-09) · [10 养雀笼](#set-10)
 
 <a id="set-01"></a>
 
@@ -196,3 +196,18 @@ Start with file 65. Compare frames 3150 and 3390 to see how the street fits toge
 | ---: | --- | --- | ---: | ---: | ---: |
 | 65 | 线法山与湖东线法画 · 影院版<br>Perspective Hill and the Painted Street · Cinema | `Xianfashan/Xianfashan-Cinema.blend` | 8,144,864 | 20 | 380.0 |
 | 66 | 线法山与湖东线法画 · 基础版<br>Perspective Hill and the Painted Street · Base | `Xianfashan/Xianfashan.blend` | 6,850,960 | 20 | 326.6 |
+
+<a id="set-10"></a>
+
+## 10　养雀笼 · 晨光过廊 / The Aviary at Dawn
+
+[`10-yangquelong.zip`](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.3.0/10-yangquelong.zip)　·　371.7 MiB　·　[22 镜导览 / Shot guide](yangquelong/README.md)　·　[离线重建包 / Offline kit](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.3.0/Yangquelong-Rebuild.zip)
+
+67 号是 60 秒的竖幅动画工程。第 1034–1043 帧可逐帧看孔雀眨眼，第 2490 帧看侧影。68 号可用 11 和 12 号机位对照东西立面。两份工程各自独立，均含喷泉动画。
+
+File 67 has a 60-second portrait sequence with two animated peafowl. File 68 has 12 study cameras including the west and east elevations. Both scenes include animated water.
+
+| ID | 场景 / Subject | 文件 / Path | 面 / Faces | 贴图 / Images | MiB |
+| ---: | --- | --- | ---: | ---: | ---: |
+| 67 | 养雀笼 · 晨光过廊 · 动画版<br>The Aviary at Dawn · Cinema | `Yangquelong/Yangquelong-Cinema.blend` | 3,552,211 | 18 | 194.3 |
+| 68 | 养雀笼 · 晨光过廊 · 基础版<br>The Aviary at Dawn · Base | `Yangquelong/Yangquelong.blend` | 3,509,497 | 18 | 177.4 |

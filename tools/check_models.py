@@ -46,6 +46,25 @@ def inspect_edit():
     print("Timing OK: 35 camera strips, 5,760 frames")
 
 
+def inspect_aviary(scene):
+    markers = sorted(scene.timeline_markers, key=lambda marker: marker.frame)
+    require(len(markers) == 22 and scene.frame_start == 1 and scene.frame_end == 3600,
+            "Unexpected Aviary timeline")
+    next_frame = scene.frame_start
+    for number, marker in enumerate(markers, 1):
+        camera = marker.camera
+        require(camera and camera.type == "CAMERA" and camera.get("镜号") == number,
+                f"Missing or incorrect camera for Aviary shot {number}")
+        require(next_frame == marker.frame == camera.get("起帧") and camera["止帧"] >= next_frame,
+                f"Timing mismatch for Aviary shot {number}")
+        next_frame = camera["止帧"] + 1
+    require(next_frame == scene.frame_end + 1, "Incomplete Aviary edit")
+    birds = [o for o in scene.objects if o.type == "ARMATURE"]
+    require(len(birds) == 2 and all(o.animation_data and o.animation_data.action for o in birds),
+            "Missing peafowl animation")
+    print("Timing OK: 22 camera shots, 3,600 frames and two animated peafowl rigs")
+
+
 def inspect_file(item, folder):
     base = (folder / item["package"]).resolve()
     path = (base / item["file"]).resolve()
@@ -93,6 +112,8 @@ def inspect_file(item, folder):
         require(current == expected, f"Scene settings changed in {sc.name}")
     if item["file"].endswith("/Rain-F12.blend"):
         inspect_edit()
+    if item["file"] == "Yangquelong/Yangquelong-Cinema.blend":
+        inspect_aviary(bpy.context.scene)
     print("PASS", item["package"], item["file"], flush=True)
 
 
@@ -101,9 +122,10 @@ def main():
             "Use Blender in background mode with --disable-autoexec.")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=ROOT / "downloads")
-    parser.add_argument("--sets", nargs="+", choices=[f"{n:02d}" for n in range(1, 10)])
+    catalog = load("catalog.json")
+    parser.add_argument("--sets", nargs="+", choices=[p["id"][:2] for p in catalog["packages"]])
     args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else [])
-    items = [x for x in load("catalog.json")["models"] if not args.sets or x["package"][:2] in args.sets]
+    items = [x for x in catalog["models"] if not args.sets or x["package"][:2] in args.sets]
     for item in items:
         inspect_file(item, args.root.resolve())
     print(f"Verified {len(items)} Blender files in Blender {bpy.app.version_string}", flush=True)

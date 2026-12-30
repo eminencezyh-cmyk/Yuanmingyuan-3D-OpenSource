@@ -790,5 +790,31 @@
     "height": 540,
     "engine": "CYCLES",
     "samples": 16
+  },
+  {
+    "id": 67,
+    "package": "10-yangquelong",
+    "file": "Yangquelong/Yangquelong-Cinema.blend",
+    "image": "images/yangquelong/67.jpg",
+    "scene": "晨光过廊　｜　竖屏正片 60p",
+    "camera": "正片 16　蓝孔雀·侧影",
+    "frame": 2490,
+    "width": 810,
+    "height": 1440,
+    "engine": "CYCLES",
+    "samples": 80
+  },
+  {
+    "id": 68,
+    "package": "10-yangquelong",
+    "file": "Yangquelong/Yangquelong.blend",
+    "image": "images/yangquelong/68.jpg",
+    "scene": "养雀笼 · 晨光过廊",
+    "camera": "11　图六 · 西立面",
+    "frame": 1,
+    "width": 1536,
+    "height": 908,
+    "engine": "CYCLES",
+    "samples": 96
   }
 ]

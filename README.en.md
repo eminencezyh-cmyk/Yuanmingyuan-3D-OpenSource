@@ -1,10 +1,10 @@
 # Yuanmingyuan · The Western Mansions
 
-[Downloads](#downloads) · [66-file catalog](docs/CATALOG.md) · [Build from source](source/README.md) · [中文](README.md)
+[Downloads](#downloads) · [68-file catalog](docs/CATALOG.md) · [Build from source](source/README.md) · [中文](README.md)
 
 ![View across the zodiac water clock towards Haiyantang](images/haiyantang.jpg)
 
-**New · [Perspective Hill and the Painted Street](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/09-xianfashan.zip)**　Compare the street at frame 3150 with the timber supports at frame 3390. [22 shots](docs/xianfashan/README.md) · [Release notes](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.2.0)
+**New · [The Aviary at Dawn](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.3.0/10-yangquelong.zip)**　Walk through the aviary from the western colonnade to the carved fountain wall. [22 shots](docs/yangquelong/README.md) · [Release notes](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.3.0)
 
 Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towards the Great Fountain beneath Yuanyingguan. Continue east to the octagonal pavilion on Perspective Hill and the painted street beyond the water. Explore the full site or open individual fountains, sculptures and buildings for close study.
 
@@ -12,7 +12,7 @@ Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towar
 
 ## Downloads
 
-**66 Blender projects in 9 independent archives, 6.95 GiB in total.** Tested in Blender 5.3.1. Textures are packed. No add-ons are required to open or edit the scenes.
+**68 Blender projects in 10 independent archives, 7.32 GiB in total.** Tested in Blender 5.3.1. Textures are packed. No add-ons are required to open or edit the scenes.
 
 | Catalog | Files | Highlights | ZIP |
 | --- | ---: | --- | ---: |
@@ -25,6 +25,7 @@ Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towar
 | [07 Early studies](docs/CATALOG.md#set-07) | 2 | First west-front study and early rain version | [256 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.0.0/07-early-studies.zip) |
 | [08 Dashuifa at Dawn](docs/CATALOG.md#set-08) | 2 | 64-second camera revision and complete base scene, 24 shots | [1,131 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.1.0/08-dashuifa-dawn.zip) |
 | [09 Perspective Hill and the Painted Street](docs/CATALOG.md#set-09) | 2 | 60 seconds, 22 shots, cinema and base scenes | [707 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/09-xianfashan.zip) |
+| [10 The Aviary at Dawn](docs/CATALOG.md#set-10) | 2 | 22 portrait shots, two animated peafowl and a 12-camera base scene | [372 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.3.0/10-yangquelong.zip) |
 
 [All release files](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases) · [Checksums](docs/SHA256SUMS.txt) · [JSON catalog](docs/catalog.json)
 
@@ -32,7 +33,19 @@ Walk from the twelve bronze heads at Haiyantang, past the reservoir and on towar
 
 **One model only**　From a current main-branch checkout, `python tools/get_one.py 12` retrieves the 19.6 MiB seated dragon. See the [single-file guide](tools/README.md) for details. GitHub's Code menu provides scripts and documentation. The additional input archives are only needed to build from source.
 
-[Model gallery](docs/GALLERY.md) · [Historical evidence](docs/HISTORY.md) · [Validation](docs/VALIDATION.md) · [Download tools](tools/README.md) · [Offline atlas](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/Yuanmingyuan-Atlas.html)
+[Model gallery](docs/GALLERY.md) · [Historical evidence](docs/HISTORY.md) · [Validation](docs/VALIDATION.md) · [Download tools](tools/README.md) · [Offline atlas](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.3.0/Yuanmingyuan-Atlas.html)
+
+## The Aviary at Dawn
+
+| Western colonnade | Eastern fountain wall |
+| :---: | :---: |
+| [![Garden approach to the five pavilions](images/yangquelong/68.jpg)](images/yangquelong/68.jpg) | [![Stone niches and iron gate across the canal](images/yangquelong/east.jpg)](images/yangquelong/east.jpg) |
+
+The same passage runs through both views. In **67 · `Yangquelong-Cinema.blend`**, step through frames **1034–1043** to see the peacock blink. Inspect its crest in profile at frame 2490. Frame 3486 looks back at the eastern gate from the bridge.
+
+In **68 · `Yangquelong.blend`**, switch between cameras 11 and 12 to compare the two elevations with plates VI and VII. Both projects open independently. Dimensions, colors and bird behavior are interpretive.
+
+[Both scenes](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.3.0/10-yangquelong.zip) · [22 shots](docs/yangquelong/README.md) · [Build from scratch](source/Yangquelong/README.md) · [Offline kit, 84 MiB](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.3.0/Yangquelong-Rebuild.zip)
 
 ## Perspective Hill and the Painted Street
 

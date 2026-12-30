@@ -1,5 +1,5 @@
 {
-  "version": "v1.2.0",
+  "version": "v1.3.0",
   "repository": "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource",
   "blender": "5.3.1",
   "author": "eminencezyh-cmyk",
@@ -95,6 +95,16 @@
       "sha256": "a893c0831b6fd0e473e1159c08dc9e04e5b3ef0833dcea72723aa59f87e0c420",
       "url": "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/09-xianfashan.zip",
       "start": "Xianfashan/Xianfashan-Cinema.blend"
+    },
+    {
+      "id": "10-yangquelong",
+      "filename": "10-yangquelong.zip",
+      "title": "养雀笼 · 晨光过廊 / The Aviary at Dawn",
+      "count": 2,
+      "bytes": 389723942,
+      "sha256": "0daa1cc942156d03c1bb349d073f6293db1c735963d8231b7f203bc3ed15e258",
+      "url": "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.3.0/10-yangquelong.zip",
+      "start": "Yangquelong/Yangquelong-Cinema.blend"
     }
   ],
   "build_inputs": {
@@ -2492,6 +2502,76 @@
           "strips": {}
         }
       ]
+    },
+    {
+      "id": 67,
+      "package": "10-yangquelong",
+      "file": "Yangquelong/Yangquelong-Cinema.blend",
+      "zh": "养雀笼 · 晨光过廊 · 动画版",
+      "en": "The Aviary at Dawn · Cinema",
+      "bytes": 203741098,
+      "sha256": "f432c18de8c1e681c8fb02250d3996cebe2af3fdfa2d96637934e43cc6221a53",
+      "objects": 1571,
+      "meshes": 121,
+      "vertices": 4791088,
+      "faces": 3552211,
+      "materials": 71,
+      "packed_images": 18,
+      "cameras": 34,
+      "active_scene": "晨光过廊　｜　竖屏正片 60p",
+      "linked_blend": [],
+      "scenes": [
+        {
+          "name": "晨光过廊　｜　竖屏正片 60p",
+          "start": 1,
+          "end": 3600,
+          "current": 1,
+          "camera": "正片 01　圆明园·养雀笼",
+          "fps": 60,
+          "res": [
+            1080,
+            1920
+          ],
+          "markers": 22,
+          "engine": "CYCLES",
+          "strips": {}
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "package": "10-yangquelong",
+      "file": "Yangquelong/Yangquelong.blend",
+      "zh": "养雀笼 · 晨光过廊 · 基础版",
+      "en": "The Aviary at Dawn · Base",
+      "bytes": 185970118,
+      "sha256": "ff3992016b9bd797199821dc37ebad10982aa3acc85570c05be2176e16f1e04a",
+      "objects": 1541,
+      "meshes": 119,
+      "vertices": 4673580,
+      "faces": 3509497,
+      "materials": 70,
+      "packed_images": 18,
+      "cameras": 12,
+      "active_scene": "养雀笼 · 晨光过廊",
+      "linked_blend": [],
+      "scenes": [
+        {
+          "name": "养雀笼 · 晨光过廊",
+          "start": 1,
+          "end": 3600,
+          "current": 1,
+          "camera": "01　西园全景",
+          "fps": 60,
+          "res": [
+            1080,
+            1920
+          ],
+          "markers": 0,
+          "engine": "CYCLES",
+          "strips": {}
+        }
+      ]
     }
   ],
   "supplements": [
@@ -2501,6 +2581,13 @@
       "bytes": 119681428,
       "sha256": "741b7e4ca2d9150000afc1eca7ccecdef74ad2ebd0198ab771af4cafa998ad8e",
       "url": "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.2.0/Xianfashan-Rebuild.zip"
+    },
+    {
+      "package": "10-yangquelong",
+      "filename": "Yangquelong-Rebuild.zip",
+      "bytes": 88286550,
+      "sha256": "598f4572e4844f9a3d7535cca3094f7eb5abc831d92cbb08632ea583c865333b",
+      "url": "https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/download/v1.3.0/Yangquelong-Rebuild.zip"
     }
   ]
 }

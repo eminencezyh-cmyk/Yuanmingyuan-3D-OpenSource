@@ -1,0 +1,236 @@
+[
+  {
+    "file": "bark_willow_02_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/bark_willow_02",
+    "credit": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "color_space": "sRGB",
+    "bytes": 4010319,
+    "sha256": "6bec05b58cad3907ba2704010f2d6878152b679e5f5ab5c6c6ff7d449c373a76",
+    "resolution": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "bark_willow_02_disp_1k.jpg",
+    "source": "https://polyhaven.com/a/bark_willow_02",
+    "credit": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "color_space": "Non-Color",
+    "bytes": 543253,
+    "sha256": "59723a918b8d3a2ee20e5f444e006edcd47263e12eb2cacf06f5439b04eba538",
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "forest_ground_04_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/forest_ground_04",
+    "credit": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "color_space": "sRGB",
+    "bytes": 4529321,
+    "sha256": "24b8aaf4c8547305d80b0e029ec365219ab1b90748d4ca5651bdc9e75bfde5e6",
+    "resolution": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "forest_ground_04_disp_1k.jpg",
+    "source": "https://polyhaven.com/a/forest_ground_04",
+    "credit": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "color_space": "Non-Color",
+    "bytes": 223545,
+    "sha256": "fe78a817ebc14f3b8fc58afa165661fcaa831a5141b85205cae797d955359979",
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "kloofendal_48d_partly_cloudy_puresky_4k.hdr",
+    "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+    "credit": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "color_space": "Linear Rec.709",
+    "bytes": 20674857,
+    "sha256": "3061c00a16ecae748e84fd6c44c04804f539c118bb66325db858bad87b11bf88",
+    "resolution": [
+      4096,
+      2048
+    ]
+  },
+  {
+    "file": "rock_pitted_mossy_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/rock_pitted_mossy",
+    "credit": "Dimitrios Savva, Rico Cilliers",
+    "license": "CC0-1.0",
+    "color_space": "sRGB",
+    "bytes": 4272323,
+    "sha256": "938e557db1ff4d67569e4bfef0c1afbd8539beb44fa281b14294faf12cead5f9",
+    "resolution": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "rock_pitted_mossy_disp_1k.jpg",
+    "source": "https://polyhaven.com/a/rock_pitted_mossy",
+    "credit": "Dimitrios Savva, Rico Cilliers",
+    "license": "CC0-1.0",
+    "color_space": "Non-Color",
+    "bytes": 237335,
+    "sha256": "c05815604bb56b9a42f8e4c5ff00c294e79787236b5e003284aabaf221528831",
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "white_plaster_rough_01_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/white_plaster_rough_01",
+    "credit": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "color_space": "sRGB",
+    "bytes": 2771885,
+    "sha256": "194545715b5c03e8715cbedf2f3ae9de164789ad7eb6c7a74a640f6483b0a89d",
+    "resolution": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "white_plaster_rough_01_disp_1k.jpg",
+    "source": "https://polyhaven.com/a/white_plaster_rough_01",
+    "credit": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "color_space": "Non-Color",
+    "bytes": 275895,
+    "sha256": "e8a0b2bef2b19818b6982cac7ac2fb8a7550091e37b7ae17b3937a3345906675",
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "wood_table_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/wood_table",
+    "credit": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "color_space": "sRGB",
+    "bytes": 3954552,
+    "sha256": "abf40084777a3abdb8136ea8b643de40ec9bae4b36c865a0206badb1cacd07a7",
+    "resolution": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "wood_table_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/wood_table",
+    "credit": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "color_space": "Non-Color",
+    "bytes": 618983,
+    "sha256": "5b98d4d6b22960c781050ba622cebe67d8710c7a7ba0060b24cb6752d50fde32",
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "worn_rock_natural_01_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/worn_rock_natural_01",
+    "credit": "Rob Tuytel, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "color_space": "sRGB",
+    "bytes": 3376056,
+    "sha256": "084e528a8b63684cf6cd9c9c1d44cef32a8f4c9e8404394a4a1a40c70cbf000d",
+    "resolution": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "worn_rock_natural_01_disp_1k.jpg",
+    "source": "https://polyhaven.com/a/worn_rock_natural_01",
+    "credit": "Rob Tuytel, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "color_space": "Non-Color",
+    "bytes": 254097,
+    "sha256": "5e92551d48a9454ef26776bf66efd61caf67920d64f1d612b9326748635fe4b5",
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "marble_rock_01_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/marble_rock_01",
+    "credit": "Amal Kumar",
+    "license": "CC0-1.0",
+    "color_space": "sRGB",
+    "bytes": 3625410,
+    "sha256": "503b267f22292390430a53812bc8cbcb5c85d62bd4e439d2a50bcb7501158649",
+    "resolution": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "marble_rock_01_disp_1k.jpg",
+    "source": "https://polyhaven.com/a/marble_rock_01",
+    "credit": "Amal Kumar",
+    "license": "CC0-1.0",
+    "color_space": "Non-Color",
+    "bytes": 215666,
+    "sha256": "a3874a19239bef3a975075b6621de820f0deb88990e1807c447a82a53049e9a9",
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "edge_wear_grunge.png",
+    "source": "https://github.com/Dalizi2026/lizi-pbr-skill",
+    "credit": "是栗子老师呀 / Dalizi2026",
+    "license": "CC0-1.0",
+    "color_space": "Non-Color",
+    "bytes": 4684199,
+    "sha256": "d9e06db1d90317fd8bcab799b8ab179eec504c684d9ce33cb1c5e74a34e4263f",
+    "resolution": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "micro_scratches.png",
+    "source": "https://github.com/Dalizi2026/lizi-pbr-skill",
+    "credit": "是栗子老师呀 / Dalizi2026",
+    "license": "CC0-1.0",
+    "color_space": "Non-Color",
+    "bytes": 373570,
+    "sha256": "66d506b1d9ea86fd5185f828f65dc78c8e6fb804b6382e7238266bcf5ef5fa68",
+    "resolution": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "impact_chips_dents.png",
+    "source": "https://github.com/Dalizi2026/lizi-pbr-skill",
+    "credit": "是栗子老师呀 / Dalizi2026",
+    "license": "CC0-1.0",
+    "color_space": "Non-Color",
+    "bytes": 204690,
+    "sha256": "03a9761801c998018912350a8bd8d41a56b7a4c380d098ef05d3bf9a562d0f3f",
+    "resolution": [
+      2048,
+      2048
+    ]
+  }
+]

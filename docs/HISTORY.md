@@ -44,6 +44,12 @@
 
 从[第 20 镜转到第 21 镜](xianfashan/README.md)，原先沿一条街排列的门窗逐渐露出侧面。这里以有进深的屋面、分景墙和一面山景画布演示透视。画背的斜撑、板材、紧固件及其尺寸是对构造的推拟。街道末端的风景是本项目用 ImageGen 新绘的画面，不能作为清代原画的证据。地样量点、比例推算、视点取舍与资料出处见[重建包](../source/Xianfashan/README.md)中的 `docs/research.md` 和 `docs/measurements.csv`。
 
+## 第 10 组 · 从西园穿堂至东桥
+
+铜版图第六图画西面的五楼，第七图画东面的石龛。两图的共同线索是中轴上的开口。第 10 组将门洞、雀室和水桥连在一个场景里，可用 [11、12 号相机](yangquelong/README.md)从两个方向查看。
+
+两幅版画能约束外观和透视，无法单独确定穿堂进深和各层标高。[资料与尺寸说明](yangquelong/ATTRIBUTION.md)列出模型采用的尺度。孔雀的种类、雌雄位置、羽色与动作均为创作取舍。
+
 ## 哪些部分仍有推测
 
 - **建筑**　版画与遗址可以互相约束立面和相对位置。未保留下来的背面、局部构造、室内布置及材料颜色含有推拟。
@@ -60,3 +66,5 @@ The table describes marked points, effective focal length and median image-plane
 Details of lost sculptures, interiors, paint, planting, water pressure and timing remain conjectural. The noon interval and rainfall are presentation choices. For corrections, please include the file, object or frame, the corresponding image or archival record, and the change you propose.
 
 Set 09 follows plates 17–20 from the west gate to the perspective scenery beyond Fanghe. The [last three camera moves](xianfashan/README.md) show how shallow facades, a painted landscape and timber supports can create depth from one viewpoint. The supports are hypothetical and the backdrop is an ImageGen painting made for this reconstruction.
+
+Set 10 connects the two elevations in plates VI and VII through a shared passage. The [evidence notes](yangquelong/ATTRIBUTION.md) identify the modeled dimensions and the assumptions behind the garden and peafowl.

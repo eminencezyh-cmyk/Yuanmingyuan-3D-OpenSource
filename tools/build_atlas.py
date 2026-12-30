@@ -28,7 +28,10 @@ def main():
     if dest.suffix.lower() != ".html" or dest.resolve() == (HERE / "atlas.template.html").resolve():
         parser.error("Choose an .html output file separate from the template")
     catalog = read("catalog.json")
-    frames = {r["id"]: r for r in read("preview-frames.json")}
+    previews = read("preview-frames.json")
+    frames = {r["id"]: r for r in previews}
+    if len(previews) != len(frames):
+        raise ValueError("Duplicate preview ID")
     for item in catalog["models"]:
         shot = frames.pop(item["id"])
         if item["file"] != shot["file"] or item["package"] != shot["package"]:
@@ -36,6 +39,9 @@ def main():
         item["img"] = as_data(shot["image"])
         item["frame"] = shot["frame"]
         item["view"] = shot["scene"]
+        if shot.get("camera"):
+            item["preview_camera"] = shot["camera"]
+            item["fit"] = "tall" if shot["height"] > shot["width"] else "wide"
     if frames:
         raise ValueError("Unmatched preview")
     catalog["cover"] = as_data("images/haiyantang.jpg")

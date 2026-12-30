@@ -33,7 +33,7 @@ a{text-decoration-thickness:1px;text-underline-offset:.2em}
 .edition:before{content:"";display:inline-block;height:1px;width:38px;background:#dfbe81}
 h1{font:normal clamp(42px,5.3vw,88px)/1.18 var(--serif);letter-spacing:.08em;margin:0 0 18px}
 h1:lang(en){letter-spacing:-.03em;max-width:13em}
-.hero p:last-child{margin:0;font-size:clamp(14px,1.26vw,19px);color:#faf9f0;max-width:36em}
+.hero p:last-child{margin:0;font-size:clamp(14px,1.26vw,19px);color:#faf9f0;max-width:36em;text-wrap:balance}
 header .sub{display:flex;justify-content:space-between;align-items:center;gap:26px;padding:17px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
 .sub a{flex-shrink:0;color:var(--ink)}
 #browse{padding:38px 0 60px}
@@ -56,6 +56,7 @@ h2{font:normal clamp(28px,2.5vw,38px)/1.2 var(--serif);margin:0}
 .card img{width:100%;height:100%;object-fit:contain;transition:transform .25s}
 .card .wide img{object-fit:cover}
 .card .tall img{object-fit:cover;object-position:50% 48%}
+.card[data-model="67"] .tall img{object-position:50% 12%}
 .card:hover img{transform:scale(1.04)}
 .card:hover .label{text-decoration:underline;text-underline-offset:4px}
 .card .label{display:block;line-height:1.43;margin:12px 0 4px;font-size:17px;font-weight:580;overflow-wrap:anywhere}
@@ -115,7 +116,7 @@ footer{flex-direction:column}
 </div>
 <div class="hero">
 <img id="hero" class="heroimg" alt="">
-<div class="herotext"><p class="edition">BLENDER　/　V1.2</p><h1 id="headline"></h1><p id="strap"></p></div></div>
+<div class="herotext"><p class="edition" id="edition"></p><h1 id="headline"></h1><p id="strap"></p></div></div>
 <div class="sub"><span id="help"></span><a id="catalog" target="_blank" rel="noopener"></a></div>
 </header>
 <main class="shell" id="browse">
@@ -142,18 +143,19 @@ const el=(name,cls,value)=>{const n=document.createElement(name);if(cls)n.classN
 const pack=id=>data.packages.find(p=>p.id===id);
 const short=id=>id.slice(0,2);
 const size=b=>((b/1048576).toLocaleString("en-US",{maximumFractionDigits:1}))+" MiB";
-const names=["海晏堂","大水法","两院联景","雨景主场景","雨景细部","辰龙","早期习作","大水法 · 朝露","线法山与湖东线法画"];
-const english=["Haiyantang","Great Fountain","Both courts","Rain masters","Rain details","Dragon","Early studies","Dashuifa at Dawn","Perspective Hill"];
+const names=["海晏堂","大水法","两院联景","雨景主场景","雨景细部","辰龙","早期习作","大水法 · 朝露","线法山与湖东线法画","养雀笼"];
+const english=["Haiyantang","Great Fountain","Both courts","Rain masters","Rain details","Dragon","Early studies","Dashuifa at Dawn","Perspective Hill","Aviary"];
 const group=id=>(en?english:names)[Number(short(id))-1];
 const title=m=>en?m.en:m.zh;
-const queries=["正楼 水法 水钟 生肖 天干地支 阶梯 建筑 clock architecture","大水法 远瀛观 观水法 喷泉 逐鹿 建筑 fountains architecture","七图对照 两院联景 西洋楼 版画 联览 engravings views","雨落海晏堂 正片 运镜 雨景 animation 96秒","石作 铜首 雨景 水法 细部 studies","建模过程 龙首 眼睛 辰龙 dragon eye","原型 初版 西楼 雨景","大水法 远瀛观 观水法 逐鹿 双鹤 铜鹿 八叉角泉 七盘 跌水 朝露 24镜 64秒 摄影版 喷泉 fountain deer crane dawn","线法山 八角亭 线法画 方河 湖东 西洋街 画墙 单点透视 画中游 22镜 60秒 perspective painted street xianfashan trompe-l’oeil pavilion"];
+const queries=["正楼 水法 水钟 生肖 天干地支 阶梯 建筑 clock architecture","大水法 远瀛观 观水法 喷泉 逐鹿 建筑 fountains architecture","七图对照 两院联景 西洋楼 版画 联览 engravings views","雨落海晏堂 正片 运镜 雨景 animation 96秒","石作 铜首 雨景 水法 细部 studies","建模过程 龙首 眼睛 辰龙 dragon eye","原型 初版 西楼 雨景","大水法 远瀛观 观水法 逐鹿 双鹤 铜鹿 八叉角泉 七盘 跌水 朝露 24镜 64秒 摄影版 喷泉 fountain deer crane dawn","线法山 八角亭 线法画 方河 湖东 西洋街 画墙 单点透视 画中游 22镜 60秒 perspective painted street xianfashan trompe-l’oeil pavilion","养雀笼 晨光过廊 蓝孔雀 雌孔雀 五楼 穿堂 铁花门 叠泉 石桥 建筑 aviary peafowl peacock peahen yangquelong dawn"];
 function tokens(m){
  const k=Number(short(m.package))-1;
  const extras=[8,9,10,11,12,13,14,15,16,17,18,19].includes(m.id)?" 十二生肖 兽首 铜首 坐像 head zodiac":"";
  const sign=m.id>=8&&m.id<=19?"子鼠 丑牛 寅虎 卯兔 辰龙 巳蛇 午马 未羊 申猴 酉鸡 戌狗 亥猪".split(" ")[m.id-8]:"";
  const animal=sign?" 十二兽首 "+sign+" "+sign.slice(1)+"首 "+sign.slice(1)+"头":"";
  const water=m.id===46?" 出水口 喷口 水流 口腔 mouth spout":"";
- return [m.zh,m.en,m.file,m.view,m.package,queries[k]+extras+animal+water].join(" ").toLowerCase();
+ const aviary=m.id===67?"动画 22镜 60秒 竖屏 animation":m.id===68?"十二机位 survey":"";
+ return [m.zh,m.en,m.file,m.view,m.preview_camera,m.package,aviary,queries[k]+extras+animal+water].join(" ").toLowerCase();
 }
 function filters(){
  const root=$("filters");
@@ -173,8 +175,8 @@ function update(){
   all:["全部下载 ↗","All downloads ↗"],
   language:["English","中文"],
   headline:["圆明园西洋楼","The Western Mansions"],
-  strap:["海晏堂　·　大水法与远瀛观　·　线法山与湖东线法画","Haiyantang, the Great Fountain and Perspective Hill"],
-  help:["66 份 Blender 工程，分为 9 包。点击缩略图查看模型路径和下载入口。","66 Blender files in 9 archives. Select an image for the model path and download."],
+  strap:["海晏堂　·　大水法与远瀛观　·　线法山与湖东线法画　·　养雀笼","Haiyantang, the Great Fountain, Perspective Hill and the Aviary"],
+  help:[`${data.models.length} 份 Blender 工程，分为 ${data.packages.length} 包。点击缩略图查看模型路径和下载入口。`,`${data.models.length} Blender files in ${data.packages.length} archives. Select an image for the model path and download.`],
   catalog:["文件目录与校验值 ↗","Files and checksums ↗"],
   heading:["模型图录","Model gallery"],
   credits:["素材来源 ↗","Credits ↗"],
@@ -205,10 +207,11 @@ function draw(){
  const fragment=document.createDocumentFragment();
  visible.forEach((m,index)=>{
   const card=el("button","card");
+  card.dataset.model=m.id;
   card.type="button";card.setAttribute("aria-label",title(m)+" · "+m.file);
   card.onclick=()=>openItem(index);
   const fit=[1,6,20,21,26,43,44,46,53,54,55,56,57,58,61,63,64,65,66].includes(m.id)?"wide":[45,47,48,49,50,51,52,59,60,62].includes(m.id)?"tall":"";
-  const frame=el("span","picture "+fit),photo=el("img");
+  const frame=el("span","picture "+(m.fit||fit)),photo=el("img");
   photo.alt=title(m);photo.src=m.img;photo.decoding="async";photo.loading=index<8?"eager":"lazy";
   frame.append(photo,el("span","ind",short(m.package)+" · "+group(m.package)));
   const meta=el("span","info");
@@ -241,12 +244,15 @@ function openItem(idx){
  if(m.id===64)hint=text("基础版 · 第 1815 帧看铜鹿，第 2483 帧看七盘跌水。可与第 63 号文件对照。","Base scene · F1815 bronze stag, F2483 cascade. Compare with file 63.");
  if(m.id===65)hint=text("影院版 · 第 1 帧俯看线法山，第 3150 帧正看街道，第 3308 帧看画背木架。","Cinema · F1 hill panorama, F3150 street, F3308 behind the scenery.");
  if(m.id===66)hint=text("基础版 · 第 1 帧由西门进入，第 930 帧俯瞰山亭。可与第 65 号工程对照。","Base · F1 west gate, F930 aerial view. Compare with file 65.");
+ if(m.id===67)hint=text("动画版 · 第 1 帧看西园全景，第 1740 帧看雌孔雀，第 2490 帧看蓝孔雀侧影，第 3486 帧回望东立面。","Cinema · F1 west garden, F1740 peahen, F2490 peacock in profile, F3486 east facade.");
+ if(m.id===68)hint=text("基础版 · 在 12 个机位中选 11 或 12，分别查看图六西立面与图七东立面。","Base · Of the 12 views, cameras 11 and 12 show the west and east facades from plates VI and VII.");
  $("hint").textContent=hint;
  $("download").href=p.url;
  $("download").textContent=text("下载第 "+short(p.id)+" 组","Download set "+short(p.id))+"  ·  "+size(p.bytes)+" ↗";
  if(!$("window").open)$("window").showModal();
  $("window").scrollTop=0;
 }
+$("edition").textContent="BLENDER　/　"+data.version.toUpperCase();
 $("hero").src=data.cover;
 $("repo").href=data.repository;
 $("catalog").href=data.repository+"/blob/main/docs/CATALOG.md";

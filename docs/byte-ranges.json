@@ -1,5 +1,5 @@
 {
-  "version": "v1.2.0",
+  "version": "v1.3.0",
   "models": {
     "1": {
       "filename": "01-haiyantang.zip",
@@ -330,6 +330,16 @@
       "filename": "09-xianfashan.zip",
       "archive_bytes": 740959540,
       "offset": 398500325
+    },
+    "67": {
+      "filename": "10-yangquelong.zip",
+      "archive_bytes": 389723942,
+      "offset": 12145
+    },
+    "68": {
+      "filename": "10-yangquelong.zip",
+      "archive_bytes": 389723942,
+      "offset": 203753317
     }
   }
 }

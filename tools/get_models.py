@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download, verify and optionally unpack the nine Blender model archives."""
+"""Download, verify and optionally unpack Blender model archives."""
 import argparse
 from contextlib import nullcontext
 import hashlib
@@ -23,6 +23,7 @@ def download_url(name):
     version = {
         "08-dashuifa-dawn.zip": "v1.1.0",
         "09-xianfashan.zip": "v1.2.0",
+        "10-yangquelong.zip": "v1.3.0",
     }.get(name, "v1.0.0")
     return f"{PROJECT}/releases/download/{version}/{name}"
 
@@ -39,13 +40,15 @@ def hash_file(path):
         return stream_hash(src)
 
 
-def catalog():
+def catalog(*, expected_version=None):
     path = ROOT / "docs" / "catalog.json"
     hashes = (ROOT / "docs" / "SHA256SUMS.txt").read_text(encoding="utf8").splitlines()
     expected = {line.split("  ", 1)[1]: line[:64] for line in hashes}
     if hash_file(path) != expected["catalog.json"]:
         raise ValueError("Catalog checksum changed. Use the original files from docs/.")
     data = json.loads(path.read_text(encoding="utf8"))
+    if expected_version is not None and data["version"] != expected_version:
+        raise ValueError("Use the range index from the same release as the catalog.")
     result = {}
     for package in data["packages"]:
         name = package["filename"]
@@ -77,7 +80,7 @@ def fetch(package, dest, offline):
         if offset > expected:
             raise ValueError(f"Unexpected partial download size at {part}")
         if offset < expected:
-            req = Request(download_url(name), headers={"User-Agent": "Yuanmingyuan-3D/1.2"})
+            req = Request(download_url(name), headers={"User-Agent": "Yuanmingyuan-3D/1.3"})
             if offset:
                 req.add_header("Range", f"bytes={offset}-")
             print(f"Downloading {name} ({expected / BLOCK:.1f} MiB)", flush=True)
@@ -168,7 +171,7 @@ def main():
         return 0
     keys = list(items) if args.sets == ["all"] else list(dict.fromkeys(k.zfill(2) for k in args.sets))
     if any(key not in items for key in keys):
-        parser.error("Select 01 through 09, or all")
+        parser.error(f"Select {min(items)} through {max(items)}, or all")
     dest = args.dest.resolve()
     dest.mkdir(exist_ok=True, parents=True)
     failed = []

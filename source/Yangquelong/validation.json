@@ -1,0 +1,70 @@
+{
+  "release": "v1.3.0",
+  "group": "10-yangquelong",
+  "result": "pass",
+  "method": "Rebuilt from an extracted source kit with factory startup and script auto-execution disabled. Reopened both Blender files in separate background processes. No rendering or audio. Original object, vertex, face and material counts match the production scenes. This test checks scene structure and sample animation poses, not visual identity or historical measurements.",
+  "generated_by": "verify.py",
+  "scenes": [
+    {
+      "blender": "5.3.1",
+      "scene": "Yangquelong-Cinema",
+      "objects": 1571,
+      "meshes": 121,
+      "vertices": 4791088,
+      "faces": 3552211,
+      "packed": 18,
+      "materials": 71,
+      "cameras": 34,
+      "shots": 22,
+      "armatures": 2,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "fps": 60,
+      "frames": 3600,
+      "unpacked_files": 0,
+      "linked_libraries": 0,
+      "autoexec": false,
+      "bones_per_armature": [
+        12,
+        12
+      ],
+      "skinned_objects": [
+        6,
+        10
+      ],
+      "camera_samples": 66,
+      "motion_samples_per_bird": 6,
+      "animated_water_meshes": 2,
+      "id": 67,
+      "path": "Yangquelong/Yangquelong-Cinema.blend"
+    },
+    {
+      "blender": "5.3.1",
+      "scene": "Yangquelong",
+      "objects": 1541,
+      "meshes": 119,
+      "vertices": 4673580,
+      "faces": 3509497,
+      "packed": 18,
+      "materials": 70,
+      "cameras": 12,
+      "shots": 0,
+      "armatures": 0,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "fps": 60,
+      "frames": 3600,
+      "unpacked_files": 0,
+      "linked_libraries": 0,
+      "autoexec": false,
+      "camera_samples": 0,
+      "animated_water_meshes": 2,
+      "id": 68,
+      "path": "Yangquelong/Yangquelong.blend"
+    }
+  ]
+}

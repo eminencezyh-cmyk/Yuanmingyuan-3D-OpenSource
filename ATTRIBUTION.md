@@ -67,6 +67,12 @@ Plates 10–16 from the Qianlong-period album of the Western Mansions, Universit
 
 Group 09 includes plates 17–20 of the album credited above for camera comparison. The valley at the end of the street is a new ImageGen scenic painting. It is shared under the project model license to the extent that the author holds rights. No historical accuracy is claimed for the painting or its colors. The distant skyline reuses simplified architecture and terrain from group 08 with local transforms, materials and haze. Original third-party terms apply.
 
+## 养雀笼 · 晨光过廊 / The Aviary at Dawn
+
+第 10 组以西洋楼铜版图第六、七图为参照。离线重建包保留两张对照图。工程内嵌 Poly Haven 的 15 个纹理及环境图文件，另有三张来自栗子老师材质工具的 CC0 图样 `edge_wear_grunge.png`、`micro_scratches.png`、`impact_chips_dents.png`。逐项作者、来源、上游署名与校验值见[专题鸣谢](docs/yangquelong/ATTRIBUTION.md)及[18 份图像清单](docs/yangquelong/textures.json)。
+
+Group 10 uses plates VI and VII for comparison. See [source credits](docs/yangquelong/ATTRIBUTION.md) for the 15 Poly Haven files and three CC0 surface maps, with individual hashes in the [manifest](docs/yangquelong/textures.json). The reference photographs of birds are linked only.
+
 ## 范围 · Scope
 
 仓库中的链接用于查证资料。未随包分发外部参考视频、配乐、商业曲库或其他受限资料。模型中的雨景、动态水流和摄影机是可编辑的视觉设计。

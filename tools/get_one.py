@@ -15,8 +15,7 @@ from get_models import BLOCK, ROOT, catalog, download_url, hash_file
 def plan():
     index = json.loads((ROOT / "docs" / "byte-ranges.json").read_text(encoding="utf8"))
     files = {}
-    require(index["version"] == "v1.2.0", "Use the matching range index")
-    for group, models in catalog().values():
+    for group, models in catalog(expected_version=index["version"]).values():
         for item in models:
             entry = index["models"][str(item["id"])]
             require(entry["filename"] == group["filename"], "Mismatched package")
@@ -71,7 +70,7 @@ def retrieve(item, position, dest, local):
     end = start + length - 1
     archive = position["filename"]
     print(f"Reading {item['file']} ({length/BLOCK:.1f} MiB)", flush=True)
-    request = Request(download_url(archive), headers={"User-Agent": "Yuanmingyuan-3D/1.2",
+    request = Request(download_url(archive), headers={"User-Agent": "Yuanmingyuan-3D/1.3",
                                               "Range": f"bytes={start}-{end}",
                                               "Accept-Encoding": "identity"})
     with tempfile.TemporaryDirectory(dir=path.parent) as tmp:
@@ -119,7 +118,7 @@ def main():
                 inspect(item)
         return
     if not all(number in files for number in args.models):
-        parser.error("Choose model numbers from 1 through 66. Use --list to find them.")
+        parser.error(f"Choose model numbers from {min(files)} through {max(files)}. Use --list to find them.")
     for item, position in selected(args.models, files):
         retrieve(item, position, args.dest.resolve(), args.local)
 
