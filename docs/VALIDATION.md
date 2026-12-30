@@ -13,6 +13,14 @@
 
 The two scenes open independently in Blender 5.3.1. The grouped and individual extraction paths return identical files. The camera checks cover 66 samples in 22 shots. Nine frames were sampled separately for bone poses and shape keys. The [offline rebuild](../source/Yangquelong/README.md) was tested in a clean directory.
 
+### 第 10 组公开下载复查 · Public download check
+
+通过 [v1.3.0 发行页](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/releases/tag/v1.3.0)以未登录方式下载全部 6 个附件。模型包共 389,723,942 字节，分 24 段下载。重建包共 88,286,550 字节，分 6 段下载。两份 ZIP 的 SHA-256 与[公开清单](SHA256SUMS.txt)一致，包内 5 份及 60 份文件均通过逐项校验。另检查了 67、68 号工程起始位置的独立下载请求。
+
+用仓库下载工具解压公开模型包，两份工程均通过 Blender 5.3.1 复查。另下载[发行提交](https://github.com/eminencezyh-cmyk/Yuanmingyuan-3D-OpenSource/commit/531bfec6b62dfba4cfad72c0f1207e5d44040b97)的源码归档，核对本次变更的 70 个文件。重建包中的 18 份 Python 文件和该提交中的代码逐字节一致。
+
+All six assets were downloaded without signing in. The range requests covered both ZIPs in full. Every entry in both checksum manifests passed. Both public scenes reopened in Blender 5.3.1, and the 18 Python files in the build kit match the release commit.
+
 ## v1.2.0　画中游 · Perspective Hill and the Painted Street
 
 2026 年 12 月 28 日，使用 Blender 5.3.1 后台模式、默认配置和禁用自动脚本的环境检查第 09 组。前八组的文件、地址和校验值保留原样。
